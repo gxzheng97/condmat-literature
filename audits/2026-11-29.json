@@ -1,0 +1,1534 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T06:00:40.247071-08:00",
+  "screening_version": "quantum-materials-v1-formal-research-v5",
+  "assessment_version": "quantum-materials-v1-only-no-soft-v3",
+  "screening_config": {
+    "arxiv_min_score": 70,
+    "journal_min_score": 55,
+    "max_papers": 30,
+    "arxiv_versions": [
+      1
+    ],
+    "exclude_soft_matter": true,
+    "journals": [
+      "Science",
+      "Science Advances",
+      "Nature",
+      "Nature Physics",
+      "Nature Materials",
+      "Nature Communications",
+      "PRL",
+      "PRX",
+      "PNAS"
+    ],
+    "journal_publication": "publisher-verified formal online publication on the previous Los Angeles calendar day",
+    "arxiv_intake": "first announcement in the fixed 24 hours ending at 06:00 America/Los_Angeles",
+    "journal_document_types": "research article or research letter; no accepted papers, essays, replies or comments",
+    "editorial_interest": "experimental quantum materials; original theory and experiment"
+  },
+  "intake_window": {
+    "version": "la-0600-arxiv24h-previous-journal-day-v1",
+    "timezone": "America/Los_Angeles",
+    "arxiv_start": "2026-11-28T14:00:00+00:00",
+    "arxiv_end": "2026-11-29T14:00:00+00:00",
+    "journal_publication_date": "2026-11-28"
+  },
+  "sources": [
+    {
+      "source": "arXiv",
+      "status": "ok",
+      "eligible_v1": 0
+    },
+    {
+      "source": "Science",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-11-28",
+        "2026-11-28"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Science Advances",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-11-28",
+        "2026-11-28"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-11-28",
+        "2026-11-28"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Physics",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-11-28",
+        "2026-11-28"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Materials",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-11-28",
+        "2026-11-28"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Communications",
+      "status": "ok",
+      "fetched": 12,
+      "window": [
+        "2026-11-28",
+        "2026-11-28"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "PRL",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-11-28",
+        "2026-11-28"
+      ],
+      "publication_proof": "publisher RSS",
+      "feed_urls": [
+        "https://feeds.aps.org/rss/recent/prl.xml",
+        "https://feeds.aps.org/rss/tocsec/PRL-CondensedMatterStructureetc.xml",
+        "https://feeds.aps.org/rss/recent/prlsuggestions.xml"
+      ],
+      "latest_formal_publication_date": "2026-11-25",
+      "publication_note": "Publisher feeds have no final citation for the requested publication date; unverified records remain excluded"
+    },
+    {
+      "source": "PRX",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-11-28",
+        "2026-11-28"
+      ],
+      "publication_proof": "publisher RSS",
+      "feed_urls": [
+        "https://feeds.aps.org/rss/recent/prx.xml"
+      ],
+      "latest_formal_publication_date": "2026-11-25",
+      "publication_note": "Publisher feeds have no final citation for the requested publication date; unverified records remain excluded"
+    },
+    {
+      "source": "PNAS",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-11-28",
+        "2026-11-28"
+      ],
+      "publication_proof": "publisher article metadata"
+    }
+  ],
+  "journal_candidates": [
+    {
+      "id": "doi-10-1038-s41467-026-79910-x",
+      "doi": "10.1038/s41467-026-79910-x",
+      "title": "Engineering electrolyte ion solvation structures for next-generation batteries",
+      "journal": "Nature Communications",
+      "article_kind": "Comment",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79910-x"
+      },
+      "has_abstract": false,
+      "decision": "non_original_article"
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79640-0",
+      "doi": "10.1038/s41467-026-79640-0",
+      "title": "EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79640-0"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 28,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This paper develops a generative-design framework for MOFs rather than establishing a new condensed-matter physical phenomenon."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79739-4",
+      "doi": "10.1038/s41467-026-79739-4",
+      "title": "Carbon nucleophile-mediated pyridine ring-opening enables Polymethine-functionalized Cyanine 9",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79739-4"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 18,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The primary contribution is synthetic chemistry and fluorescence-imaging performance, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79448-y",
+      "doi": "10.1038/s41467-026-79448-y",
+      "title": "Z-TAC enables custom and combinatorial degradation of cell surface proteins",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79448-y"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 5,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a biological protein-degradation platform rather than research on condensed-matter systems or phenomena."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79666-4",
+      "doi": "10.1038/s41467-026-79666-4",
+      "title": "Transpiration-driven solvent welding for extendable 3D soft strain sensing modules",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79666-4"
+      },
+      "has_abstract": true,
+      "decision": "soft_matter",
+      "score": 17,
+      "in_scope": false,
+      "soft_matter": true,
+      "quantum_materials": false,
+      "reason": "The work concerns polymer-based soft sensing modules and their device integration, which is soft matter and engineering rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79878-8",
+      "doi": "10.1038/s41467-026-79878-8",
+      "title": "Tailoring diet and temperature to enable sex-aware modelling of MASLD in mice",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79878-8"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 2,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This study develops a mouse model for metabolic liver disease and is outside condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79743-8",
+      "doi": "10.1038/s41467-026-79743-8",
+      "title": "A pervasive but uneven loss of global natural forests under multi-risk exposures",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79743-8"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 10,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a satellite-based ecological assessment of global forest loss and biomass, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79716-x",
+      "doi": "10.1038/s41467-026-79716-x",
+      "title": "Genomic surveillance tracks the disappearance and reintroduction of seasonal influenza virus in Aotearoa New Zealand",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79716-x"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 10,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This study concerns influenza genomics, viral evolution, and epidemiological transmission rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79776-z",
+      "doi": "10.1038/s41467-026-79776-z",
+      "title": "TransRBP unravels m6A-RBP interaction and reveals its disease implications",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79776-z"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 10,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The work develops and experimentally validates a model of RNA regulation and disease mechanisms, a biological rather than condensed-matter research question."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79919-2",
+      "doi": "10.1038/s41467-026-79919-2",
+      "title": "Higher-achieving Norwegian schools show smaller gender gaps and weaker non-cognitive genetic associations with grades",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79919-2"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 5,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is an educational and behavioral genetics study, with no condensed-matter physics contribution."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79699-9",
+      "doi": "10.1038/s41467-026-79699-9",
+      "title": "Molecular mechanism of IF1- and IF2-driven translation initiation in bacteria",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79699-9"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 10,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The cryo-EM and kinetic measurements investigate bacterial translation, a biological mechanism rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79712-1",
+      "doi": "10.1038/s41467-026-79712-1",
+      "title": "A20 critically regulates divergent mouse Kupffer cell responses to LPS and gram-negative bacterial infection",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-11-28",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79712-1"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 8,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is an immunology study of mouse liver macrophage responses to LPS and Salmonella, not a condensed-matter physics investigation."
+    },
+    {
+      "id": "doi-10-1103-3x42-zb9r",
+      "doi": "10.1103/3x42-zb9r",
+      "title": "Odd-Even Parity of Nonlinear Hall Effects in Bilayer Graphene",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-29",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/tocsec/PRL-CondensedMatterStructureetc.xml",
+        "volume": "137",
+        "article_number": "186302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ctkf-wz2d",
+      "doi": "10.1103/ctkf-wz2d",
+      "title": "Plasmascopy of Ultrafast Hot Charge Carriers",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186906"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-yfc3-ny3b",
+      "doi": "10.1103/yfc3-ny3b",
+      "title": "Experimental Observation of Erratic Non-Hermitian Skin Effect in Phononic Crystals",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186602"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-17nh-csbr",
+      "doi": "10.1103/17nh-csbr",
+      "title": "Atomic-Scale Visualization of Quantum Phase Transition in Mixed-Valence Regime",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186201"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-vl6b-y5gz",
+      "doi": "10.1103/vl6b-y5gz",
+      "title": "When Liquids Form Membranes: Entropy-Dominated Bending Dynamics in Coacervate Vesicles",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-02",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "198201"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-k5r2-q11w",
+      "doi": "10.1103/k5r2-q11w",
+      "title": "Kekulé Superconductivity Induced by Quantum Geometry in Haldane Phases",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-03",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "196002"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ngfq-f3t7",
+      "doi": "10.1103/ngfq-f3t7",
+      "title": "First Amplitude Analysis of ${D}^{0}→{K}^{−}{π}^{0}{e}^{+}{ν}_{e}$ and Observation of ${D}^{0}→{K}_{2}^{*}(1430{)}^{−}{e}^{+}{ν}_{e}$",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-03",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "191903"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-b28p-yb2t",
+      "doi": "10.1103/b28p-yb2t",
+      "title": "Time-Dependent Density Functional Theory of Electrons and Quantum Nuclei",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-04",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "193001"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-m9hp-5h28",
+      "doi": "10.1103/m9hp-5h28",
+      "title": "Anomalously Low Thermal Conductivity in Undercoordinated Amorphous Silicon",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "196302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-qx3f-85mf",
+      "doi": "10.1103/qx3f-85mf",
+      "title": "Spatiotemporal Architecture of Energy Transfer in Wall-Bounded Turbulence",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "194001"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-z6d8-2q1g",
+      "doi": "10.1103/z6d8-2q1g",
+      "title": "Classification of Scissors Rotational Bands in Deformed Nuclei",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "192501"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-t87j-1ngl",
+      "doi": "10.1103/t87j-1ngl",
+      "title": "Intracycle Interference in Strong-Field Photoemission from a Tungsten Needle Tip",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206901"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-f92d-w6fn",
+      "doi": "10.1103/f92d-w6fn",
+      "title": "Superparamagnetism in an Interacting Nanomagnet Array: A Tale of Three Temperatures",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206701"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-g9x1-wnnd",
+      "doi": "10.1103/g9x1-wnnd",
+      "title": "Atomistic Simulation of Subcritical Crack Growth in Glass in Vacuum",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-kj1q-h9pw",
+      "doi": "10.1103/kj1q-h9pw",
+      "title": "Terahertz Switching of Two-dimensional Antiferromagnetic Order",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206702"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-zpbg-7137",
+      "doi": "10.1103/zpbg-7137",
+      "title": "Many-Body-Driven Ultrafast Exciton Relaxation Enabled by Phonon-Activated Coulomb Coupling",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-10",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206401"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-l5j1-7b4d",
+      "doi": "10.1103/l5j1-7b4d",
+      "title": "Long-Range and Short-Range Longitudinal Flow Decorrelations in the Quark-Gluon Plasma",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "202301"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-y95w-7ztb",
+      "doi": "10.1103/y95w-7ztb",
+      "title": "Lower Limit on the Double-Alpha Decay of Ra 224",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "202501"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-nn1b-pxhf",
+      "doi": "10.1103/nn1b-pxhf",
+      "title": "Grain-Scale Origin of Stick-Slip Waves in Silo Discharge: Influence of Cohesion",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "208202"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-99gj-qpbv",
+      "doi": "10.1103/99gj-qpbv",
+      "title": "Walk-on-Spheres Solution to Heterogeneous Transport Phenomena",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "207102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-qqpd-92fb",
+      "doi": "10.1103/qqpd-92fb",
+      "title": "Open-Boundary-Condition-Persistent Point-Gap Bound States in the Non-Hermitian Continuum",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-13",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206603"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-1lmr-876g",
+      "doi": "10.1103/1lmr-876g",
+      "title": "High-Heating Efficiency and Reproducibility in Double-Cone Ignition Experiments",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-16",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "215101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-8bqv-q7xn",
+      "doi": "10.1103/8bqv-q7xn",
+      "title": "Multimode Squeezing and Multipartite Entanglement Generations with Topological Protection",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-16",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "213601"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-6bb2-hy7q",
+      "doi": "10.1103/6bb2-hy7q",
+      "title": "Transformation-Induced Plasticity in Metals Activated by Shape-Memory Ceramics",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-tzk8-nqby",
+      "doi": "10.1103/tzk8-nqby",
+      "title": "Strain-Tunable Competing Polar Orders in NbOCl 2",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216801"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ljsf-xwz9",
+      "doi": "10.1103/ljsf-xwz9",
+      "title": "Dual Relaxation Modes Control Polymer Crystallization",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "218102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-yk31-1s6y",
+      "doi": "10.1103/yk31-1s6y",
+      "title": "Experimental Bounds on Phonon Tunneling across Nanoscale Vacuum Gaps",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-4wrm-gr4b",
+      "doi": "10.1103/4wrm-gr4b",
+      "title": "Two-Fluid Effects in Z-Pinch Ablation Characterized by Unified Bayesian Inversion",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "215102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-1xgg-qdyd",
+      "doi": "10.1103/1xgg-qdyd",
+      "title": "Mendonça, Jachymski, and Wang Reply",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-19",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "219302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-23c1-33d4",
+      "doi": "10.1103/23c1-33d4",
+      "title": "Geometric Confinement Enhances Bacterial Transport by Accelerating Surface-Bulk Exchange",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-25",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "228301"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    }
+  ],
+  "arxiv_candidates": [
+    {
+      "decision": "no_announcements_in_window",
+      "announcement_date": "2026-11-29",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2026-11-29",
+      "window": {
+        "version": "la-0600-arxiv24h-previous-journal-day-v1",
+        "timezone": "America/Los_Angeles",
+        "arxiv_start": "2026-11-28T14:00:00+00:00",
+        "arxiv_end": "2026-11-29T14:00:00+00:00",
+        "journal_publication_date": "2026-11-28"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "doi-10-1038-s41467-026-79640-0",
+      "doi": "10.1038/s41467-026-79640-0",
+      "title": "EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Seunghee Han, Yeonghun Kang, Taeun Bae, Junho Kim, Younghun Kim, Varinia Bernales, Alán Aspuru-Guzik, Jihan Kim",
+      "abstract": "Designing materials with targeted properties remains challenging due to the vast chemical space and scarce property-labeled data. While generative models offer a promising approach to inverse design, most approaches require large datasets and retraining for each target property. Here, we introduce EGMOF, a hybrid diffusion-transformer framework based on a modular, descriptor-mediated workflow. EGMOF decomposes inverse design into two steps: (1) a one-dimensional diffusion model (Prop2Desc) that maps desired properties to chemically meaningful descriptors, followed by (2) a transformer model (Desc2MOF) that generates structures from them. This modular design reduces retraining and maintains high accuracy under small-data conditions. On a hydrogen uptake dataset, EGMOF achieved over 94% structure validity and 90% hit rate, while remaining effective with only 1,000 training samples. EGMOF further performed conditional generation across 29 diverse property datasets, including CoREMOF, QMOF, and text-mined experimental datasets. This work presents a data-efficient approach and highlights the potential for broader materials discovery. The authors present EGMOF, a hybrid diffusion-transformer framework that generates metal-organic frameworks with target properties through intermediate chemical descriptors, using as few as 1,000 training examples.",
+      "crossref_online_date": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79640-0",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-11-28",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79640-0"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "Designing materials with targeted properties remains challenging due to the vast chemical space and scarce property-labeled data. While generative models offer a promising approach to inverse design, most approaches require large datasets and retraining for each target property. Here, we introduce EGMOF, a hybrid diffusion-transformer framework based on a modular, descriptor-mediated workflow. EGM",
+      "summary": "Designing materials with targeted properties remains challenging due to the vast chemical space and scarce property-labeled data. While generative models offer a promising approach to inverse design, most approaches require large datasets and retraining for each target property. Here, we introduce EGMOF, a hybrid diffusion-transformer framework based on a modular, descriptor-mediated workflow. EGM",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79640-0",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 28,
+        "feature_candidate": false,
+        "reason": "This paper develops a generative-design framework for MOFs rather than establishing a new condensed-matter physical phenomenon.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This paper develops a generative-design framework for MOFs rather than establishing a new condensed-matter physical phenomenon.",
+      "relevance_method": "semantic",
+      "relevance_score": 28,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79739-4",
+      "doi": "10.1038/s41467-026-79739-4",
+      "title": "Carbon nucleophile-mediated pyridine ring-opening enables Polymethine-functionalized Cyanine 9",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Jared Cason Head, Hailee McCulloch, Isabella Vasquez, Alyssa Kornegay, Isak David Matis, Stefan Nashawati, Lauren Wolff, Rabia Haque, Alexander Mdzinarishvili, Ulrich Bickel, Indrajit Srivastava, Syed Muhammad Usama",
+      "abstract": "Extension of polymethine cyanine dyes offers a direct route to fluorophores for near-infrared fluorescence imaging. Despite favorable, red-shifted absorption (λmax ~850 nm), 9-member enneamethine cyanines remain underdeveloped due to limited synthetic access. Herein, we report a general strategy to synthesize polymethine-functionalized enneamethine cyanines via a 7-carbon merocyanine-like intermediate, generated through enolate-mediated ring opening of pyridinium benzoxazole derivatives. Subsequent condensation with diverse indolenine donors enables rapid synthesis of a structurally diverse library of 21 Cyanine 9 derivatives, the most extensive reported to date. Notably, this approach provides access to previously unattainable substitution patterns along the polymethine chain. A lead Cyanine 9 compound was formulated into nanoliposomes, retaining its optical properties and enhanced near-infrared II (above 1000 nm) imaging relative to heptamethine cyanine counterpart, Indocyanine Green in tissue-mimicking models. Overall, this work establishes a scalable platform for long-wavelength enneamethine systems and provides the foundation for next-generation near-infrared imaging agents. Near-infrared fluorescence imaging requires fluorophores that combine long wavelength emission with tuneable design. The authors report a scalable route to diverse enneamethine cyanines, enabling previously inaccessible polymethine substitution patterns and yielding SAT-NIR fluorophores with enhanced NIR-II imaging performance",
+      "crossref_online_date": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79739-4",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-11-28",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79739-4"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Extension of polymethine cyanine dyes offers a direct route to fluorophores for near-infrared fluorescence imaging. Despite favorable, red-shifted absorption (λmax ~850 nm), 9-member enneamethine cyanines remain underdeveloped due to limited synthetic access. Herein, we report a general strategy to synthesize polymethine-functionalized enneamethine cyanines via a 7-carbon merocyanine-like intermed",
+      "summary": "Extension of polymethine cyanine dyes offers a direct route to fluorophores for near-infrared fluorescence imaging. Despite favorable, red-shifted absorption (λmax ~850 nm), 9-member enneamethine cyanines remain underdeveloped due to limited synthetic access. Herein, we report a general strategy to synthesize polymethine-functionalized enneamethine cyanines via a 7-carbon merocyanine-like intermed",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79739-4",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 18,
+        "feature_candidate": false,
+        "reason": "The primary contribution is synthetic chemistry and fluorescence-imaging performance, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary contribution is synthetic chemistry and fluorescence-imaging performance, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 18,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79448-y",
+      "doi": "10.1038/s41467-026-79448-y",
+      "title": "Z-TAC enables custom and combinatorial degradation of cell surface proteins",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Dingjingyu Zhou, Lawrence Shue, Aoxing Cheng, Sean Gao, Rebecca J. Metivier, Dinah M. Abeja, Katherine A. Donovan, Eric S. Fischer, Ryan A. Flynn, Xin Zhou",
+      "abstract": "Cell-surface degrader platforms typically require target-specific engineering and have therefore been applied to a relatively small set of protein targets. Here we report Z-TAC, a strategy that enables plug-and-play conversion of existing IgG antibodies into cell-surface protein degraders. Across multiple single-span and multi-span targets from distinct protein families, Z-TAC induces efficient and sustained degradation of both individual receptors and receptor combinations. For a multi-span membrane receptor lacking selective antagonists, Z-TAC mediates complete receptor degradation and functional inhibition, demonstrating the ability of this platform to overcome the limitations of conventional pharmacological approaches. This study introduces a generalizable and scalable strategy for functional perturbation of the cell-surface proteome. Cell-surface protein degraders can eliminate disease-relevant proteins, but most require custom engineering for each target. Here, the authors develop Z-TAC, a plug-and-play platform that converts existing antibodies into degraders for diverse cell-surface proteins.",
+      "crossref_online_date": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79448-y",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-11-28",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79448-y"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Cell-surface degrader platforms typically require target-specific engineering and have therefore been applied to a relatively small set of protein targets. Here we report Z-TAC, a strategy that enables plug-and-play conversion of existing IgG antibodies into cell-surface protein degraders. Across multiple single-span and multi-span targets from distinct protein families, Z-TAC induces efficient an",
+      "summary": "Cell-surface degrader platforms typically require target-specific engineering and have therefore been applied to a relatively small set of protein targets. Here we report Z-TAC, a strategy that enables plug-and-play conversion of existing IgG antibodies into cell-surface protein degraders. Across multiple single-span and multi-span targets from distinct protein families, Z-TAC induces efficient an",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79448-y",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 5,
+        "feature_candidate": false,
+        "reason": "This is a biological protein-degradation platform rather than research on condensed-matter systems or phenomena.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a biological protein-degradation platform rather than research on condensed-matter systems or phenomena.",
+      "relevance_method": "semantic",
+      "relevance_score": 5,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79666-4",
+      "doi": "10.1038/s41467-026-79666-4",
+      "title": "Transpiration-driven solvent welding for extendable 3D soft strain sensing modules",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Changchao Zhang, Qingsong Fan, Qingqing Dai, Shuai Guo, Songlin Zhang, Bo Li, Jinxing Chen, Meng Zou, Xiang Pi, Shichao Niu, Junqiu Zhang, Chaozong Liu, Zhiwu Han, Swee Ching Tan, Luquan Ren",
+      "abstract": "Flexible sensors can conform to complex-shaped surfaces for accurate and reliable strain measurement. However, once the product is built, flexible sensors cannot be re-customized or extended, and still struggle to cope with complex layouts in three-dimensional (3D) deployment. This work reports a transpiration-driven homogeneous interface connection method for flexible sensing modules that are capable of building all-soft and arbitrarily customizable 3D flexible strain sensing systems, which can be further extended on-demand after fabrication. Significantly, this connection method is broadly applicable to homogeneous interface soft welding of flexible sensing modules consisting of styrenic triblock copolymers and carbon-based conductive nanomaterials at room temperature. By introducing toluene at the welding interface and utilizing its transpiration for phase penetration and chain entanglement at the inter-module interface, the original molecular network at the interconnection interface between flexible sensing modules can be restored, thereby breaking through the organic insulation and surface roughness barriers between two sensing modules. In addition, the transpiration method was systematically investigated at the interface through molecular dynamics simulations and macroscopic characterization. Furthermore, the versatility of flexible sensing modules has been demonstrated on a lunar rover model and a robotic hand. Authors connect soft strain sensing modules by applying a small amount of toluene that evaporates, enabling polymer interdiffusion and conductive particle penetration to rebuild a continuous interface, supporting durable, extendable three-dimensional sensor layouts for practical devices.",
+      "crossref_online_date": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79666-4",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-11-28",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79666-4"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Flexible sensors can conform to complex-shaped surfaces for accurate and reliable strain measurement. However, once the product is built, flexible sensors cannot be re-customized or extended, and still struggle to cope with complex layouts in three-dimensional (3D) deployment. This work reports a transpiration-driven homogeneous interface connection method for flexible sensing modules that are cap",
+      "summary": "Flexible sensors can conform to complex-shaped surfaces for accurate and reliable strain measurement. However, once the product is built, flexible sensors cannot be re-customized or extended, and still struggle to cope with complex layouts in three-dimensional (3D) deployment. This work reports a transpiration-driven homogeneous interface connection method for flexible sensing modules that are cap",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79666-4",
+        "in_scope": false,
+        "soft_matter": true,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 17,
+        "feature_candidate": false,
+        "reason": "The work concerns polymer-based soft sensing modules and their device integration, which is soft matter and engineering rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": true,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "soft_matter",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The work concerns polymer-based soft sensing modules and their device integration, which is soft matter and engineering rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 17,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79878-8",
+      "doi": "10.1038/s41467-026-79878-8",
+      "title": "Tailoring diet and temperature to enable sex-aware modelling of MASLD in mice",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Benjamin A. H. Jensen, Sune K. Yang-Jensen, Thorben Sauer, Béatrice S.-Y. Choi, Ida S. Larsen, Marianne Agerholm, Bandik Foeh, Nazuk Gupta, Christina Christoffersen, Louis Koeninger, Jens Christian Brings Jacobsen, Felix Boel, Patricia L. Mitchell, Mathieu Laplante, Philip Hallenborg, Blagoy Blagoev, Christian Sina, Timo Gemoll, André Marette",
+      "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is a prevalent condition that drives global cardiometabolic mortality, yet current murine models lack clinical relevance and often fail to recapitulate advanced steatohepatitis (MASH). Here, we present a novel mouse platform that integrates a human-relevant fast-food-mimicking diet (FFMD) and thermoneutral housing to track diet-induced obesity (DIO) associated liver disease progression in a sex-aware framework across multiple mouse substrains. FFMD feeding rapidly induces high-penetrance MASH and marked hyperinsulinemia, imposing a more pronounced metabolic challenge than current gold-standard dietary models. FFMD-fed wild-type mice develop MASH in >90% of cases versus ~25% in weight-matched db/db mice, thereby uncoupling advanced liver disease from overt diabetes. Longitudinal and crossover studies in similarly fed dyslipidaemic mice show that ambient temperature augments the transition from MASLD to cirrhosis. Lastly, hepatic proteomics reveals diet- and temperature-dependent immune, fibrotic, and tumour-associated programmes that are concordantly enriched in an independent human MASH cohort. This new DIO-MASH model provides a translational platform to interrogate and therapeutically target MASLD and its comorbidities. Mouse models often do not fully capture key features of human metabolic liver disease. Here, the authors show that a fast food–mimicking diet and thermoneutral housing promote progressive liver disease in mice, with molecular signatures shared with human MASH.",
+      "crossref_online_date": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79878-8",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-11-28",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79878-8"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is a prevalent condition that drives global cardiometabolic mortality, yet current murine models lack clinical relevance and often fail to recapitulate advanced steatohepatitis (MASH). Here, we present a novel mouse platform that integrates a human-relevant fast-food-mimicking diet (FFMD) and thermoneutral housing to track diet-induc",
+      "summary": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is a prevalent condition that drives global cardiometabolic mortality, yet current murine models lack clinical relevance and often fail to recapitulate advanced steatohepatitis (MASH). Here, we present a novel mouse platform that integrates a human-relevant fast-food-mimicking diet (FFMD) and thermoneutral housing to track diet-induc",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79878-8",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 2,
+        "feature_candidate": false,
+        "reason": "This study develops a mouse model for metabolic liver disease and is outside condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This study develops a mouse model for metabolic liver disease and is outside condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 2,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79743-8",
+      "doi": "10.1038/s41467-026-79743-8",
+      "title": "A pervasive but uneven loss of global natural forests under multi-risk exposures",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Yansheng Li, Zheng Li, David L. Skole, Zhongbin B. Li, Sergey A. Bartalev, José Marcato Junior, Stanislav Shinkarenko, Yongjun Zhang",
+      "abstract": "Natural forests provide ecological values that are difficult to replace, yet face severe losses. A generalized understanding of their loss patterns under multi-risk exposures is essential for sustainable policies but has been lacking. Here, we present a globally harmonized satellite-based assessment, estimating a net natural forest loss of 177 Mha from 2001 to 2020. Loss patterns across risk exposures are regionally and structurally uneven: fire is more pervasive in tropical and boreal regions; ~70% of deforestation occurs in fragmented or edge-proximate forests; human modification occurs mainly through conversion to other tree-covered lands in the tropics and to planted forests in temperate regions. Relative to local stable-forest references, mapped deforestation and degradation correspond to above-ground biomass (AGB) deficits of approximately 17 and 5 Pg, respectively. Even when tree cover is retained, replacing natural forests with plantations or other tree-dominated landscapes in tropical regions leads to a ~ 45–72 Mg/ha reduction in AGB. These findings underscore the urgent need for differentiated sustainable management tailored to specific regional and structural threats. Natural forests face diverse threats worldwide. Li et al. show that natural forest loss is widespread but uneven, with contrasting patterns across regions, forest structures and risk exposures.",
+      "crossref_online_date": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79743-8",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-11-28",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79743-8"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Natural forests provide ecological values that are difficult to replace, yet face severe losses. A generalized understanding of their loss patterns under multi-risk exposures is essential for sustainable policies but has been lacking. Here, we present a globally harmonized satellite-based assessment, estimating a net natural forest loss of 177 Mha from 2001 to 2020. Loss patterns across risk expos",
+      "summary": "Natural forests provide ecological values that are difficult to replace, yet face severe losses. A generalized understanding of their loss patterns under multi-risk exposures is essential for sustainable policies but has been lacking. Here, we present a globally harmonized satellite-based assessment, estimating a net natural forest loss of 177 Mha from 2001 to 2020. Loss patterns across risk expos",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79743-8",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 10,
+        "feature_candidate": false,
+        "reason": "This is a satellite-based ecological assessment of global forest loss and biomass, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a satellite-based ecological assessment of global forest loss and biomass, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 10,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79716-x",
+      "doi": "10.1038/s41467-026-79716-x",
+      "title": "Genomic surveillance tracks the disappearance and reintroduction of seasonal influenza virus in Aotearoa New Zealand",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Lauren Jelley, Jordan Douglas, Margot Allais, Jing Wang, Meaghan O’Neill, Srushti Utekar, Tim Wood, Ruth Seeds, Chor Ee Tan, Nayyereh Aminisani, Tineke Jennings, Andrea McNeil, Sarah Jefferies, Nikki Turner, Peter McIntyre, Tony Dowell, Adrian Trenholme, Catherine A. Byrnes, , Judy Bocacao, Wendy Gunn, Bryden Bird, Tegan Slater, Farjana Ahmed, Mai Anh Sam, Elaisa Glampe, Gabriella Davey, Mary Ryan, Megan Rensburg, Jort Cueto, Ernest Caballero, Joshma John, Sasha Aizupuru, Andrea Bowers, James Hadfield, Andrew Sporle, Michael Baker, Paul Thomas, Joep de Ligt, Richard Webby, Nigel French, David Winter, Q. Sue Huang, Jemma L. Geoghegan",
+      "abstract": "Seasonal influenza virus circulation was eliminated in Aotearoa (New Zealand) from 2020 to 2022, following the nation’s stringent public health response to the COVID-19 pandemic. Here, we generate nearly 4,000 influenza virus genomes captured over a decade of national surveillance (2013 – 2022), encompassing influenza A(H3N2) and A(H1N1)pdm09 subtypes and B/Victoria and B/Yamagata lineages, to explore the temporal and spatial patterns of influenza virus pre- and post-COVID-19 restrictions to better understand influenza virus transmission and migration in a New Zealand context. We show that the reintroduction of influenza virus in 2022 was marked by an early epidemic dominated by the A(H3N2) clade 3 C.2a1b.2a.2a.1. Bayesian phylodynamic inference reveal a collapse in influenza virus diversity during border closures, with the diversity of A(H3N2) partially recovering in 2022. Spatial diffusion modelling of a large A(H3N2) subclade in 2022 indicated source-sink dynamics, with the three healthcare regions in the North Island likely seeding transmission into the South Island. B/Yamagata lineages remain absent from our surveillance post-pandemic, supporting global evidence of its extinction. These findings highlight how prolonged interruption of viral transmission can reshape epidemic dynamics and reduce viral diversity, underscoring the importance of genomic surveillance in understanding the evolution and re-emergence of seasonal pathogens. Using genomic surveillance, the study shows how seasonal influenza virus disappeared from New Zealand during COVID-19 border restrictions and re-emerged in 2022 with reduced genetic diversity and distinct patterns of spread.",
+      "crossref_online_date": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79716-x",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-11-28",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79716-x"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Seasonal influenza virus circulation was eliminated in Aotearoa (New Zealand) from 2020 to 2022, following the nation’s stringent public health response to the COVID-19 pandemic. Here, we generate nearly 4,000 influenza virus genomes captured over a decade of national surveillance (2013 – 2022), encompassing influenza A(H3N2) and A(H1N1)pdm09 subtypes and B/Victoria and B/Yamagata lineages, to exp",
+      "summary": "Seasonal influenza virus circulation was eliminated in Aotearoa (New Zealand) from 2020 to 2022, following the nation’s stringent public health response to the COVID-19 pandemic. Here, we generate nearly 4,000 influenza virus genomes captured over a decade of national surveillance (2013 – 2022), encompassing influenza A(H3N2) and A(H1N1)pdm09 subtypes and B/Victoria and B/Yamagata lineages, to exp",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79716-x",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 10,
+        "feature_candidate": false,
+        "reason": "This study concerns influenza genomics, viral evolution, and epidemiological transmission rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This study concerns influenza genomics, viral evolution, and epidemiological transmission rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 10,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79776-z",
+      "doi": "10.1038/s41467-026-79776-z",
+      "title": "TransRBP unravels m6A-RBP interaction and reveals its disease implications",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Jianche Liu, Xinlu Zhu, Yao An, Yang Yin, Zhoutong Xu, Aowen Wang, Zexiang Zhou, Jialin He, Lei Xiong, Xiaoyu Li, Xushen Xiong",
+      "abstract": "RNA binding proteins (RBPs) and N6-methyladenosine (m6A) are key post-transcriptional regulators in RNA fate decisions. Although extensively studied separately, their interaction remains underexplored, limiting a full mechanistic understanding of RNA and disease regulation. Here we present TransRBP, a multimodal deep learning framework that integrates m6A and RNA sequence to model RBP binding at base resolution. We show that incorporating m6A information significantly improves model performance, suggesting that TransRBP effectively captures m6A-dependent RBP binding regulation. TransRBP achieves a median accuracy of 0.69 across 32 m6A-related RBPs, representing a ~50% improvement over the state-of-the-art model. To dissect m6A-RBP interactions, we develop an in silico demethylation strategy that mimics experimental m6A disruption and quantitatively predicts its impact on RBP binding. Notably, we experimentally validate all 36 selected m6A-RBP interaction loci, which show strong concordance in effect size between experiment and prediction. Further, we uncover 1,806 variant–RBP combinations where disease-associated variants strongly perturb RBP binding, including m6A cis-acting variants that disrupt UPF1 binding in Alzheimer’s disease and DDX3X binding in cardiomyopathy and muscular dystrophy. Together, TransRBP accurately models m6A-RBP interaction and provides multi-layer mechanistic insights into genetic diseases. RNA-binding proteins and m6A modifications are key regulators of RNA fate, but their interplay remains poorly understood. Here, the authors develop TransRBP, a deep-learning framework that predicts m6A-dependent RBP binding and reveals how disease-associated variants can disrupt RNA regulation in disorders including Alzheimer’s disease and cardiomyopathy.",
+      "crossref_online_date": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79776-z",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-11-28",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79776-z"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "RNA binding proteins (RBPs) and N6-methyladenosine (m6A) are key post-transcriptional regulators in RNA fate decisions. Although extensively studied separately, their interaction remains underexplored, limiting a full mechanistic understanding of RNA and disease regulation. Here we present TransRBP, a multimodal deep learning framework that integrates m6A and RNA sequence to model RBP binding at b",
+      "summary": "RNA binding proteins (RBPs) and N6-methyladenosine (m6A) are key post-transcriptional regulators in RNA fate decisions. Although extensively studied separately, their interaction remains underexplored, limiting a full mechanistic understanding of RNA and disease regulation. Here we present TransRBP, a multimodal deep learning framework that integrates m6A and RNA sequence to model RBP binding at b",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79776-z",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 10,
+        "feature_candidate": false,
+        "reason": "The work develops and experimentally validates a model of RNA regulation and disease mechanisms, a biological rather than condensed-matter research question.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The work develops and experimentally validates a model of RNA regulation and disease mechanisms, a biological rather than condensed-matter research question.",
+      "relevance_method": "semantic",
+      "relevance_score": 10,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79919-2",
+      "doi": "10.1038/s41467-026-79919-2",
+      "title": "Higher-achieving Norwegian schools show smaller gender gaps and weaker non-cognitive genetic associations with grades",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Sverre Ofstad, Perline A. Demange, Qi Qin, Rosa Cheesman, Fartein Ask Torvik, Eivind Ystrom",
+      "abstract": "Abstract Across many educational contexts, boys have, on average, received lower grades than girls. Grades also vary within gender groups and are associated with cognitive performance and behavioral, motivational and personality-related characteristics often referred to as non-cognitive skills. Here, we examine how grade point average gaps vary across lower-secondary schools in Norway, using a within-family genetic design to test interactions between gender, schools and polygenic indexes for cognitive and non-cognitive aspects of educational attainment in 36,800 students aged 16. Random-effects models reveal school-level variation in achievement gaps: a one standard deviation higher school-average in grades is associated with a 0.07 standard deviation smaller gender gap, and weaker associations between the polygenic index for non-cognitive skills and grades, especially among boys. Analyses using population-representative data show that school environments considered beneficial are positively associated with grades for both genders, with stronger associations for boys. In schools serving students with higher mean parental income and higher average teacher educational attainment, associations between the non-cognitive polygenic index and grades are weaker, with similar reductions for boys and girls. These findings identify school contexts in which achievement differences associated with gender and polygenic indexes for non-cognitive skills are smaller.",
+      "crossref_online_date": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79919-2",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-11-28",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79919-2"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Abstract Across many educational contexts, boys have, on average, received lower grades than girls. Grades also vary within gender groups and are associated with cognitive performance and behavioral, motivational and personality-related characteristics often referred to as non-cognitive skills. Here, we examine how grade point average gaps vary across lower-secondary schools in Norway, using a wit",
+      "summary": "Abstract Across many educational contexts, boys have, on average, received lower grades than girls. Grades also vary within gender groups and are associated with cognitive performance and behavioral, motivational and personality-related characteristics often referred to as non-cognitive skills. Here, we examine how grade point average gaps vary across lower-secondary schools in Norway, using a wit",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79919-2",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 5,
+        "feature_candidate": false,
+        "reason": "This is an educational and behavioral genetics study, with no condensed-matter physics contribution.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is an educational and behavioral genetics study, with no condensed-matter physics contribution.",
+      "relevance_method": "semantic",
+      "relevance_score": 5,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79699-9",
+      "doi": "10.1038/s41467-026-79699-9",
+      "title": "Molecular mechanism of IF1- and IF2-driven translation initiation in bacteria",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Gabriel Soares Guerra, Hassan Zafar, Xueliang Ge, Ritwika S. Basu, Chenhui Huang, Ahmed H. Hassan, Nicolette A. Valdez, Sylva Brabencova, Lucie Slamova, Chandra Sekhar Mandava, Howard Gamper, Ya-Ming Hou, Matthieu G. Gagnon, Suparna Sanyal, Gabriel Demo",
+      "abstract": "Abstract Bacterial translation initiation is a highly regulated process that is essential for accurate start codon selection and the assembly of an elongation-competent ribosome. Two initiation factors, IF1 and IF3 contribute to quality control for the formation of the 30S preinitiation complex (30S PIC), while the GTPase IF2 facilitates stable initiator tRNA binding and promotes subunit association. However, the molecular mechanism of IF1’s action and the regulatory role of IF2-mediated GTP hydrolysis and inorganic phosphate (Pi) release remain poorly understood. Using ensemble cryo-EM integrated with fast-kinetics, we delineate the translation initiation pathway involving IF1 and IF2. We show that IF1 transiently associates with the 30S subunit and interferes with the formation of multiple inter-subunit bridges. In addition, IF2 promotes subunit association by stabilizing the 30S PIC through interactions mediated by its N-terminal domains. IF1 departure happens after or concomitant with GTP hydrolysis, after which the inter-subunit bridges are established. GTP hydrolysis and Pi release also trigger remodeling of IF2 followed by its departure from the 70S initiation complex. These findings reveal how the coordinated interplay of IF1 and IF2 with the ribosome effectively contributes to the formation of an elongation-competent 70S initiation complex.",
+      "crossref_online_date": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79699-9",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-11-28",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79699-9"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Abstract Bacterial translation initiation is a highly regulated process that is essential for accurate start codon selection and the assembly of an elongation-competent ribosome. Two initiation factors, IF1 and IF3 contribute to quality control for the formation of the 30S preinitiation complex (30S PIC), while the GTPase IF2 facilitates stable initiator tRNA binding and promotes subunit associati",
+      "summary": "Abstract Bacterial translation initiation is a highly regulated process that is essential for accurate start codon selection and the assembly of an elongation-competent ribosome. Two initiation factors, IF1 and IF3 contribute to quality control for the formation of the 30S preinitiation complex (30S PIC), while the GTPase IF2 facilitates stable initiator tRNA binding and promotes subunit associati",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79699-9",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 10,
+        "feature_candidate": false,
+        "reason": "The cryo-EM and kinetic measurements investigate bacterial translation, a biological mechanism rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The cryo-EM and kinetic measurements investigate bacterial translation, a biological mechanism rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 10,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79712-1",
+      "doi": "10.1038/s41467-026-79712-1",
+      "title": "A20 critically regulates divergent mouse Kupffer cell responses to LPS and gram-negative bacterial infection",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Christian Zwicker, Tinne Thoné, Anneleen Remmerie, Bram Verstappe, Anna Zanotto, Wouter T’Jonck, Sylvia Ujwary, Michiel VerCruysse, Federico F. De Ponti, Zhuangzhuang Liu, Sergio Garcia Sanchez, Liesbet Martens, Emma Tuypens, John G. McKendrick, Anna Bujko, Bavo Vanneste, Fleur Parmentier, Francesca Biscu, Mushida Binte Abdul Latib, Pieter Hertens, Ursula Smole, Martin Guilliams, Geert van Loo, Christopher J. Anderson, Charlotte L. Scott",
+      "abstract": "Kupffer cells (KCs), the resident macrophages of the liver, reside in the hepatic sinusoids where they can efficiently detect and eliminate invading microbes. As such, KCs have been proposed to serve as critical barriers preventing the systemic spread of bacteria, but the responses of KCs in this context remain unclear. Here, we demonstrate that resident KCs are temporally activated post challenge with LPS or live gram-negative bacteria in mice, with this activated state critically regulating context-dependent systemic responses. Mechanistically, specific elimination of A20, a negative regulator of NFκB signalling, from KCs in vivo induces KC activation, leading to an acute, lethal inflammatory response to soluble LPS as mediated by TNF/RIPK3. By contrast, infection with live Salmonella is rapidly controlled through a NOS/ROS-dependent anti-bacterial program in A20-deficient KCs. Our findings thus demonstrate the plasticity of KC responses and may have important implications for the future development of novel therapeutics bolstering macrophage activation. Kupffer cells (KCs) are liver-resident macrophages required for pathogen elimination, but insight on how KC responses are regulated is lacking. Here the authors show that A20 expression in KCs differentially regulates the responses of KCs to LPS and Salmonella infection with divergent consequences in the host, thus identifying KC activation as a potential therapeutic target.",
+      "crossref_online_date": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79712-1",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-11-28",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79712-1"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "Kupffer cells (KCs), the resident macrophages of the liver, reside in the hepatic sinusoids where they can efficiently detect and eliminate invading microbes. As such, KCs have been proposed to serve as critical barriers preventing the systemic spread of bacteria, but the responses of KCs in this context remain unclear. Here, we demonstrate that resident KCs are temporally activated post challenge",
+      "summary": "Kupffer cells (KCs), the resident macrophages of the liver, reside in the hepatic sinusoids where they can efficiently detect and eliminate invading microbes. As such, KCs have been proposed to serve as critical barriers preventing the systemic spread of bacteria, but the responses of KCs in this context remain unclear. Here, we demonstrate that resident KCs are temporally activated post challenge",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79712-1",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 8,
+        "feature_candidate": false,
+        "reason": "This is an immunology study of mouse liver macrophage responses to LPS and Salmonella, not a condensed-matter physics investigation.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is an immunology study of mouse liver macrophage responses to LPS and Salmonella, not a condensed-matter physics investigation.",
+      "relevance_method": "semantic",
+      "relevance_score": 8,
+      "feature_candidate": false
+    }
+  ],
+  "pending_journal_records": [],
+  "selected_ids": [],
+  "stats": {
+    "scanned": 11,
+    "first_pass_selected": 0,
+    "selected": 0,
+    "rejected": 11,
+    "ai_assessed": 11,
+    "ai_cached": 0,
+    "ai_unscored": 0,
+    "global_editorial": true,
+    "field_scope_excluded": 0,
+    "duplicate_work_excluded": 0,
+    "arxiv_selected": 0,
+    "journal_selected": 0,
+    "arxiv_harvest_excluded": 0,
+    "pending_journal_abstracts": 0,
+    "non_original_excluded": 1,
+    "publication_not_eligible": 30
+  }
+}
