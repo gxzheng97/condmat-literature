@@ -1,0 +1,2696 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T06:00:33.662347-08:00",
+  "screening_version": "quantum-materials-v1-formal-research-v5",
+  "assessment_version": "quantum-materials-v1-only-no-soft-v3",
+  "screening_config": {
+    "arxiv_min_score": 70,
+    "journal_min_score": 55,
+    "max_papers": 30,
+    "arxiv_versions": [
+      1
+    ],
+    "exclude_soft_matter": true,
+    "journals": [
+      "Science",
+      "Science Advances",
+      "Nature",
+      "Nature Physics",
+      "Nature Materials",
+      "Nature Communications",
+      "PRL",
+      "PRX",
+      "PNAS"
+    ],
+    "journal_publication": "publisher-verified formal online publication on the previous Los Angeles calendar day",
+    "arxiv_intake": "first announcement in the fixed 24 hours ending at 06:00 America/Los_Angeles",
+    "journal_document_types": "research article or research letter; no accepted papers, essays, replies or comments",
+    "editorial_interest": "experimental quantum materials; original theory and experiment"
+  },
+  "intake_window": {
+    "version": "la-0600-arxiv24h-previous-journal-day-v1",
+    "timezone": "America/Los_Angeles",
+    "arxiv_start": "2026-12-05T14:00:00+00:00",
+    "arxiv_end": "2026-12-06T14:00:00+00:00",
+    "journal_publication_date": "2026-12-05"
+  },
+  "sources": [
+    {
+      "source": "arXiv",
+      "status": "ok",
+      "eligible_v1": 0
+    },
+    {
+      "source": "Science",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-05",
+        "2026-12-05"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Science Advances",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-05",
+        "2026-12-05"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature",
+      "status": "ok",
+      "fetched": 1,
+      "window": [
+        "2026-12-05",
+        "2026-12-05"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Physics",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-05",
+        "2026-12-05"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Materials",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-05",
+        "2026-12-05"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Communications",
+      "status": "ok",
+      "fetched": 26,
+      "window": [
+        "2026-12-05",
+        "2026-12-05"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "PRL",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-05",
+        "2026-12-05"
+      ],
+      "publication_proof": "publisher RSS",
+      "feed_urls": [
+        "https://feeds.aps.org/rss/recent/prl.xml",
+        "https://feeds.aps.org/rss/tocsec/PRL-CondensedMatterStructureetc.xml",
+        "https://feeds.aps.org/rss/recent/prlsuggestions.xml"
+      ],
+      "latest_formal_publication_date": "2026-12-04",
+      "publication_note": "Publisher feeds have no final citation for the requested publication date; unverified records remain excluded"
+    },
+    {
+      "source": "PRX",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-05",
+        "2026-12-05"
+      ],
+      "publication_proof": "publisher RSS",
+      "feed_urls": [
+        "https://feeds.aps.org/rss/recent/prx.xml"
+      ],
+      "latest_formal_publication_date": "2026-12-04",
+      "publication_note": "Publisher feeds have no final citation for the requested publication date; unverified records remain excluded"
+    },
+    {
+      "source": "PNAS",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-05",
+        "2026-12-05"
+      ],
+      "publication_proof": "publisher article metadata"
+    }
+  ],
+  "journal_candidates": [
+    {
+      "id": "doi-10-1038-d41586-026-03994-0",
+      "doi": "10.1038/d41586-026-03994-0",
+      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "journal": "Nature",
+      "article_kind": "News",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/d41586-026-03994-0"
+      },
+      "has_abstract": false,
+      "decision": "non_original_article"
+    },
+    {
+      "id": "doi-10-1038-s41467-026-78737-w",
+      "doi": "10.1038/s41467-026-78737-w",
+      "title": "Axonal biomechanics regulates interstitial fluid and solute transport in brain white matter",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-78737-w"
+      },
+      "has_abstract": true,
+      "decision": "soft_matter",
+      "score": 18,
+      "in_scope": false,
+      "soft_matter": true,
+      "quantum_materials": false,
+      "reason": "This is a biological-tissue biomechanics and brain-fluid-transport study, not research whose primary contribution is condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79831-9",
+      "doi": "10.1038/s41467-026-79831-9",
+      "title": "Large and strain-free perovskite wafers for low-dose and high-resolution CT imaging",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79831-9"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 24,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The central contribution is perovskite wafer fabrication and X-ray detector performance rather than a discovery about condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79950-3",
+      "doi": "10.1038/s41467-026-79950-3",
+      "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79950-3"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 8,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is optical sensing and LiDAR system engineering, not a study of condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80175-7",
+      "doi": "10.1038/s41467-026-80175-7",
+      "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80175-7"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 34,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "Although it invokes oxide spin states, the primary advance is electrochemical catalyst activity and durability rather than a substantive condensed-matter physics result."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80070-1",
+      "doi": "10.1038/s41467-026-80070-1",
+      "title": "DNA residence time sets an upper size limit for Wadjet plasmid restriction",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80070-1"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 9,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a molecular biology study of bacterial plasmid restriction, outside condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79842-6",
+      "doi": "10.1038/s41467-026-79842-6",
+      "title": "Nanostructured indium tin oxide interfacial contact layers for enhanced light harvesting and carrier transport in all-perovskite tandems",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79842-6"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 34,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The primary contribution is optimizing contact layers and device performance in perovskite solar cells, without an independent substantial discovery about condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80141-3",
+      "doi": "10.1038/s41467-026-80141-3",
+      "title": "Directly harvesting atmospheric ppm-level NO2 into electricity",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80141-3"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 24,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The work centers on a chemical pollutant-capture and electricity-generation module rather than a condensed-matter physics question."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79678-0",
+      "doi": "10.1038/s41467-026-79678-0",
+      "title": "Reversible control of T cell exhaustion by NR4A transcription factors revealed through targeted protein degradation",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79678-0"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 8,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a study of T-cell regulation and cancer immunology, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80378-y",
+      "doi": "10.1038/s41467-026-80378-y",
+      "title": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80378-y"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 8,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The primary advance is antibody modification and antitumor efficacy, which belongs to biomedical research rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79531-4",
+      "doi": "10.1038/s41467-026-79531-4",
+      "title": "Recovery Dynamics and Operational Stability of Proton-Irradiated Perovskite Solar Cells",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79531-4"
+      },
+      "has_abstract": true,
+      "decision": "global_editorial_rejected",
+      "score": 61,
+      "in_scope": true,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The study examines structural and electronic changes in solid perovskite absorbers after irradiation, establishing a materials-physics result beyond reporting device efficiency alone."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79180-7",
+      "doi": "10.1038/s41467-026-79180-7",
+      "title": "Breaking ties with land drives axial functional convergence and repatterning in aquatic mammals",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79180-7"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 5,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a comparative vertebrate morphology and locomotor-evolution study, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79808-8",
+      "doi": "10.1038/s41467-026-79808-8",
+      "title": "Stretchable free-form 3D electronics via on-demand direct conformal printing of liquid metal particles",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79808-8"
+      },
+      "has_abstract": true,
+      "decision": "soft_matter",
+      "score": 18,
+      "in_scope": false,
+      "soft_matter": true,
+      "quantum_materials": false,
+      "reason": "The main contribution is an engineering method for printing stretchable electronics and sensors onto complex surfaces, using soft materials rather than investigating condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79740-x",
+      "doi": "10.1038/s41467-026-79740-x",
+      "title": "Meta-analysis reveals that plant diversity enhances cropland sustainability by affecting trophic groups and interactions",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79740-x"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 4,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is an ecological and agronomic meta-analysis of plant diversity and trophic interactions, outside condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80486-9",
+      "doi": "10.1038/s41467-026-80486-9",
+      "title": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80486-9"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 24,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The work develops a protective interface to improve battery cycling performance, a materials-chemistry and electrochemical-engineering contribution rather than a condensed-matter physics study."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79907-6",
+      "doi": "10.1038/s41467-026-79907-6",
+      "title": "Iron oxidation state and asymmetric coordination control the activity-stability tradeoff in Fe-N-C oxygen reduction catalysts",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79907-6"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 22,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The computational and experimental study concerns catalyst coordination and oxygen-reduction performance, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80314-0",
+      "doi": "10.1038/s41467-026-80314-0",
+      "title": "Myocardial Hand2 regulates cardiac trabeculation",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80314-0"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 8,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This study concerns genetic regulation of heart development, a biological question rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79786-x",
+      "doi": "10.1038/s41467-026-79786-x",
+      "title": "Crop yield response to drought-pluvial volatility over the contiguous United States",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79786-x"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 7,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The paper analyzes agricultural yield responses to climate variability, not the physics of condensed matter."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79618-y",
+      "doi": "10.1038/s41467-026-79618-y",
+      "title": "Voltage-regulated interfacial proton transfer orchestrates tandem nitrate reduction",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79618-y"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 24,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "Its main advance is electrocatalyst selectivity and ammonia-production performance, a catalysis and environmental-chemistry contribution rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79865-z",
+      "doi": "10.1038/s41467-026-79865-z",
+      "title": "Metachronal wave dynamics encode multimodal swimming in ciliated unicellular predators",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79865-z"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 12,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The work studies biological ciliary coordination and swimming behavior, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80213-4",
+      "doi": "10.1038/s41467-026-80213-4",
+      "title": "Anion-regulated frameworks enable entropy engineering in sodium halide solid electrolytes",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80213-4"
+      },
+      "has_abstract": true,
+      "decision": "selected",
+      "score": 59,
+      "in_scope": true,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This experimental study links anion-sublattice disorder and local coordination in a solid ionic conductor to sodium transport and related properties, making it a credible narrower advance in solid-state materials physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79888-6",
+      "doi": "10.1038/s41467-026-79888-6",
+      "title": "Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79888-6"
+      },
+      "has_abstract": true,
+      "decision": "selected",
+      "score": 68,
+      "in_scope": true,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is original condensed-matter research combining first-principles lattice dynamics with Raman data to address a disputed crystal structure, though its advance is relatively narrow."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79829-3",
+      "doi": "10.1038/s41467-026-79829-3",
+      "title": "Amyloid Explorer: an interactive thermodynamic atlas of amyloid fibril fold space",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79829-3"
+      },
+      "has_abstract": true,
+      "decision": "soft_matter",
+      "score": 12,
+      "in_scope": false,
+      "soft_matter": true,
+      "quantum_materials": false,
+      "reason": "The primary subject is biological amyloid fibril structure and its analysis, which is soft matter rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80284-3",
+      "doi": "10.1038/s41467-026-80284-3",
+      "title": "Lineage-specific CYP71D clusters of tandemly duplicated genes drive abietane-type diterpenoid diversification in Salvia",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80284-3"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 5,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This study concerns plant gene evolution and specialized metabolism, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79748-3",
+      "doi": "10.1038/s41467-026-79748-3",
+      "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79748-3"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 2,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The primary contribution is clinical pathology diagnosis using an AI system, outside condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79948-x",
+      "doi": "10.1038/s41467-026-79948-x",
+      "title": "Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79948-x"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 4,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This research examines neuronal epigenetic changes associated with aging and synaptic function, a biological rather than condensed-matter question."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80461-4",
+      "doi": "10.1038/s41467-026-80461-4",
+      "title": "Mature plant chloroplasts can form gyroid cubic membranes",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-05",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80461-4"
+      },
+      "has_abstract": true,
+      "decision": "soft_matter",
+      "score": 15,
+      "in_scope": false,
+      "soft_matter": true,
+      "quantum_materials": false,
+      "reason": "This is a biological study of plant chloroplast membrane architecture, not a condensed-matter physics contribution."
+    },
+    {
+      "id": "doi-10-1103-3x42-zb9r",
+      "doi": "10.1103/3x42-zb9r",
+      "title": "Odd-Even Parity of Nonlinear Hall Effects in Bilayer Graphene",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-29",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/tocsec/PRL-CondensedMatterStructureetc.xml",
+        "volume": "137",
+        "article_number": "186302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ctkf-wz2d",
+      "doi": "10.1103/ctkf-wz2d",
+      "title": "Plasmascopy of Ultrafast Hot Charge Carriers",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186906"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-yfc3-ny3b",
+      "doi": "10.1103/yfc3-ny3b",
+      "title": "Experimental Observation of Erratic Non-Hermitian Skin Effect in Phononic Crystals",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186602"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-17nh-csbr",
+      "doi": "10.1103/17nh-csbr",
+      "title": "Atomic-Scale Visualization of Quantum Phase Transition in Mixed-Valence Regime",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186201"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-vl6b-y5gz",
+      "doi": "10.1103/vl6b-y5gz",
+      "title": "When Liquids Form Membranes: Entropy-Dominated Bending Dynamics in Coacervate Vesicles",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-02",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "198201"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-k5r2-q11w",
+      "doi": "10.1103/k5r2-q11w",
+      "title": "Kekulé Superconductivity Induced by Quantum Geometry in Haldane Phases",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-03",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "196002"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ngfq-f3t7",
+      "doi": "10.1103/ngfq-f3t7",
+      "title": "First Amplitude Analysis of ${D}^{0}→{K}^{−}{π}^{0}{e}^{+}{ν}_{e}$ and Observation of ${D}^{0}→{K}_{2}^{*}(1430{)}^{−}{e}^{+}{ν}_{e}$",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-03",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "191903"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-b28p-yb2t",
+      "doi": "10.1103/b28p-yb2t",
+      "title": "Time-Dependent Density Functional Theory of Electrons and Quantum Nuclei",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-04",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "193001"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-m9hp-5h28",
+      "doi": "10.1103/m9hp-5h28",
+      "title": "Anomalously Low Thermal Conductivity in Undercoordinated Amorphous Silicon",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "196302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-qx3f-85mf",
+      "doi": "10.1103/qx3f-85mf",
+      "title": "Spatiotemporal Architecture of Energy Transfer in Wall-Bounded Turbulence",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "194001"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-z6d8-2q1g",
+      "doi": "10.1103/z6d8-2q1g",
+      "title": "Classification of Scissors Rotational Bands in Deformed Nuclei",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "192501"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-t87j-1ngl",
+      "doi": "10.1103/t87j-1ngl",
+      "title": "Intracycle Interference in Strong-Field Photoemission from a Tungsten Needle Tip",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206901"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-f92d-w6fn",
+      "doi": "10.1103/f92d-w6fn",
+      "title": "Superparamagnetism in an Interacting Nanomagnet Array: A Tale of Three Temperatures",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206701"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-g9x1-wnnd",
+      "doi": "10.1103/g9x1-wnnd",
+      "title": "Atomistic Simulation of Subcritical Crack Growth in Glass in Vacuum",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-kj1q-h9pw",
+      "doi": "10.1103/kj1q-h9pw",
+      "title": "Terahertz Switching of Two-dimensional Antiferromagnetic Order",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206702"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-zpbg-7137",
+      "doi": "10.1103/zpbg-7137",
+      "title": "Many-Body-Driven Ultrafast Exciton Relaxation Enabled by Phonon-Activated Coulomb Coupling",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-10",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206401"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-l5j1-7b4d",
+      "doi": "10.1103/l5j1-7b4d",
+      "title": "Long-Range and Short-Range Longitudinal Flow Decorrelations in the Quark-Gluon Plasma",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "202301"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-y95w-7ztb",
+      "doi": "10.1103/y95w-7ztb",
+      "title": "Lower Limit on the Double-Alpha Decay of Ra 224",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "202501"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-nn1b-pxhf",
+      "doi": "10.1103/nn1b-pxhf",
+      "title": "Grain-Scale Origin of Stick-Slip Waves in Silo Discharge: Influence of Cohesion",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "208202"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-99gj-qpbv",
+      "doi": "10.1103/99gj-qpbv",
+      "title": "Walk-on-Spheres Solution to Heterogeneous Transport Phenomena",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "207102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-qqpd-92fb",
+      "doi": "10.1103/qqpd-92fb",
+      "title": "Open-Boundary-Condition-Persistent Point-Gap Bound States in the Non-Hermitian Continuum",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-13",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206603"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-1lmr-876g",
+      "doi": "10.1103/1lmr-876g",
+      "title": "High-Heating Efficiency and Reproducibility in Double-Cone Ignition Experiments",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-16",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "215101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-8bqv-q7xn",
+      "doi": "10.1103/8bqv-q7xn",
+      "title": "Multimode Squeezing and Multipartite Entanglement Generations with Topological Protection",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-16",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "213601"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-6bb2-hy7q",
+      "doi": "10.1103/6bb2-hy7q",
+      "title": "Transformation-Induced Plasticity in Metals Activated by Shape-Memory Ceramics",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-tzk8-nqby",
+      "doi": "10.1103/tzk8-nqby",
+      "title": "Strain-Tunable Competing Polar Orders in NbOCl 2",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216801"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ljsf-xwz9",
+      "doi": "10.1103/ljsf-xwz9",
+      "title": "Dual Relaxation Modes Control Polymer Crystallization",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "218102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-yk31-1s6y",
+      "doi": "10.1103/yk31-1s6y",
+      "title": "Experimental Bounds on Phonon Tunneling across Nanoscale Vacuum Gaps",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-4wrm-gr4b",
+      "doi": "10.1103/4wrm-gr4b",
+      "title": "Two-Fluid Effects in Z-Pinch Ablation Characterized by Unified Bayesian Inversion",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "215102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-1xgg-qdyd",
+      "doi": "10.1103/1xgg-qdyd",
+      "title": "Mendonça, Jachymski, and Wang Reply",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-19",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "219302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-23c1-33d4",
+      "doi": "10.1103/23c1-33d4",
+      "title": "Geometric Confinement Enhances Bacterial Transport by Accelerating Surface-Bulk Exchange",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-25",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "228301"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-qrsg-r5nk",
+      "doi": "10.1103/qrsg-r5nk",
+      "title": "Wang, Zhang, and Nestler Reply",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-01",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "239602"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-n961-7qx3",
+      "doi": "10.1103/n961-7qx3",
+      "title": "Quantum Anomalous Hall Metals with Interface-Governed Plateau Hierarchy",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-04",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "236602"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    }
+  ],
+  "arxiv_candidates": [
+    {
+      "decision": "no_announcements_in_window",
+      "announcement_date": "2026-12-06",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2026-12-06",
+      "window": {
+        "version": "la-0600-arxiv24h-previous-journal-day-v1",
+        "timezone": "America/Los_Angeles",
+        "arxiv_start": "2026-12-05T14:00:00+00:00",
+        "arxiv_end": "2026-12-06T14:00:00+00:00",
+        "journal_publication_date": "2026-12-05"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "doi-10-1038-s41467-026-78737-w",
+      "doi": "10.1038/s41467-026-78737-w",
+      "title": "Axonal biomechanics regulates interstitial fluid and solute transport in brain white matter",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Tian Yuan, Nicolò Pecco, Wenbo Zhan, Valentina Pieri, Stefano Galvan, Riccardo Secoli, Marco Riva, Lorenzo Bello, Andrea Falini, Ferdinando Rodriguez y. Baena, Antonella Castellano, Daniele Dini",
+      "abstract": "Abstract Impaired interstitial fluid transport is increasingly implicated in neurodegenerative disease and therapeutic failure, yet its mechanistic basis remains poorly understood. Here, we present a multiscale framework that enables in vivo prediction of interstitial transport in ovine brain white matter by integrating high-resolution cytoarchitectural imaging, fluid-neuron interaction modelling, brain biomechanics, and MRI-based validation in a gyrencephalic large-animal model. We demonstrate that axonal deformability and microstructural alignment regulate convective transport pathways in white matter, and that carefully considering these factors enables accurate prediction of the spatial and temporal distribution of infused MRI tracers in ovine brains in vivo. This study establishes a mechanistic link between axonal mechanics and interstitial solute movement, highlighting how neuronal-scale mechanics shape transport in white matter and providing biomechanical insights into the ongoing debate over convection- versus diffusion-dominated transport in the brain. The framework also provides a quantitative foundation for optimising convection-enhanced drug delivery in white matter and establishes a mechanistic basis for future investigations into how tissue mechanics and microstructure may contribute to impaired interstitial transport in neurological disorders.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-78737-w",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-78737-w"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Abstract Impaired interstitial fluid transport is increasingly implicated in neurodegenerative disease and therapeutic failure, yet its mechanistic basis remains poorly understood. Here, we present a multiscale framework that enables in vivo prediction of interstitial transport in ovine brain white matter by integrating high-resolution cytoarchitectural imaging, fluid-neuron interaction modelling,",
+      "summary": "Abstract Impaired interstitial fluid transport is increasingly implicated in neurodegenerative disease and therapeutic failure, yet its mechanistic basis remains poorly understood. Here, we present a multiscale framework that enables in vivo prediction of interstitial transport in ovine brain white matter by integrating high-resolution cytoarchitectural imaging, fluid-neuron interaction modelling,",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-78737-w",
+        "in_scope": false,
+        "soft_matter": true,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 18,
+        "feature_candidate": false,
+        "reason": "This is a biological-tissue biomechanics and brain-fluid-transport study, not research whose primary contribution is condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": true,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "soft_matter",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a biological-tissue biomechanics and brain-fluid-transport study, not research whose primary contribution is condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 18,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79831-9",
+      "doi": "10.1038/s41467-026-79831-9",
+      "title": "Large and strain-free perovskite wafers for low-dose and high-resolution CT imaging",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Jinghui Han, Yuhong He, Xiangyu Ou, Mingbian Li, Chenglong Li, Haijing Hu, Weijun Li, Chao Wang, Guodong Xue, Hu Huang, Kaihui Liu, Feng Gao, Haotong Wei",
+      "abstract": "Although halide perovskites are promising candidates for next-generation X-ray detectors, achieving high-quality perovskite wafers remains challenging due to low nucleation rates and internal strain within grains. Here, we report large, strain-free perovskite wafers fabricated via ultrasonic spray coating by modulating the interfacial energy of atomized droplets. Wafer thickness can be scaled from sub-micrometers to millimeters. The shiny wafer surface shows low roughness of just a few nanometers and a tenfold reduction in surface trap density. The detector based on high-quality perovskite wafers achieves a low noise equivalent dose (NED) of 121 pGy and a high detective quantum efficiency (DQE) of 87.6%. Leveraging this compelling wafer-level performance, we further integrated the perovskite wafer with a 256×256 thin-film transistor array, demonstrating excellent computed tomography (CT) imaging capability by achieving a high spatial resolution of 21.8 lp mm−1 (modulation transfer function, MTF = 0.1) at a very low effective dose of 4.14 μSv, surpassing medical CTs. Halide perovskites could enable next-generation X-ray detectors, but producing high-quality, strain-free wafers remains difficult. Han et al. used ultrasonic spray coating to create scalable wafers and integrated them with a transistor array for low-dose, high-resolution imaging.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79831-9",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79831-9"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "Although halide perovskites are promising candidates for next-generation X-ray detectors, achieving high-quality perovskite wafers remains challenging due to low nucleation rates and internal strain within grains. Here, we report large, strain-free perovskite wafers fabricated via ultrasonic spray coating by modulating the interfacial energy of atomized droplets. Wafer thickness can be scaled from",
+      "summary": "Although halide perovskites are promising candidates for next-generation X-ray detectors, achieving high-quality perovskite wafers remains challenging due to low nucleation rates and internal strain within grains. Here, we report large, strain-free perovskite wafers fabricated via ultrasonic spray coating by modulating the interfacial energy of atomized droplets. Wafer thickness can be scaled from",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79831-9",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 24,
+        "feature_candidate": false,
+        "reason": "The central contribution is perovskite wafer fabrication and X-ray detector performance rather than a discovery about condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The central contribution is perovskite wafer fabrication and X-ray detector performance rather than a discovery about condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 24,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79950-3",
+      "doi": "10.1038/s41467-026-79950-3",
+      "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Jitao Ji, Junyi Wang, Chengting Shen, Chen Wang, Zhizhang Wang, Xueyun Li, Jiacheng Sun, Zhenxing Sun, Kelan Chen, Xian Long, Yuxin Ma, Xiangfei Chen, Weiji He, Shining Zhu, Tao Li",
+      "abstract": "The pursuit of comprehensive situational awareness in advanced sensing applications necessitates a shift towards multi-dimensional perception beyond the conventional ranging and intensity data provided by light detection and ranging (LiDAR). Polarization, as a fundamental property of light highly sensitive to object’s surface morphology and material, showcases a significant sensing dimension. However, it remains elusive in existing LiDAR systems due to the challenges in miniaturization and operational convenience. Here, we propose a polarization LiDAR that empowers frequency-modulated continuous wave (FMCW) ranging with polarization analysis through integrating a metalens-based polarimeter. This synergistic approach enables the single-shot extraction of all Stokes parameters, realizing simultaneous acquisition of distance, velocity, and polarization information. Crucially, we demonstrate the utility of polarization LiDAR in resolving the unambiguous separation of real objects from reflected artifacts. This work establishes a practical framework for enhancing the functionalities of LiDAR, potentially paving the way for next-generation intelligent driving and high-precision metrology. A metasurface-integrated polarization FMCW LiDAR simultaneously measures distance, velocity, and full-Stokes polarization information, enabling multidimensional perception and distinguishing real objects from virtual images.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79950-3",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79950-3"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "The pursuit of comprehensive situational awareness in advanced sensing applications necessitates a shift towards multi-dimensional perception beyond the conventional ranging and intensity data provided by light detection and ranging (LiDAR). Polarization, as a fundamental property of light highly sensitive to object’s surface morphology and material, showcases a significant sensing dimension. Howe",
+      "summary": "The pursuit of comprehensive situational awareness in advanced sensing applications necessitates a shift towards multi-dimensional perception beyond the conventional ranging and intensity data provided by light detection and ranging (LiDAR). Polarization, as a fundamental property of light highly sensitive to object’s surface morphology and material, showcases a significant sensing dimension. Howe",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79950-3",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 8,
+        "feature_candidate": false,
+        "reason": "This is optical sensing and LiDAR system engineering, not a study of condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is optical sensing and LiDAR system engineering, not a study of condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 8,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80175-7",
+      "doi": "10.1038/s41467-026-80175-7",
+      "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Li Shao, Qitong Ye, Tongzhou Wang, Xiaokun Sheng, Yipu Liu, Lei Shi, Jihong Li, Xiaopeng Han, Yida Deng",
+      "abstract": "The practical deployment of seawater electrolysis is fundamentally limited by the difficulty of simultaneously achieving fast oxygen evolution kinetics and sustaining resistance to chloride-induced corrosion at the anode. Here we demonstrate an electronic regulation strategy that intrinsically couples catalytic activity and chloride tolerance through spin-state engineering of transition-metal oxides. By incorporating high-valent metal dopants into cobalt oxides, the low-spin Co3+ configuration is destabilized and driven toward an intermediate-spin state, generating a localized electron-rich microenvironment at the catalyst surface. This electronic reconstruction electrostatically suppresses chloride adsorption while strengthening metal–oxygen covalency, enabling a heterogeneous oxygen intermediate coupling mechanism. As a result, the catalyst can maintain stable oxygen evolution reaction for over 8600 hours under three-electrode testing conditions at an industrially relevant current density of 500 mA cm−2 in alkaline seawater, and the assembled anion exchange membrane water electrolyzer achieves efficient operation under industrial water electrolysis conditions. These results establish electronic microenvironment control as an effective route to regulate oxygen evolution pathways and durability in complex seawater electrolytes. Seawater electrolysis is limited by slow oxygen evolution and chloride corrosion. Here, the authors report a spin-state engineering strategy in cobalt oxides that suppresses chloride adsorption, enabling efficient and durable seawater electrolysis.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80175-7",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80175-7"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Magnetism",
+      "summary_en": "The practical deployment of seawater electrolysis is fundamentally limited by the difficulty of simultaneously achieving fast oxygen evolution kinetics and sustaining resistance to chloride-induced corrosion at the anode. Here we demonstrate an electronic regulation strategy that intrinsically couples catalytic activity and chloride tolerance through spin-state engineering of transition-metal oxid",
+      "summary": "The practical deployment of seawater electrolysis is fundamentally limited by the difficulty of simultaneously achieving fast oxygen evolution kinetics and sustaining resistance to chloride-induced corrosion at the anode. Here we demonstrate an electronic regulation strategy that intrinsically couples catalytic activity and chloride tolerance through spin-state engineering of transition-metal oxid",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80175-7",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 34,
+        "feature_candidate": false,
+        "reason": "Although it invokes oxide spin states, the primary advance is electrochemical catalyst activity and durability rather than a substantive condensed-matter physics result.",
+        "physics_advance": "The authors report that shifting cobalt toward an intermediate-spin state creates an electron-rich surface environment that suppresses chloride adsorption and supports a different oxygen-evolution pathway."
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "The authors report that shifting cobalt toward an intermediate-spin state creates an electron-rich surface environment that suppresses chloride adsorption and supports a different oxygen-evolution pathway.",
+      "ai_in_scope": false,
+      "relevance_reason": "Although it invokes oxide spin states, the primary advance is electrochemical catalyst activity and durability rather than a substantive condensed-matter physics result.",
+      "relevance_method": "semantic",
+      "relevance_score": 34,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80070-1",
+      "doi": "10.1038/s41467-026-80070-1",
+      "title": "DNA residence time sets an upper size limit for Wadjet plasmid restriction",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Hon Wing Liu, Biswajit Pradhan, Florian Roisné-Hamelin, Roel Oldenkamp, Rachel Hope, Alice Deshayes, Ophélie J. Gosselin, Andrea Vettiger, Eugene Kim, Stephan Gruber",
+      "abstract": "Abstract Wadjet-type SMC complexes are prokaryotic defence systems that restrict plasmid DNA. They harness DNA loop extrusion to recognize DNA by size, cleaving smaller circles only once they have been completely extruded. How larger DNA molecules escape restriction remains unclear. Using an E. coli Wadjet (ecJET), we demonstrate that restriction events become increasingly sporadic as plasmid size increases. Through the discovery of hyperactive variants that can efficiently restrict &gt;150 kb plasmids, we reveal that a finite ecJET DNA residence time sets its target size range, with the stability of the ecJET neck gate emerging as a possible molecular determinant. Restriction outcomes of natural plasmids can be influenced by toxin-antitoxin systems that trigger cell death upon plasmid loss, and putative cis -acting elements overriding size-based predictions. We show that plasmids implicated in antimicrobial resistance spread are vulnerable to restriction by hyperactive Wadjets, demonstrating potential in biotechnological applications.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80070-1",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80070-1"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Abstract Wadjet-type SMC complexes are prokaryotic defence systems that restrict plasmid DNA. They harness DNA loop extrusion to recognize DNA by size, cleaving smaller circles only once they have been completely extruded. How larger DNA molecules escape restriction remains unclear. Using an E. coli Wadjet (ecJET), we demonstrate that restriction events become increasingly sporadic as plasmid size",
+      "summary": "Abstract Wadjet-type SMC complexes are prokaryotic defence systems that restrict plasmid DNA. They harness DNA loop extrusion to recognize DNA by size, cleaving smaller circles only once they have been completely extruded. How larger DNA molecules escape restriction remains unclear. Using an E. coli Wadjet (ecJET), we demonstrate that restriction events become increasingly sporadic as plasmid size",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80070-1",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 9,
+        "feature_candidate": false,
+        "reason": "This is a molecular biology study of bacterial plasmid restriction, outside condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a molecular biology study of bacterial plasmid restriction, outside condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 9,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79842-6",
+      "doi": "10.1038/s41467-026-79842-6",
+      "title": "Nanostructured indium tin oxide interfacial contact layers for enhanced light harvesting and carrier transport in all-perovskite tandems",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Shun Zhou, Dexin Pu, Ze Zhang, Shining Zhang, Kexin Ming, Guang Li, Weiqing Chen, Wei Ai, Qingxian Lin, Hongyi Fang, Yinghao Xu, Kailian Dong, Hongsen Cui, Shuxin Wang, Jiahao Wang, Yingying Xu, Fang Yao, Zhenhua Yu, Zhe Kong, Guojia Fang, Weijun Ke",
+      "abstract": "Tin–lead (Sn–Pb) perovskite solar cells (PSCs) serve as crucial bottom sub-cells in all-perovskite tandem architectures. However, their performance is hindered by the conflicting requirements of thick absorbers for efficient near-infrared light harvesting and short carrier diffusion lengths, as well as by the drawbacks of conventional planar poly(3,4-ethylenedioxythiophene):poly(styrene sulfonate) hole transport layers, including parasitic absorption, inefficient carrier transport, and chemical instability. Here, we develop nanostructured mesoporous interfacial contact layers (MICLs) based on ultraviolet-activated indium tin oxide nanocrystals fabricated through solvent engineering. The resulting indium tin oxide-based interfacial contact layers provide favorable energy-level alignment, enhanced near-infrared transmittance, efficient carrier transport, and regulated buried-interface morphology, thereby overcoming diffusion constraints and suppressing parasitic near-infrared absorption in thick Sn–Pb light absorbers. As a result, the optimized devices achieved power conversion efficiencies of 23.72% for single-junction Sn–Pb PSCs and 29.20% (two-terminal, certified 28.85%) and 29.55% (four-terminal) for all-perovskite tandems, alongside markedly enhanced stability. This approach provides a practical pathway to efficient and durable Sn–Pb PSCs, advancing the realization of high-performance all-perovskite tandem solar cells. Tin–lead perovskite solar cells require thick absorbers but face limited charge transport and unstable interfaces. Zhou et al. develop nanostructured indium tin oxide contact layers, enabling efficient, stable single-junction and tandem solar cells.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79842-6",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79842-6"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Tin–lead (Sn–Pb) perovskite solar cells (PSCs) serve as crucial bottom sub-cells in all-perovskite tandem architectures. However, their performance is hindered by the conflicting requirements of thick absorbers for efficient near-infrared light harvesting and short carrier diffusion lengths, as well as by the drawbacks of conventional planar poly(3,4-ethylenedioxythiophene):poly(styrene sulfonate)",
+      "summary": "Tin–lead (Sn–Pb) perovskite solar cells (PSCs) serve as crucial bottom sub-cells in all-perovskite tandem architectures. However, their performance is hindered by the conflicting requirements of thick absorbers for efficient near-infrared light harvesting and short carrier diffusion lengths, as well as by the drawbacks of conventional planar poly(3,4-ethylenedioxythiophene):poly(styrene sulfonate)",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79842-6",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 34,
+        "feature_candidate": false,
+        "reason": "The primary contribution is optimizing contact layers and device performance in perovskite solar cells, without an independent substantial discovery about condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary contribution is optimizing contact layers and device performance in perovskite solar cells, without an independent substantial discovery about condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 34,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80141-3",
+      "doi": "10.1038/s41467-026-80141-3",
+      "title": "Directly harvesting atmospheric ppm-level NO2 into electricity",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Jin Zhou, Qiangqiang Wang, Da Liu, Yufei He, Runhan Niu, Xinqiang Wang, Wengang Cui, Wenping Sun, Mingxia Gao, Xuebin Yu, Dalin Sun, Renbing Wu, Hongge Pan",
+      "abstract": "Directly capturing NO2 from exhaust streams while simultaneously generating electricity represents a viable approach for advancing sustainable environmental technologies. However, the strong oxidizing and corrosive nature of NO2, together with its typically low ppm-level concentration in exhaust gases, greatly hinders its efficient and durable removal from the atmosphere. Herein, we demonstrate that poly(2,3-dichloro-1,4-naphthoquinone-1,5-diaminonaphthalene)-Zn complex with a reversible chelation structure exhibits strong affinity and catalytic reducibility toward NO2. Accordingly, we develop an NO2-harvesting electricity-generation module capable of capturing NO2 at concentrations as low as 0.4 ppm and continuously converting its chemical energy into electricity under ambient conditions. This work provides a route integrating pollution mitigation with energy generation. Converting air pollutants into usable energy is a compelling but difficult goal. Here, authors develop a module that uses a zinc based organic electrode to chemically capture NO2 and convert it into electrical energy at concentrations as low as 0.4 ppm.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80141-3",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80141-3"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Directly capturing NO2 from exhaust streams while simultaneously generating electricity represents a viable approach for advancing sustainable environmental technologies. However, the strong oxidizing and corrosive nature of NO2, together with its typically low ppm-level concentration in exhaust gases, greatly hinders its efficient and durable removal from the atmosphere. Herein, we demonstrate th",
+      "summary": "Directly capturing NO2 from exhaust streams while simultaneously generating electricity represents a viable approach for advancing sustainable environmental technologies. However, the strong oxidizing and corrosive nature of NO2, together with its typically low ppm-level concentration in exhaust gases, greatly hinders its efficient and durable removal from the atmosphere. Herein, we demonstrate th",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80141-3",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 24,
+        "feature_candidate": false,
+        "reason": "The work centers on a chemical pollutant-capture and electricity-generation module rather than a condensed-matter physics question.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The work centers on a chemical pollutant-capture and electricity-generation module rather than a condensed-matter physics question.",
+      "relevance_method": "semantic",
+      "relevance_score": 24,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79678-0",
+      "doi": "10.1038/s41467-026-79678-0",
+      "title": "Reversible control of T cell exhaustion by NR4A transcription factors revealed through targeted protein degradation",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Erik Ehinger, Kristy C. Perez, Emi Sanchez, Barsha Dash, Bruno Villalobos Reveles, Leo J. Arteaga-Vazquez, Eric Johnson, Anjana Rao, Patrick G. Hogan",
+      "abstract": "Tumor-infiltrating CD8+ T cells progressively lose effector function and upregulate inhibitory receptors, a dysfunctional state known as exhaustion. NR4A transcription factors are key regulators of this state, but whether each family member (NR4A1, NR4A2, NR4A3) is continuously required to sustain exhaustion and how their functions differ remains unclear. Here, we use degron-based systems to acutely and reversibly deplete each NR4A protein in mouse and human CD8+ T cells. We demonstrate that individual NR4A proteins are required to suppress effector cytokines and maintain co-inhibitory receptor expression. Acute degradation of each NR4A reverses these features and reveals distinct and overlapping effects on effector, memory, and exhaustion programs. Through CRISPR-mediated gene editing in human CD8+ T cells, we show that NR4A degradation enhances cytokine expression and alters inhibitory receptor expression under chronic stimulation. These findings establish that NR4A-dependent features of exhaustion are dynamically maintained and identify targeted NR4A degradation as a potential strategy for restoring CD8+ T cell function in cancer. The NR4A family of transcription factors drive CD8+ T cell exhaustion downstream of NFAT. However, the individual contribution of each NR4A protein is still elusive. Here, the authors achieve acute and reversible depletion of individual NR4A proteins in mouse and primary human T cells, dissecting shared and non-redundant functions of NR4A factors in promoting features of T cell exhaustion.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79678-0",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79678-0"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Tumor-infiltrating CD8+ T cells progressively lose effector function and upregulate inhibitory receptors, a dysfunctional state known as exhaustion. NR4A transcription factors are key regulators of this state, but whether each family member (NR4A1, NR4A2, NR4A3) is continuously required to sustain exhaustion and how their functions differ remains unclear. Here, we use degron-based systems to acute",
+      "summary": "Tumor-infiltrating CD8+ T cells progressively lose effector function and upregulate inhibitory receptors, a dysfunctional state known as exhaustion. NR4A transcription factors are key regulators of this state, but whether each family member (NR4A1, NR4A2, NR4A3) is continuously required to sustain exhaustion and how their functions differ remains unclear. Here, we use degron-based systems to acute",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79678-0",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 8,
+        "feature_candidate": false,
+        "reason": "This is a study of T-cell regulation and cancer immunology, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a study of T-cell regulation and cancer immunology, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 8,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80378-y",
+      "doi": "10.1038/s41467-026-80378-y",
+      "title": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Ander Ramos-Caballero, Sara Insausti, Juan García Valero, Ainhoa Goenaga, Carla Amador-Hernández, Luis Fonseca-Ornelas, Lina Susana Silva-Bermudez, Arkaitz Cano, Noelia Sandoval-Hellín, Isabel Gris-Cárdenas, Matthias Peipp, Patricia Pérez-Galán, José L. Nieva, Edurne Rujas",
+      "abstract": "Monoclonal antibody therapies are essential cancer treatments, with binding affinity playing a critical role in determining efficacy and dosage. Rituximab, a standard therapy for B-cell malignancies, targets the membrane protein CD20. However, clinical outcomes are often limited by resistance mechanisms that reduce antigen density, impairing antibody binding and effector function. Optimizing affinity toward CD20 is particularly challenging given its small, membrane-proximal epitope and restricted accessibility. In this study, we address this limitation by grafting a polycyclic aromatic compound onto Rituximab to enhance CD20 recognition. This chemical modification stabilizes antibody-antigen interactions through lipid-mediated engagement, resulting in enhanced C1q recruitment, complement activation, and tumor cell death in B lymphoma cell lines and follicular lymphoma patient-derived lymphoma spheroids. Importantly, these enhancements translate into superior antitumor efficacy in vivo, accompanied by sustained complement activation and remodeling of the tumor microenvironment. These findings highlight a promising strategy to optimize Rituximab and, more broadly, to improve antibody binding to membrane-proximal and otherwise difficult-to-target epitopes. Enhancing antibody binding to CD20 remains challenging due to its small, membrane proximal epitope. The authors here show that grafting a polycyclic aromatic compound onto rituximab promotes lipid-mediated engagement, strengthens complement activation, and improves antitumor activity.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80378-y",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80378-y"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Superconductivity",
+      "summary_en": "Monoclonal antibody therapies are essential cancer treatments, with binding affinity playing a critical role in determining efficacy and dosage. Rituximab, a standard therapy for B-cell malignancies, targets the membrane protein CD20. However, clinical outcomes are often limited by resistance mechanisms that reduce antigen density, impairing antibody binding and effector function. Optimizing affin",
+      "summary": "Monoclonal antibody therapies are essential cancer treatments, with binding affinity playing a critical role in determining efficacy and dosage. Rituximab, a standard therapy for B-cell malignancies, targets the membrane protein CD20. However, clinical outcomes are often limited by resistance mechanisms that reduce antigen density, impairing antibody binding and effector function. Optimizing affin",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80378-y",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 8,
+        "feature_candidate": false,
+        "reason": "The primary advance is antibody modification and antitumor efficacy, which belongs to biomedical research rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary advance is antibody modification and antitumor efficacy, which belongs to biomedical research rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 8,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79531-4",
+      "doi": "10.1038/s41467-026-79531-4",
+      "title": "Recovery Dynamics and Operational Stability of Proton-Irradiated Perovskite Solar Cells",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Minwoo Lee, Youngmin Kim, Dong Gyu Lee, Chanhyeok Kim, Kihoon Kim, Jinsoo Park, Sangheon Lee, Dong Hoe Kim, Bong Joo Kang, Jun Hyeok Choi, Jincheol Kim, Jan Seidel, Martin A. Green, Tae Kyung Lee, Xiaojing Hao, Hanul Min, Jae Sung Yun",
+      "abstract": "Abstract Perovskite solar cells are promising for space power owing to their ability to recover much of their performance after proton irradiation. However, it remains unclear how the damaged material changes during recovery and whether restored efficiency means that the device has fully recovered. Here we show that controlled cesium incorporation changes both the initial radiation response and the subsequent recovery of formamidinium-based perovskite solar cells. Cesium reduces structural and performance losses after irradiation. However, higher cesium content leads to less complete recovery. Combined structural, chemical, electronic, and computational analyses indicate partial reconstruction of the damaged local chemical environment during storage. Despite recovering much of their initial efficiency, the devices retain altered charge-carrier behavior and show different degradation rates during continuous operation. These results show that recovered efficiency alone does not fully describe radiation resilience and that post-irradiation recovery should be evaluated together with the stability of the recovered device under operation.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79531-4",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79531-4"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Abstract Perovskite solar cells are promising for space power owing to their ability to recover much of their performance after proton irradiation. However, it remains unclear how the damaged material changes during recovery and whether restored efficiency means that the device has fully recovered. Here we show that controlled cesium incorporation changes both the initial radiation response and th",
+      "summary": "Abstract Perovskite solar cells are promising for space power owing to their ability to recover much of their performance after proton irradiation. However, it remains unclear how the damaged material changes during recovery and whether restored efficiency means that the device has fully recovered. Here we show that controlled cesium incorporation changes both the initial radiation response and th",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79531-4",
+        "in_scope": true,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 61,
+        "feature_candidate": false,
+        "reason": "The study examines structural and electronic changes in solid perovskite absorbers after irradiation, establishing a materials-physics result beyond reporting device efficiency alone.",
+        "physics_advance": "Cesium content affects both proton-irradiation damage and recovery, and recovered efficiency can coexist with altered carrier behavior and subsequent operational degradation."
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "global_editorial_rejected",
+      "physics_advance": "Cesium content affects both proton-irradiation damage and recovery, and recovered efficiency can coexist with altered carrier behavior and subsequent operational degradation.",
+      "ai_in_scope": true,
+      "relevance_reason": "The study examines structural and electronic changes in solid perovskite absorbers after irradiation, establishing a materials-physics result beyond reporting device efficiency alone.",
+      "relevance_method": "semantic",
+      "relevance_score": 61,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79180-7",
+      "doi": "10.1038/s41467-026-79180-7",
+      "title": "Breaking ties with land drives axial functional convergence and repatterning in aquatic mammals",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Amandine Gillet, Catherine R. C. Strong, Katrina E. Jones, Stephanie E. Pierce",
+      "abstract": "Abstract Mammalian reinvasions of aquatic environments represent some of the most dramatic locomotor transitions in vertebrate history. Shifts from limb-based to axial-powered propulsion in response to an aquatic lifestyle triggered profound morphological changes, but their impact on vertebral function remains unclear. Here, we integrate data on intervertebral joint mobility and flexibility with vertebral shape data from terrestrial, semi-aquatic, and obligate aquatic mammals to determine how backbone function evolves across the land-to-water transition. We demonstrate that obligate aquatic mammals utilizing fluke-powered propulsion exhibit a convergent reorganization of vertebral functional patterns, with mobility restricted to the caudal region. In contrast, semi-aquatic mammals follow two distinct trajectories: quadrupedal species retain terrestrial-like vertebral function with high precaudal mobility, whereas non-quadrupedal species exhibit intermediate properties with reduced mobility in the anterior backbone. These findings suggest functional evolution of the mammalian backbone is triggered not by the acquisition of an aquatic lifestyle per se, but by the loss of quadrupedal locomotion and transition to fluke-powered swimming. Moreover, we demonstrate that loss of quadrupedality is accompanied by changes in correlations between vertebral morphology and functional properties. Ultimately, this study establishes the foundations to interpret vertebral function across land-to-water transitions and reconstruct locomotor evolution in the fossil record.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79180-7",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79180-7"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Correlated Electrons",
+      "summary_en": "Abstract Mammalian reinvasions of aquatic environments represent some of the most dramatic locomotor transitions in vertebrate history. Shifts from limb-based to axial-powered propulsion in response to an aquatic lifestyle triggered profound morphological changes, but their impact on vertebral function remains unclear. Here, we integrate data on intervertebral joint mobility and flexibility with v",
+      "summary": "Abstract Mammalian reinvasions of aquatic environments represent some of the most dramatic locomotor transitions in vertebrate history. Shifts from limb-based to axial-powered propulsion in response to an aquatic lifestyle triggered profound morphological changes, but their impact on vertebral function remains unclear. Here, we integrate data on intervertebral joint mobility and flexibility with v",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79180-7",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 5,
+        "feature_candidate": false,
+        "reason": "This is a comparative vertebrate morphology and locomotor-evolution study, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a comparative vertebrate morphology and locomotor-evolution study, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 5,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79808-8",
+      "doi": "10.1038/s41467-026-79808-8",
+      "title": "Stretchable free-form 3D electronics via on-demand direct conformal printing of liquid metal particles",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Je Hyeong Kim, Kyunghyun Kim, Jongwan Kim, Eunu Kim, Minyong Park, Minhyung Lee, Minu Kim, Joohyun Park, Junil Ryu, Hojin Lee, Dong Jun Kim, Jun Chang Yang, Jaeyeon Pyo, Ji Tae Hong, Taek-Soo Kim, Hyoungsoo Kim, Haeshin Lee, Sanha Kim, Seung Kwon Seol, Steve Park",
+      "abstract": "Three-dimensional electronics enable electronic functionality to be integrated directly onto complex three-dimensional surfaces. However, monolithic integration of stretchable circuits on free-form geometries remains challenging due to the lack of a conformal printing strategy capable of producing stretchable, mechanically robust and electrically stable electrodes. Here, we introduce sticky liquid metal particles and speed-adaptive conformal printing to address this challenge. A Newtonian ink containing a polydopamine-based binary solvent generates evaporation-driven Marangoni flow, enabling uniform particle deposition on surfaces inclined up to 60°. Polydopamine-mediated adhesion forms robust conductive networks with an adhesion energy of 25 J m⁻², stretchability up to 1,200% and a gauge factor of 0.0127 at 100% strain. Dynamically adjusting printing speed according to local slopes maintains uniform linewidths across complex topographies. We demonstrate stretchable free-form displays and an octopus-inspired soft robot with integrated tactile and thermal sensing, establishing a route to directly integrating stretchable electronics onto complex, deformable free-form surfaces. Monolithic integration of stretchable circuits on various geometries remains challenging as there is a lack of conformal printing methods. Here, the authors report a liquid metal particle ink and a speed-adaptive, uniform printing method directly onto complex geometries for stretchable free-form 3D electronics.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79808-8",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79808-8"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Thermal & Thermoelectric",
+      "summary_en": "Three-dimensional electronics enable electronic functionality to be integrated directly onto complex three-dimensional surfaces. However, monolithic integration of stretchable circuits on free-form geometries remains challenging due to the lack of a conformal printing strategy capable of producing stretchable, mechanically robust and electrically stable electrodes. Here, we introduce sticky liquid",
+      "summary": "Three-dimensional electronics enable electronic functionality to be integrated directly onto complex three-dimensional surfaces. However, monolithic integration of stretchable circuits on free-form geometries remains challenging due to the lack of a conformal printing strategy capable of producing stretchable, mechanically robust and electrically stable electrodes. Here, we introduce sticky liquid",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79808-8",
+        "in_scope": false,
+        "soft_matter": true,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 18,
+        "feature_candidate": false,
+        "reason": "The main contribution is an engineering method for printing stretchable electronics and sensors onto complex surfaces, using soft materials rather than investigating condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": true,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "soft_matter",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The main contribution is an engineering method for printing stretchable electronics and sensors onto complex surfaces, using soft materials rather than investigating condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 18,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79740-x",
+      "doi": "10.1038/s41467-026-79740-x",
+      "title": "Meta-analysis reveals that plant diversity enhances cropland sustainability by affecting trophic groups and interactions",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Yusha Wang, Ruwen Li, Yongping Zhou, Lerong Shi, Ben A. Woodcock, Shinichi Nakagawa, Sergio Rasmann, Lishan Zhu, Guojun Qi, Yanyan Bai, Jiali Zhang, Qinglu Zhang, Zhenqiang Qin, Hongsong Chen, Anne-Violette Lavoir, Huihua Tan, Nian-Feng Wan, Zhongshi Zhou",
+      "abstract": "Abstract Plant diversity has been widely shown to be a predictor of primary productivity and a driver of key ecosystem functions, including those relating to herbivory, predation and trophic interactions. Much research has focused on natural or semi-natural systems; however, a global synthesis for crop systems typically managed as monocultures is lacking. Here, we conduct a meta-analysis of 1,524 pairwise comparisons from 193 studies investigating the effects of plant diversity on crops, invertebrate herbivores, and their natural enemies. We found that, on average, increasing plant diversity benefited natural enemies by 51.1%, reduced herbivore performance by 16.0%, and boosted crop production by 25.7% when compared with monocultures. These effects were common to herbaceous, woody, food and cash crops. They were also seen in response to different plant diversification strategies, including intercropping, cover cropping, and sown field margins. Using mediation analysis of bi-trophic interactions, we show that plant diversity indirectly promoted crop performance via reduced herbivore pressure, while analysis of tri-trophic interactions showed a direct positive effect on crop performance and enhancement of natural enemy populations. This synthesis of plant-herbivore interactions and predator recruitment based on field-tested agronomic diversification practices has provided a predictive framework to support optimization of global biodiversity-based farming systems.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79740-x",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79740-x"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Abstract Plant diversity has been widely shown to be a predictor of primary productivity and a driver of key ecosystem functions, including those relating to herbivory, predation and trophic interactions. Much research has focused on natural or semi-natural systems; however, a global synthesis for crop systems typically managed as monocultures is lacking. Here, we conduct a meta-analysis of 1,524 ",
+      "summary": "Abstract Plant diversity has been widely shown to be a predictor of primary productivity and a driver of key ecosystem functions, including those relating to herbivory, predation and trophic interactions. Much research has focused on natural or semi-natural systems; however, a global synthesis for crop systems typically managed as monocultures is lacking. Here, we conduct a meta-analysis of 1,524 ",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79740-x",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 4,
+        "feature_candidate": false,
+        "reason": "This is an ecological and agronomic meta-analysis of plant diversity and trophic interactions, outside condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is an ecological and agronomic meta-analysis of plant diversity and trophic interactions, outside condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 4,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80486-9",
+      "doi": "10.1038/s41467-026-80486-9",
+      "title": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Fan Bu, Ting Zhang, Wenbo Zhao, Yong Gao, Qiwen Wu, Jipeng Chen, Jingzhu Chen, Ru Shen, Cao Guan",
+      "abstract": "Achieving low-temperature Zn-ion battery with stable cycling and high rate performance is challenged by corrosion and uneven ion migration. Herein, inspired by plant-derived protectives, we report a sustainable interface derived from renewable raw lacquer with low-energy fabrication process, which implements a molecular sieving effect on Zn surface at low temperatures. The bio-derived interface with functional phenolic hydroxyl groups sieves Zn2+ ions to ensure dendrite-free deposition, while long carbon chains exclude corrosive anions to suppress side reactions. As a result, corrosion is prevented and Zn (002) deposition is achieved, and the Zn electrode shows stable Zn plating/stripping for 9800 h at 1 mA cm−2/0.5 mAh cm−2 and 660 h at a high rate of 5 mA cm−2/2.5 mAh cm−2 under −40 °C, which is competitive to some recent relevant reports. A stable full battery with long cycling life of 25,000 cycles at a high rate of 5 A g−1 (~50 mAh g−1) is also demonstrated under −50 °C. Low-temperature Zn-ion batteries are limited by corrosion and uneven Zn deposition. Here, authors develop a raw lacquer-derived interface that implements a molecular sieving effect, enabling stable and high-rate Zn-ion battery operation at −50 °C.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80486-9",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80486-9"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "Achieving low-temperature Zn-ion battery with stable cycling and high rate performance is challenged by corrosion and uneven ion migration. Herein, inspired by plant-derived protectives, we report a sustainable interface derived from renewable raw lacquer with low-energy fabrication process, which implements a molecular sieving effect on Zn surface at low temperatures. The bio-derived interface wi",
+      "summary": "Achieving low-temperature Zn-ion battery with stable cycling and high rate performance is challenged by corrosion and uneven ion migration. Herein, inspired by plant-derived protectives, we report a sustainable interface derived from renewable raw lacquer with low-energy fabrication process, which implements a molecular sieving effect on Zn surface at low temperatures. The bio-derived interface wi",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80486-9",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 24,
+        "feature_candidate": false,
+        "reason": "The work develops a protective interface to improve battery cycling performance, a materials-chemistry and electrochemical-engineering contribution rather than a condensed-matter physics study.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The work develops a protective interface to improve battery cycling performance, a materials-chemistry and electrochemical-engineering contribution rather than a condensed-matter physics study.",
+      "relevance_method": "semantic",
+      "relevance_score": 24,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79907-6",
+      "doi": "10.1038/s41467-026-79907-6",
+      "title": "Iron oxidation state and asymmetric coordination control the activity-stability tradeoff in Fe-N-C oxygen reduction catalysts",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Tongwei Wu, Xiaoxi Guo, Yao Sun, Peng Yu, Fei Li, Yanning Zhang, Xiaobin Niu, Haitao Peng, Bo Yuan, Laiquan Li, Lin Tian, Yuen Wu, Limin Liu",
+      "abstract": "Fe-N-C catalysts are the most promising non-precious alternatives to platinum group metals for oxygen reduction reaction (ORR) in proton-exchange membrane fuel cells. However, their practical application is significantly limited by the intrinsic trade-off between activity and stability. Herein, we propose an advanced integrated framework that combines artificial intelligence large language models with operational density functional theory calculations to elucidate the factors controlling the ORR activity-stability trade-off in Fe-N-C catalysts under acidic conditions. The results show that Fe single atoms coordinated with asymmetric N atoms possess the optimal Fe-N bond strength, significantly improving activity and stability of Fe-N-C catalysts for acidic ORR. Leveraging computational guidance, we attempt to synthesize Fe-N-C catalysts featuring FeN4 site with asymmetric N coordination. The resulting catalyst delivers an enhancement in acidic ORR activity (half-wave potential of 0.827 V vs. reversible hydrogen electrode), while maintaining improved cycling stability (<3% activity loss after 30,000 cycles). This work unveils the atomic-scale mechanisms controlling the trade-off between acidic ORR activity and stability in Fe-N-C catalysts, paving the way for accelerating discovery of more active and durable Fe-N-C catalysts. Balancing acidic oxygen reduction activity and stability is a longstanding challenge for Fe-N-C catalysts. Here, the authors integrate large language models and density functional theory to reveal that Fe oxidation state and asymmetric coordination dictate this activity-stability tradeoff.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79907-6",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79907-6"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Fe-N-C catalysts are the most promising non-precious alternatives to platinum group metals for oxygen reduction reaction (ORR) in proton-exchange membrane fuel cells. However, their practical application is significantly limited by the intrinsic trade-off between activity and stability. Herein, we propose an advanced integrated framework that combines artificial intelligence large language models ",
+      "summary": "Fe-N-C catalysts are the most promising non-precious alternatives to platinum group metals for oxygen reduction reaction (ORR) in proton-exchange membrane fuel cells. However, their practical application is significantly limited by the intrinsic trade-off between activity and stability. Herein, we propose an advanced integrated framework that combines artificial intelligence large language models ",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79907-6",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 22,
+        "feature_candidate": false,
+        "reason": "The computational and experimental study concerns catalyst coordination and oxygen-reduction performance, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The computational and experimental study concerns catalyst coordination and oxygen-reduction performance, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 22,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80314-0",
+      "doi": "10.1038/s41467-026-80314-0",
+      "title": "Myocardial Hand2 regulates cardiac trabeculation",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Yanli Xu, Adrija Adhikary, Rupal Gehlot, Tonatiuh Molina-Villa, Marga Albu, Radhan Ramadass, Hans-Martin Maischein, Kenny Mattonet, Khrievono Kikhi, Stefan Günther, Didier Y. R. Stainier",
+      "abstract": "Abstract During cardiac trabeculation, some compact layer cardiomyocytes delaminate to form complex multicellular ridges in the ventricular wall. However, much remains to be elucidated about the cellular and molecular mechanisms underlying this process. Here, we first show that the bHLH transcription factor gene hand2 , which plays key roles in cardiac development, is expressed in both the myocardium and endocardium in zebrafish embryos. Since hand2 -null zebrafish fail to form a heart tube, we generated a hand2 floxed allele to dissect its function in specific cell types. Deleting hand2 in cardiomyocytes (CMs) leads to specific defects in trabecular formation, specifically premature CM delamination and subsequently a failure to form clear multicellular ridges. Using genetic mosaics, we found that Hand2 regulates CM behavior cell-autonomously. Notably, we also observed increased CM proliferation upon deleting hand2 in the myocardium. Furthermore, we found that hand2 -/- CMs, unlike their wild-type counterparts, do not require Erbb2 signaling or cardiac contractility to become part of the trabecular layer. Altogether, these data provide additional insight into the multiple roles of Hand2 during cardiac development.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80314-0",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80314-0"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Abstract During cardiac trabeculation, some compact layer cardiomyocytes delaminate to form complex multicellular ridges in the ventricular wall. However, much remains to be elucidated about the cellular and molecular mechanisms underlying this process. Here, we first show that the bHLH transcription factor gene hand2 , which plays key roles in cardiac development, is expressed in both the myocard",
+      "summary": "Abstract During cardiac trabeculation, some compact layer cardiomyocytes delaminate to form complex multicellular ridges in the ventricular wall. However, much remains to be elucidated about the cellular and molecular mechanisms underlying this process. Here, we first show that the bHLH transcription factor gene hand2 , which plays key roles in cardiac development, is expressed in both the myocard",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80314-0",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 8,
+        "feature_candidate": false,
+        "reason": "This study concerns genetic regulation of heart development, a biological question rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This study concerns genetic regulation of heart development, a biological question rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 8,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79786-x",
+      "doi": "10.1038/s41467-026-79786-x",
+      "title": "Crop yield response to drought-pluvial volatility over the contiguous United States",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Yichan Li, Linyin Cheng, Yaqian He, Brad G. Peter, Di Yang, Song Feng",
+      "abstract": "Droughts and floods pose significant threats to agricultural productivity and food security globally. However, the impacts of consecutive drought-flood transitions on crop yields remain poorly understood. Here, we examine corn and soybean crop yield responses to drought-pluvial volatility across the contiguous United States using the superposed epoch analysis. We analyze yield anomalies before, during, and after droughts, pluvials, drought-to-pluvial and pluvial-to-drought transitions. We reveal pronounced regional heterogeneity in vulnerability to these dry-wet sequences. Drought-to-pluvial transitions generate yield gains in the Upper Midwest, Corn Belt and central contiguous United States for both crops, while pluvial-to-drought transitions produce predominantly negative impacts, with the Upper Midwest, Northeast, Ohio Valley and Northern Great Plains showing the strongest yield penalties. Compared to univariate drought years, drought-to-pluvial transitions partially mitigate drought-induced yield losses across the Corn Belt, whereas pluvial-to-drought transitions compound agricultural stress beyond pluvial-only impacts across nearly the entire study domain. Yield reductions from pluvial-to-drought transitions consistently exceed yield gains from drought-to-pluvial transitions, indicating an asymmetric impact in which drought following a pluvial period causes disproportionately greater damage than the recovery benefit when a pluvial follows drought. Our findings highlight the need for region-specific, sequence-based risk assessment and management for compounding extreme events under intensifying hydroclimatic volatility. Droughts and floods threaten crop yields globally, yet their compound effects remain poorly understood. Pluvial-to-drought transitions cause greater yield losses than the recovery benefit of drought-to-pluvial transitions for U.S. corn and soybeans.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79786-x",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79786-x"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Droughts and floods pose significant threats to agricultural productivity and food security globally. However, the impacts of consecutive drought-flood transitions on crop yields remain poorly understood. Here, we examine corn and soybean crop yield responses to drought-pluvial volatility across the contiguous United States using the superposed epoch analysis. We analyze yield anomalies before, du",
+      "summary": "Droughts and floods pose significant threats to agricultural productivity and food security globally. However, the impacts of consecutive drought-flood transitions on crop yields remain poorly understood. Here, we examine corn and soybean crop yield responses to drought-pluvial volatility across the contiguous United States using the superposed epoch analysis. We analyze yield anomalies before, du",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79786-x",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 7,
+        "feature_candidate": false,
+        "reason": "The paper analyzes agricultural yield responses to climate variability, not the physics of condensed matter.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The paper analyzes agricultural yield responses to climate variability, not the physics of condensed matter.",
+      "relevance_method": "semantic",
+      "relevance_score": 7,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79618-y",
+      "doi": "10.1038/s41467-026-79618-y",
+      "title": "Voltage-regulated interfacial proton transfer orchestrates tandem nitrate reduction",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Mengxue Yang, Wenzhe Wang, Zhiyong Zhao, Shuai Yue, Weitao Liu, Pengfei Wang, Sihui Zhan",
+      "abstract": "Electrocatalytic nitrate reduction (NO3RR) enables simultaneous nitrate (NO3-) remediation and ammonia (NH3) production, yet its potential-dependent selectivity remains elusive. Here, we present a composition-tunable CuzCe100-zOx catalyst platform that reveals a voltage-dependent switch in interfacial proton-coupled electron transfer (PCET) governing NH3 formation. At low bias, atomically dispersed Cu5Ce95Ox promotes localized PCET through a preorganized hydration network, whereas strong cathodic polarization drives water reorganization on Cu95Ce5Ox, facilitating proton transport and nitrite (NO2-) hydrogenation. This voltage-driven transition balances NO3- activation and NO2- hydrogenation, identifying the kinetic ratio k2/k1 as an intrinsic descriptor of NH3 selectivity. The complementary Cu configurations deliver NH3 Faradaic efficiencies (FE) exceeding 97% across a broad potential window (−0.7 V to −1.4 V versus the reversible hydrogen electrode) with negligible NO2- accumulation. Cu95Ce5Ox achieves an NH3 production of 65.6 mg h−1 mgcat−1 at −1.4 V, and both catalysts sustain stable operation for 50 h. These findings establish voltage-regulated proton transfer as a key determinant of tandem NO3RR and highlight dynamic electrochemical microenvironment engineering beyond conventional adsorption-energy optimization. Converting nitrate pollutants into ammonia offers a route to cleaner water and resource recovery. Here, the authors show that voltage controls proton transfer at copper-cerium oxide interfaces, enabling selective ammonia production across a wide voltage range.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79618-y",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79618-y"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "Electrocatalytic nitrate reduction (NO3RR) enables simultaneous nitrate (NO3-) remediation and ammonia (NH3) production, yet its potential-dependent selectivity remains elusive. Here, we present a composition-tunable CuzCe100-zOx catalyst platform that reveals a voltage-dependent switch in interfacial proton-coupled electron transfer (PCET) governing NH3 formation. At low bias, atomically disperse",
+      "summary": "Electrocatalytic nitrate reduction (NO3RR) enables simultaneous nitrate (NO3-) remediation and ammonia (NH3) production, yet its potential-dependent selectivity remains elusive. Here, we present a composition-tunable CuzCe100-zOx catalyst platform that reveals a voltage-dependent switch in interfacial proton-coupled electron transfer (PCET) governing NH3 formation. At low bias, atomically disperse",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79618-y",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 24,
+        "feature_candidate": false,
+        "reason": "Its main advance is electrocatalyst selectivity and ammonia-production performance, a catalysis and environmental-chemistry contribution rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "Its main advance is electrocatalyst selectivity and ammonia-production performance, a catalysis and environmental-chemistry contribution rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 24,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79865-z",
+      "doi": "10.1038/s41467-026-79865-z",
+      "title": "Metachronal wave dynamics encode multimodal swimming in ciliated unicellular predators",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Aikaterini M. Kourkoulou, Maggie Liu, Arnold J. T. M. Mathijssen, Guillermina R. Ramirez-San Juan",
+      "abstract": "Abstract Motile cilia are slender cellular appendages, conserved across eukaryotes ranging from unicellular protists to humans, that beat to generate fluid flow. In most organisms, cilia form dense arrays of thousands of filaments that coordinate their motion into persistent, temporally synchronized patterns known as metachronal waves. Despite their ubiquity, the dynamics of these patterns and their role in tuning propulsion remain poorly understood. Here, we investigate how metachronal coordination shapes the navigation of Didinium nasutum , a highly agile unicellular predator with two circumferential ciliary bands. Using high-speed imaging of freely swimming cells, we capture and quantify the dynamics of metachronal wave coordination and track their evolution across different swimming states and transitions. Combining these measurements with a hydrodynamic model, we uncover how dynamic changes in coordination directly regulate propulsion and maneuverability. We show that stable metachronal waves support persistent directed swimming, local inhomogeneities in coordination give rise to curved trajectories, and global wave reversals accommodate rapid evasion-like reorientations. Our findings reveal that transitions between coordination modes allow Didinium to access a diverse swimming repertoire, highlighting dynamic ciliary patterning as a key mechanism to encode complex microscale navigation strategies. More broadly, they provide mechanistic insights into how metachronal coordination shapes fluid flows generated by dense ciliary arrays found in unicellular protists and airway epithelia alike, ultimately influencing swimming and transport in biological systems.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79865-z",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79865-z"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "Abstract Motile cilia are slender cellular appendages, conserved across eukaryotes ranging from unicellular protists to humans, that beat to generate fluid flow. In most organisms, cilia form dense arrays of thousands of filaments that coordinate their motion into persistent, temporally synchronized patterns known as metachronal waves. Despite their ubiquity, the dynamics of these patterns and the",
+      "summary": "Abstract Motile cilia are slender cellular appendages, conserved across eukaryotes ranging from unicellular protists to humans, that beat to generate fluid flow. In most organisms, cilia form dense arrays of thousands of filaments that coordinate their motion into persistent, temporally synchronized patterns known as metachronal waves. Despite their ubiquity, the dynamics of these patterns and the",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79865-z",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 12,
+        "feature_candidate": false,
+        "reason": "The work studies biological ciliary coordination and swimming behavior, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The work studies biological ciliary coordination and swimming behavior, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 12,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80213-4",
+      "doi": "10.1038/s41467-026-80213-4",
+      "title": "Anion-regulated frameworks enable entropy engineering in sodium halide solid electrolytes",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Zhi Liang Dong, Zhimin Chen, Parham Pirayesh, Vinicius Martins, Xuchun Wang, Amirhosein Mozafarighoraba, Hamidreza Abdolvand, Yining Huang, Shin-An Chen, Lo-Yueh Chang, Yanna Chen, Xin Pang, James A. Dawson, Tsun-Kong Sham, Yang Zhao",
+      "abstract": "High-entropy design is an effective approach for improving ion transport in sodium halide solid electrolytes, but most studies have focused on disorder within the cation framework. The role of anion disorder in controlling electrolyte structure and properties remains largely underexplored. Here we show an anion-regulated entropy-engineering strategy by constructing an amorphous multi-anion framework in halide-based electrolytes. Unlike conventional crystalline systems dominated by cation disorder, the incorporation of multiple anion species induces substantial structural disorder within the anion sublattice, thereby increasing the overall configurational entropy and altering the local coordination environment, with consequent effects on ionic conductivity, electrochemical stability, mechanical compliance, thermal stability, and interfacial behavior. The optimized electrolyte containing three different anions exhibits improved sodium-ion transport and enhanced compatibility with electrode materials. It also enables stable electrochemical cycling when paired with different positive electrode chemistries in solid-state sodium-ion batteries. These findings demonstrate that anion disorder can serve as an effective design parameter for regulating the structure and performance of halide solid electrolytes, providing an alternative route to entropy engineering beyond conventional approaches based primarily on cation disorder. High-entropy design can improve ion transport in solid electrolytes, but anion disorder remains underexplored. Here, authors develop a multi-anion entropy-engineering strategy that enhances sodium-ion transport, interfacial compatibility, and solid-state battery cycling.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80213-4",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80213-4"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Thermal & Thermoelectric",
+      "summary_en": "High-entropy design is an effective approach for improving ion transport in sodium halide solid electrolytes, but most studies have focused on disorder within the cation framework. The role of anion disorder in controlling electrolyte structure and properties remains largely underexplored. Here we show an anion-regulated entropy-engineering strategy by constructing an amorphous multi-anion framewo",
+      "summary": "High-entropy design is an effective approach for improving ion transport in sodium halide solid electrolytes, but most studies have focused on disorder within the cation framework. The role of anion disorder in controlling electrolyte structure and properties remains largely underexplored. Here we show an anion-regulated entropy-engineering strategy by constructing an amorphous multi-anion framewo",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80213-4",
+        "in_scope": true,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 59,
+        "feature_candidate": false,
+        "reason": "This experimental study links anion-sublattice disorder and local coordination in a solid ionic conductor to sodium transport and related properties, making it a credible narrower advance in solid-state materials physics.",
+        "physics_advance": "Anion disorder in halide solid electrolytes can reshape local coordination and increase configurational entropy, with consequential changes to sodium-ion transport and electrolyte properties."
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "selected",
+      "physics_advance": "Anion disorder in halide solid electrolytes can reshape local coordination and increase configurational entropy, with consequential changes to sodium-ion transport and electrolyte properties.",
+      "ai_in_scope": true,
+      "relevance_reason": "This experimental study links anion-sublattice disorder and local coordination in a solid ionic conductor to sodium transport and related properties, making it a credible narrower advance in solid-state materials physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 59,
+      "feature_candidate": true
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79888-6",
+      "doi": "10.1038/s41467-026-79888-6",
+      "title": "Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Li Zhu",
+      "abstract": "Bulk hexagonal diamond has been synthesized by independent routes, but its structure remains contested: two recent refinements disagree on the difference between its two bond lengths by 238 mÅ, and both depart from a 2003 refinement. Here we show that the Raman spectra measured on these samples, read through first-principles lattice dynamics, decide between the competing structures. Relaxed hexagonal diamond has an axial bond, OB, longer than its three basal bonds, OA, by 24 mÅ, an eclipsed-bond effect that no realistic stress state inverts. The bright A1g mode is the axial-bond stretch, shifting at ≈ − 2,100 cm−1 Å−1, while the E modes track the basal bonds, so the measured splitting fixes the asymmetry at 0.41 mÅ per cm−1 independently of frequency calibration. Neither refined coordinate reproduces the spectrum of its own sample. Inverting the phase-pure sample’s spectrum gives OB − OA = 24 ± 3 mÅ, and two determinations on separate samples give + 33 ± 8 and + 60 ± 45 mÅ. The 1,529 cm−1 feature cannot be assigned to ideal hexagonal diamond, and the local electron-microscopy observation remains open. The bond lengths in hexagonal diamond have been disputed. Here the author uses first-principles lattice dynamics to show that its Raman spectrum gauges the axial bond, and inverting published spectra finds it is 24 mÅ longer than the basal bond.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79888-6",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79888-6"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Bulk hexagonal diamond has been synthesized by independent routes, but its structure remains contested: two recent refinements disagree on the difference between its two bond lengths by 238 mÅ, and both depart from a 2003 refinement. Here we show that the Raman spectra measured on these samples, read through first-principles lattice dynamics, decide between the competing structures. Relaxed hexago",
+      "summary": "Bulk hexagonal diamond has been synthesized by independent routes, but its structure remains contested: two recent refinements disagree on the difference between its two bond lengths by 238 mÅ, and both depart from a 2003 refinement. Here we show that the Raman spectra measured on these samples, read through first-principles lattice dynamics, decide between the competing structures. Relaxed hexago",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79888-6",
+        "in_scope": true,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 68,
+        "feature_candidate": false,
+        "reason": "This is original condensed-matter research combining first-principles lattice dynamics with Raman data to address a disputed crystal structure, though its advance is relatively narrow.",
+        "physics_advance": "Raman mode splitting indicates that the axial bond in hexagonal diamond is longer than its basal bonds by about 24 mÅ, resolving the bond-asymmetry question for the phase-pure sample."
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "selected",
+      "physics_advance": "Raman mode splitting indicates that the axial bond in hexagonal diamond is longer than its basal bonds by about 24 mÅ, resolving the bond-asymmetry question for the phase-pure sample.",
+      "ai_in_scope": true,
+      "relevance_reason": "This is original condensed-matter research combining first-principles lattice dynamics with Raman data to address a disputed crystal structure, though its advance is relatively narrow.",
+      "relevance_method": "semantic",
+      "relevance_score": 68,
+      "feature_candidate": true
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79829-3",
+      "doi": "10.1038/s41467-026-79829-3",
+      "title": "Amyloid Explorer: an interactive thermodynamic atlas of amyloid fibril fold space",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Vasilis Kyriazis, Wannes Hermans, Laxmikant Gadhe, Katerina Konstantoulea, Joana Pereira, Robin Bouchez, Rodrigo Gallardo, Nikolaos Louros, Joost Schymkowitz, Frederic Rousseau",
+      "abstract": "The expanding archive of amyloid fibril structures offers an opportunity to define general principles of amyloid fold organisation, but systematic comparison is limited by heterogeneous annotation, quality, and structural representation. Here we show that amyloid folds are built on a modular energetic architecture, using Amyloid Explorer (https://amyloid-explorer.switchlab.org), an open-access platform that standardises, quality-checks and thermodynamically annotates the resolved amyloid fibril landscape, and that lets users navigate thermodynamic and geometric relationships among fibrils through an interactive network graph. Across proteins and biological contexts, short stabilising segments corresponding to aggregation-prone regions provide the cooperative anchors of cross-β assembly, while longer frustrated segments are incorporated into the fold through compensating tertiary interactions. Polymorphism arises when conserved stabilising modules are repacked against one another or against frustrated regions, a principle we term framework polymorphism. Amyloid polymorphism therefore reflects constrained exploration of a modular thermodynamic fold space, providing an updateable framework for amyloid classification and mechanistic discovery. Amyloid Explorer is an open platform that standardises and thermodynamically annotates the resolved amyloid fibril archive, showing that fibril folds are built from short stabilising modules repacked into alternative arrangements.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79829-3",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79829-3"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "The expanding archive of amyloid fibril structures offers an opportunity to define general principles of amyloid fold organisation, but systematic comparison is limited by heterogeneous annotation, quality, and structural representation. Here we show that amyloid folds are built on a modular energetic architecture, using Amyloid Explorer (https://amyloid-explorer.switchlab.org), an open-access pla",
+      "summary": "The expanding archive of amyloid fibril structures offers an opportunity to define general principles of amyloid fold organisation, but systematic comparison is limited by heterogeneous annotation, quality, and structural representation. Here we show that amyloid folds are built on a modular energetic architecture, using Amyloid Explorer (https://amyloid-explorer.switchlab.org), an open-access pla",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79829-3",
+        "in_scope": false,
+        "soft_matter": true,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 12,
+        "feature_candidate": false,
+        "reason": "The primary subject is biological amyloid fibril structure and its analysis, which is soft matter rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": true,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "soft_matter",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary subject is biological amyloid fibril structure and its analysis, which is soft matter rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 12,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80284-3",
+      "doi": "10.1038/s41467-026-80284-3",
+      "title": "Lineage-specific CYP71D clusters of tandemly duplicated genes drive abietane-type diterpenoid diversification in Salvia",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Jiadong Hu, Ziding Wu, Jing Wang, Rui Jiang, Junfeng Chen, Chunlei Xiang, Qingjing Zhan, Chen Zhang, Ying Xiao, Jingwen Tao, Bo Zhu, Zhichao Xu, Wansheng Chen, Shi Qiu",
+      "abstract": "Clusters of tandemly duplicated genes (CTDGs) facilitate metabolic innovation in plants, yet their specific mechanistic role in driving structural diversification remains poorly characterized. Here, we demonstrate that CTDGs within the cytochrome P450 CYP71D subfamily act as the key evolutionary drivers for the extensive structural elaboration of abietane-type diterpenoids in the genus Salvia. By generating a chromosome-scale genome assembly for Salvia apiana and conducting broad-scale phylogenomics, we find that the pronounced expansion of CYP71D clusters is strictly lineage-specific. Systematic biochemical characterization of 51 CYP71D paralogs reveals substantial functional divergence, enabling diverse regioselective scaffold modifications. Furthermore, ancestral sequence reconstruction suggests a dynamic, non-linear evolutionary trajectory. We show that episodic phases of relaxed functional constraint, characterized by apparent catalytic loss and buffered by genetic redundancy, enabled subsequent neofunctionalization. These findings suggest that specialized metabolic diversity arises not solely through linear accumulation, but via complex cycles of catalytic loss and innovation. Sage plants produce a remarkable diversity of specialized compounds, but how this chemical diversity evolved is unclear. Here, the authors show that duplicated CYP71D genes drive diterpenoid diversity through repeated cycles of functional loss and innovation.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80284-3",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80284-3"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Clusters of tandemly duplicated genes (CTDGs) facilitate metabolic innovation in plants, yet their specific mechanistic role in driving structural diversification remains poorly characterized. Here, we demonstrate that CTDGs within the cytochrome P450 CYP71D subfamily act as the key evolutionary drivers for the extensive structural elaboration of abietane-type diterpenoids in the genus Salvia. By ",
+      "summary": "Clusters of tandemly duplicated genes (CTDGs) facilitate metabolic innovation in plants, yet their specific mechanistic role in driving structural diversification remains poorly characterized. Here, we demonstrate that CTDGs within the cytochrome P450 CYP71D subfamily act as the key evolutionary drivers for the extensive structural elaboration of abietane-type diterpenoids in the genus Salvia. By ",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80284-3",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 5,
+        "feature_candidate": false,
+        "reason": "This study concerns plant gene evolution and specialized metabolism, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This study concerns plant gene evolution and specialized metabolism, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 5,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79748-3",
+      "doi": "10.1038/s41467-026-79748-3",
+      "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Xu Chen, Yuxin Wu, Tingting Xie, Yuchuan Guo, Yanquan Lv, Anant Madabhushi, Xiujuan Lei, Zaiyi Liu, Peng Gao, Cheng Lu",
+      "abstract": "AI-assisted breast cancer (BCa) diagnosis shows promise, but its clinical translation is constrained by limited task-specific multicenter validation, fragmented single-task systems, and limited evidence of pathologist benefit. We develop and evaluate BCa computer-aided diagnosis system (BCaCAD), a pathology foundation model-based system integrating epithelial-region delineation, tumor subtyping, and grading. BCaCAD is trained on 994 patients and validated on seven external datasets from Eastern and Western populations (n = 1563). We compare performance of BCaCAD, pathologists, and a BCaCAD-assisted strategy. Here we show that BCaCAD achieves macro-AUCs of 0.968 for tumor subtyping, 0.736 for invasive grading, and 0.775 for non-invasive grading. With BCaCAD assistance, Kappa values improve for subtyping (0.81 to 0.86 for freshmen; 0.73 to 0.84 at non-academic center) and grading. Misdiagnoses decrease by 0.88% for subtyping and 4.16% for grading. Integrating BCaCAD into clinical workflows enhances the diagnostic performance of pathologists with less than 10 years’ experience and reduces misdiagnoses. The current artificial intelligence (AI) assisted breast cancer (BCa) diagnosis lack adequate validation for practical clinical implementation. In here, the authors show that BCa Computer-aided Diagnosis (BCaCAD) System could improve diagnostic performance and reduce misdiagnosis in patients with BCa.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79748-3",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79748-3"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "AI-assisted breast cancer (BCa) diagnosis shows promise, but its clinical translation is constrained by limited task-specific multicenter validation, fragmented single-task systems, and limited evidence of pathologist benefit. We develop and evaluate BCa computer-aided diagnosis system (BCaCAD), a pathology foundation model-based system integrating epithelial-region delineation, tumor subtyping, a",
+      "summary": "AI-assisted breast cancer (BCa) diagnosis shows promise, but its clinical translation is constrained by limited task-specific multicenter validation, fragmented single-task systems, and limited evidence of pathologist benefit. We develop and evaluate BCa computer-aided diagnosis system (BCaCAD), a pathology foundation model-based system integrating epithelial-region delineation, tumor subtyping, a",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79748-3",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 2,
+        "feature_candidate": false,
+        "reason": "The primary contribution is clinical pathology diagnosis using an AI system, outside condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary contribution is clinical pathology diagnosis using an AI system, outside condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 2,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79948-x",
+      "doi": "10.1038/s41467-026-79948-x",
+      "title": "Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Alejandro González-Ramón, Matthew A. Kocher, Raúl F. Pérez, Agustín F. Fernández, Mario F. Fraga, Jose V. Sanchez-Mut",
+      "abstract": "Aging is accompanied by genome-wide epigenetic remodeling, yet the principles governing these changes remain elusive. Here, we identify an evolutionary conserved coupling of CG and non-CG methylation that strengthens with age in humans, chimpanzees and mice. In-depth analysis reveals that Coupled Methylation emerges from two mechanistically distinct processes that segregate age-related DNA methylation changes in opposing chromatin domains and sequence contexts. These processes exhibit both programmatic and stochastic features that respectively associate with increased expression of Polycomb-repressed developmental genes and decreased expression of cell-identity and synaptic pathways. These findings define Coupled Methylation as an evolutionarily conserved epigenetic hallmark of aging and provide a conceptual framework for interpreting age-related changes across vertebrate brains. Aging is associated with widespread epigenetic changes in the brain, but the mechanisms underlying these changes remain unclear. Here, the authors identify an evolutionarily conserved coupling between CG and non‑CG DNA methylation that strengthens with age and is linked to opposing patterns of gene expression in developmental and neuronal pathways.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79948-x",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79948-x"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "Aging is accompanied by genome-wide epigenetic remodeling, yet the principles governing these changes remain elusive. Here, we identify an evolutionary conserved coupling of CG and non-CG methylation that strengthens with age in humans, chimpanzees and mice. In-depth analysis reveals that Coupled Methylation emerges from two mechanistically distinct processes that segregate age-related DNA methyla",
+      "summary": "Aging is accompanied by genome-wide epigenetic remodeling, yet the principles governing these changes remain elusive. Here, we identify an evolutionary conserved coupling of CG and non-CG methylation that strengthens with age in humans, chimpanzees and mice. In-depth analysis reveals that Coupled Methylation emerges from two mechanistically distinct processes that segregate age-related DNA methyla",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79948-x",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 4,
+        "feature_candidate": false,
+        "reason": "This research examines neuronal epigenetic changes associated with aging and synaptic function, a biological rather than condensed-matter question.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This research examines neuronal epigenetic changes associated with aging and synaptic function, a biological rather than condensed-matter question.",
+      "relevance_method": "semantic",
+      "relevance_score": 4,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80461-4",
+      "doi": "10.1038/s41467-026-80461-4",
+      "title": "Mature plant chloroplasts can form gyroid cubic membranes",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Michał Bykowski, Anna Węgrzyn, Wojciech Wietrzynski, Alicja Bukat, Joanna Wójtowicz, Radosław Mazur, Fanny Le Blanc, Zuzanna Bieńko, Karina Kwapiszewska, Gerd E. Schröder-Turk, Benjamin D. Engel, Łucja Kowalewska",
+      "abstract": "Abstract Across kingdoms, cells fold their membranes into precise shapes closely linked to their functions. In mature land-plant chloroplasts, the photosynthetic membranes have been viewed as strictly lamellar, and it is unknown whether they can take on a different structure while remaining functional. Here, we show that mature Arabidopsis thaliana chloroplasts can transform this network into a gyroid-type cubic membrane, which we call the gyrobody. The gyrobody can form reversibly during the night and preserves photosystem II photochemistry. We show that a decrease in stromal-side thylakoid surface charge, associated with substantially lower protein phosphorylation, together with a relative increase in the curvature-inducing lipid monogalactosyldiacylglycerol, is required for the lamellar-to-gyroid transition, and neither change alone appears sufficient. This shows that the mature plant thylakoid network is not locked into its lamellar form and exhibits unexpected architectural flexibility.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80461-4",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80461-4"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Abstract Across kingdoms, cells fold their membranes into precise shapes closely linked to their functions. In mature land-plant chloroplasts, the photosynthetic membranes have been viewed as strictly lamellar, and it is unknown whether they can take on a different structure while remaining functional. Here, we show that mature Arabidopsis thaliana chloroplasts can transform this network into a gy",
+      "summary": "Abstract Across kingdoms, cells fold their membranes into precise shapes closely linked to their functions. In mature land-plant chloroplasts, the photosynthetic membranes have been viewed as strictly lamellar, and it is unknown whether they can take on a different structure while remaining functional. Here, we show that mature Arabidopsis thaliana chloroplasts can transform this network into a gy",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80461-4",
+        "in_scope": false,
+        "soft_matter": true,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 15,
+        "feature_candidate": false,
+        "reason": "This is a biological study of plant chloroplast membrane architecture, not a condensed-matter physics contribution.",
+        "physics_advance": ""
+      },
+      "soft_matter": true,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "soft_matter",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a biological study of plant chloroplast membrane architecture, not a condensed-matter physics contribution.",
+      "relevance_method": "semantic",
+      "relevance_score": 15,
+      "feature_candidate": false
+    }
+  ],
+  "pending_journal_records": [],
+  "selected_ids": [
+    "doi-10-1038-s41467-026-79888-6",
+    "doi-10-1038-s41467-026-80213-4"
+  ],
+  "stats": {
+    "scanned": 26,
+    "first_pass_selected": 3,
+    "selected": 2,
+    "rejected": 24,
+    "ai_assessed": 26,
+    "ai_cached": 0,
+    "ai_unscored": 0,
+    "global_editorial": true,
+    "field_scope_excluded": 0,
+    "duplicate_work_excluded": 0,
+    "arxiv_selected": 0,
+    "journal_selected": 2,
+    "arxiv_harvest_excluded": 0,
+    "pending_journal_abstracts": 0,
+    "non_original_excluded": 1,
+    "publication_not_eligible": 32
+  }
+}

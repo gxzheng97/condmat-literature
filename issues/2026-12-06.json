@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-06",
+  "title": "Daily Condensed Matter Literature",
+  "generated_at": "2026-12-06T06:00:33.662347-08:00",
+  "screening_version": "quantum-materials-v1-formal-research-v5",
+  "screening_config": {
+    "arxiv_min_score": 70,
+    "journal_min_score": 55,
+    "max_papers": 30,
+    "arxiv_versions": [
+      1
+    ],
+    "exclude_soft_matter": true,
+    "journals": [
+      "Science",
+      "Science Advances",
+      "Nature",
+      "Nature Physics",
+      "Nature Materials",
+      "Nature Communications",
+      "PRL",
+      "PRX",
+      "PNAS"
+    ],
+    "journal_publication": "publisher-verified formal online publication on the previous Los Angeles calendar day",
+    "arxiv_intake": "first announcement in the fixed 24 hours ending at 06:00 America/Los_Angeles",
+    "journal_document_types": "research article or research letter; no accepted papers, essays, replies or comments",
+    "editorial_interest": "experimental quantum materials; original theory and experiment"
+  },
+  "intake_window": {
+    "version": "la-0600-arxiv24h-previous-journal-day-v1",
+    "timezone": "America/Los_Angeles",
+    "arxiv_start": "2026-12-05T14:00:00+00:00",
+    "arxiv_end": "2026-12-06T14:00:00+00:00",
+    "journal_publication_date": "2026-12-05"
+  },
+  "sources_complete": true,
+  "papers": [
+    {
+      "id": "doi-10-1038-s41467-026-79888-6",
+      "doi": "10.1038/s41467-026-79888-6",
+      "title": "Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Li Zhu",
+      "abstract": "Bulk hexagonal diamond has been synthesized by independent routes, but its structure remains contested: two recent refinements disagree on the difference between its two bond lengths by 238 mÅ, and both depart from a 2003 refinement. Here we show that the Raman spectra measured on these samples, read through first-principles lattice dynamics, decide between the competing structures. Relaxed hexagonal diamond has an axial bond, OB, longer than its three basal bonds, OA, by 24 mÅ, an eclipsed-bond effect that no realistic stress state inverts. The bright A1g mode is the axial-bond stretch, shifting at ≈ − 2,100 cm−1 Å−1, while the E modes track the basal bonds, so the measured splitting fixes the asymmetry at 0.41 mÅ per cm−1 independently of frequency calibration. Neither refined coordinate reproduces the spectrum of its own sample. Inverting the phase-pure sample’s spectrum gives OB − OA = 24 ± 3 mÅ, and two determinations on separate samples give + 33 ± 8 and + 60 ± 45 mÅ. The 1,529 cm−1 feature cannot be assigned to ideal hexagonal diamond, and the local electron-microscopy observation remains open. The bond lengths in hexagonal diamond have been disputed. Here the author uses first-principles lattice dynamics to show that its Raman spectrum gauges the axial bond, and inverting published spectra finds it is 24 mÅ longer than the basal bond.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79888-6",
+      "level": "Feature",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79888-6"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "This study uses first-principles lattice dynamics to interpret Raman spectra and resolve the disputed axial-versus-basal bond lengths in hexagonal diamond. Its analysis finds the axial bond to be longer, while noting that a 1,529 cm−1 feature and a local electron-microscopy observation remain unresolved.",
+      "summary": "Bulk hexagonal diamond has been synthesized by independent routes, but its structure remains contested: two recent refinements disagree on the difference between its two bond lengths by 238 mÅ, and both depart from a 2003 refinement. Here we show that the Raman spectra measured on these samples, read through first-principles lattice dynamics, decide between the competing structures. Relaxed hexago",
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "selected",
+      "physics_advance": "Raman mode splitting indicates that the axial bond in hexagonal diamond is longer than its basal bonds by about 24 mÅ, resolving the bond-asymmetry question for the phase-pure sample.",
+      "ai_in_scope": true,
+      "relevance_reason": "This is original condensed-matter research combining first-principles lattice dynamics with Raman data to address a disputed crystal structure, though its advance is relatively narrow.",
+      "relevance_method": "semantic",
+      "relevance_score": 68,
+      "feature_candidate": true,
+      "summary_zh": "本研究利用第一性原理晶格动力学解释拉曼光谱，以判定六方金刚石中存在争议的轴向与基面键长关系。分析表明轴向键较长；但 1,529 cm−1 特征峰的归属及局部电子显微观察仍未解决。",
+      "method_en": "The authors calculate vibrational properties using first-principles lattice dynamics and compare the resulting mode assignments with Raman spectra measured on samples whose structural refinements disagree. They use the splitting between modes that track axial and basal bonds to infer bond asymmetry, a relation reported to be independent of frequency calibration.",
+      "method_zh": "作者采用第一性原理晶格动力学计算振动性质，并将振动模式归属与结构精修结果相互矛盾的样品拉曼光谱进行比较。他们利用分别反映轴向键和基面键的振动模式分裂推断键的不对称性；据称，该关系不受频率校准影响。",
+      "result_en": "The relaxed structure has an axial bond 24 mÅ longer than its three basal bonds, an eclipsed-bond effect that the authors report cannot be reversed by any realistic stress state. The bright A1g mode is assigned to axial-bond stretching, with a shift of approximately −2,100 cm−1 Å−1, while the E modes track basal bonds; their measured splitting corresponds to 0.41 mÅ per cm−1. Neither of the competing refined coordinate sets reproduces the spectrum of its own sample. Inversion of the phase-pure sample spectrum gives an axial-minus-basal bond-length difference of 24 ± 3 mÅ, while two determinations on separate samples give +33 ± 8 and +60 ± 45 mÅ. The 1,529 cm−1 feature cannot be assigned to ideal hexagonal diamond, and the reported local electron-microscopy observation remains open.",
+      "result_zh": "弛豫结构中，轴向键比三个基面键长 24 mÅ；作者指出，这种交错键效应无法被任何现实应力状态反转。明亮的 A1g 模式被归属于轴向键伸缩，频移约为 −2,100 cm−1 Å−1；E 模式则反映基面键，实测模式分裂对应每 cm−1 的分裂 0.41 mÅ。两组相互竞争的精修坐标均无法重现各自样品的光谱。对相纯样品光谱进行反演，得到轴向键减基面键的键长差为 24 ± 3 mÅ；另有两个不同样品的测定值分别为 +33 ± 8 和 +60 ± 45 mÅ。1,529 cm−1 特征峰无法归属于理想六方金刚石，所报告的局部电子显微观察仍有待解释。",
+      "future_en": "Further work could investigate the origin of the 1,529 cm−1 feature and clarify how it relates, if at all, to hexagonal diamond. The unresolved local electron-microscopy observation could also be examined alongside Raman-based bond-length estimates on additional samples.",
+      "future_zh": "后续研究可进一步查明 1,529 cm−1 特征峰的来源，并确定其是否与六方金刚石有关。也可在更多样品上结合拉曼键长估算，进一步考察尚未解决的局部电子显微观察。"
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80213-4",
+      "doi": "10.1038/s41467-026-80213-4",
+      "title": "Anion-regulated frameworks enable entropy engineering in sodium halide solid electrolytes",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Zhi Liang Dong, Zhimin Chen, Parham Pirayesh, Vinicius Martins, Xuchun Wang, Amirhosein Mozafarighoraba, Hamidreza Abdolvand, Yining Huang, Shin-An Chen, Lo-Yueh Chang, Yanna Chen, Xin Pang, James A. Dawson, Tsun-Kong Sham, Yang Zhao",
+      "abstract": "High-entropy design is an effective approach for improving ion transport in sodium halide solid electrolytes, but most studies have focused on disorder within the cation framework. The role of anion disorder in controlling electrolyte structure and properties remains largely underexplored. Here we show an anion-regulated entropy-engineering strategy by constructing an amorphous multi-anion framework in halide-based electrolytes. Unlike conventional crystalline systems dominated by cation disorder, the incorporation of multiple anion species induces substantial structural disorder within the anion sublattice, thereby increasing the overall configurational entropy and altering the local coordination environment, with consequent effects on ionic conductivity, electrochemical stability, mechanical compliance, thermal stability, and interfacial behavior. The optimized electrolyte containing three different anions exhibits improved sodium-ion transport and enhanced compatibility with electrode materials. It also enables stable electrochemical cycling when paired with different positive electrode chemistries in solid-state sodium-ion batteries. These findings demonstrate that anion disorder can serve as an effective design parameter for regulating the structure and performance of halide solid electrolytes, providing an alternative route to entropy engineering beyond conventional approaches based primarily on cation disorder. High-entropy design can improve ion transport in solid electrolytes, but anion disorder remains underexplored. Here, authors develop a multi-anion entropy-engineering strategy that enhances sodium-ion transport, interfacial compatibility, and solid-state battery cycling.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80213-4",
+      "level": "Feature",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-05",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80213-4"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Thermal & Thermoelectric",
+      "summary_en": "This work proposes anion-disorder-based entropy engineering for sodium halide solid electrolytes, addressing a research emphasis on cation disorder. A multi-anion amorphous framework is reported to improve sodium-ion transport and electrode compatibility, enabling stable cycling with different positive-electrode chemistries.",
+      "summary": "High-entropy design is an effective approach for improving ion transport in sodium halide solid electrolytes, but most studies have focused on disorder within the cation framework. The role of anion disorder in controlling electrolyte structure and properties remains largely underexplored. Here we show an anion-regulated entropy-engineering strategy by constructing an amorphous multi-anion framewo",
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "selected",
+      "physics_advance": "Anion disorder in halide solid electrolytes can reshape local coordination and increase configurational entropy, with consequential changes to sodium-ion transport and electrolyte properties.",
+      "ai_in_scope": true,
+      "relevance_reason": "This experimental study links anion-sublattice disorder and local coordination in a solid ionic conductor to sodium transport and related properties, making it a credible narrower advance in solid-state materials physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 59,
+      "feature_candidate": true,
+      "summary_zh": "本研究提出以阴离子无序为基础的钠卤化物固态电解质熵工程策略，以补充既有研究对阳离子无序的侧重。作者报告称，多阴离子非晶框架能够改善钠离子传输和电极相容性，并使采用不同正极化学体系的电池实现稳定循环。",
+      "method_en": "The authors construct an amorphous halide-based electrolyte framework containing multiple anion species, using anion disorder to increase configurational entropy and alter local coordination. They assess the optimized three-anion electrolyte in terms of sodium-ion transport, compatibility with electrode materials, and cycling in solid-state batteries paired with different positive-electrode chemistries.",
+      "method_zh": "作者构建含多种阴离子的卤化物基非晶电解质框架，利用阴离子无序提高构型熵并改变局部配位环境。他们评估了优化的三阴离子电解质的钠离子传输、电极材料相容性，以及与不同正极化学体系配对时的固态电池循环表现。",
+      "result_en": "The abstract reports that multiple anion species induce substantial disorder in the anion sublattice, increasing overall configurational entropy and changing local coordination. These structural changes are associated with effects on ionic conductivity, electrochemical stability, mechanical compliance, thermal stability, and interfacial behavior, although the abstract provides no quantitative values. The optimized electrolyte containing three different anions shows improved sodium-ion transport and enhanced compatibility with electrode materials. It enables stable electrochemical cycling with different positive-electrode chemistries in solid-state sodium-ion batteries.",
+      "result_zh": "摘要报告称，多种阴离子会在阴离子子晶格中引入显著无序，从而提高整体构型熵并改变局部配位。作者指出，这些结构变化会影响离子电导率、电化学稳定性、机械顺应性、热稳定性及界面行为，但摘要未提供定量数据。含三种不同阴离子的优化电解质表现出更好的钠离子传输和更强的电极材料相容性。该电解质还能使采用不同正极化学体系的固态钠离子电池实现稳定电化学循环。",
+      "future_en": "Further studies could quantify how anion composition and disorder relate to each of the reported transport, stability, mechanical, thermal, and interfacial properties. Testing the three-anion electrolyte across the different positive-electrode chemistries mentioned in the abstract could further establish the scope of its cycling compatibility.",
+      "future_zh": "后续研究可定量分析阴离子组成及无序程度与摘要所述传输、稳定性、力学、热学和界面性质之间的关系。还可针对摘要提及的不同正极化学体系开展进一步测试，以明确三阴离子电解质循环相容性的适用范围。"
+    }
+  ],
+  "stats": {
+    "scanned": 26,
+    "first_pass_selected": 3,
+    "selected": 2,
+    "rejected": 24,
+    "ai_assessed": 26,
+    "ai_cached": 0,
+    "ai_unscored": 0,
+    "global_editorial": true,
+    "field_scope_excluded": 0,
+    "duplicate_work_excluded": 0,
+    "arxiv_selected": 0,
+    "journal_selected": 2,
+    "arxiv_harvest_excluded": 0,
+    "pending_journal_abstracts": 0,
+    "non_original_excluded": 1,
+    "publication_not_eligible": 32
+  }
+}
