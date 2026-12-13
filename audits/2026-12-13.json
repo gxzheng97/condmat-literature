@@ -1,0 +1,2800 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T06:00:38.443637-08:00",
+  "screening_version": "quantum-materials-v1-formal-research-v5",
+  "assessment_version": "quantum-materials-v1-only-no-soft-v3",
+  "screening_config": {
+    "arxiv_min_score": 70,
+    "journal_min_score": 55,
+    "max_papers": 30,
+    "arxiv_versions": [
+      1
+    ],
+    "exclude_soft_matter": true,
+    "journals": [
+      "Science",
+      "Science Advances",
+      "Nature",
+      "Nature Physics",
+      "Nature Materials",
+      "Nature Communications",
+      "PRL",
+      "PRX",
+      "PNAS"
+    ],
+    "journal_publication": "publisher-verified formal online publication on the previous Los Angeles calendar day",
+    "arxiv_intake": "first announcement in the fixed 24 hours ending at 06:00 America/Los_Angeles",
+    "journal_document_types": "research article or research letter; no accepted papers, essays, replies or comments",
+    "editorial_interest": "experimental quantum materials; original theory and experiment"
+  },
+  "intake_window": {
+    "version": "la-0600-arxiv24h-previous-journal-day-v1",
+    "timezone": "America/Los_Angeles",
+    "arxiv_start": "2026-12-12T14:00:00+00:00",
+    "arxiv_end": "2026-12-13T14:00:00+00:00",
+    "journal_publication_date": "2026-12-12"
+  },
+  "sources": [
+    {
+      "source": "arXiv",
+      "status": "ok",
+      "eligible_v1": 0
+    },
+    {
+      "source": "Science",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Science Advances",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature",
+      "status": "ok",
+      "fetched": 1,
+      "window": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Physics",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Materials",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Communications",
+      "status": "ok",
+      "fetched": 28,
+      "window": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "PRL",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "publication_proof": "publisher RSS",
+      "feed_urls": [
+        "https://feeds.aps.org/rss/recent/prl.xml",
+        "https://feeds.aps.org/rss/tocsec/PRL-CondensedMatterStructureetc.xml",
+        "https://feeds.aps.org/rss/recent/prlsuggestions.xml"
+      ],
+      "latest_formal_publication_date": "2026-12-11",
+      "publication_note": "Publisher feeds have no final citation for the requested publication date; unverified records remain excluded"
+    },
+    {
+      "source": "PRX",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "publication_proof": "publisher RSS",
+      "feed_urls": [
+        "https://feeds.aps.org/rss/recent/prx.xml"
+      ],
+      "latest_formal_publication_date": "2026-12-10",
+      "publication_note": "Publisher feeds have no final citation for the requested publication date; unverified records remain excluded"
+    },
+    {
+      "source": "PNAS",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "publication_proof": "publisher article metadata"
+    }
+  ],
+  "journal_candidates": [
+    {
+      "id": "doi-10-1038-d41586-026-04068-x",
+      "doi": "10.1038/d41586-026-04068-x",
+      "title": "US lawmakers block controversial White House science overhaul",
+      "journal": "Nature",
+      "article_kind": "News",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/d41586-026-04068-x"
+      },
+      "has_abstract": false,
+      "decision": "non_original_article"
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79893-9",
+      "doi": "10.1038/s41467-026-79893-9",
+      "title": "Olaparib and durvalumab before neoadjuvant chemotherapy in triple-negative or estrogen receptor-low breast cancer: the MEDIOLA window of opportunity trial",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79893-9"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 8,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a clinical oncology trial investigating treatment response and tumor biology, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80776-2",
+      "doi": "10.1038/s41467-026-80776-2",
+      "title": "Confined homogenization strategy unlocks exceptional energy storage in lead-free multilayer capacitors",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80776-2"
+      },
+      "has_abstract": true,
+      "decision": "selected",
+      "score": 60,
+      "in_scope": true,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The ceramic energy-storage focus is technological, but the work also reports a material-physics mechanism linking chemical disorder to constrained dipolar correlations, relaxor behavior, and breakdown strength."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80319-9",
+      "doi": "10.1038/s41467-026-80319-9",
+      "title": "Akkermansia muciniphila extracellular vesicles protect mice with depleted microbiota from Salmonella Enteritidis via RARα activation",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80319-9"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 6,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a microbiology and host-immunity study of infection protection, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80827-8",
+      "doi": "10.1038/s41467-026-80827-8",
+      "title": "Upconversion luminescent metasurfaces for enhanced bidirectional chiral emission",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80827-8"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 24,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The central contribution is engineering a nanophotonic emitter platform and optimizing its optical output, rather than discovering condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-81062-x",
+      "doi": "10.1038/s41467-026-81062-x",
+      "title": "Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in Arabidopsis thaliana",
+      "journal": "Nature Communications",
+      "article_kind": "",
+      "publication_status": "unverified",
+      "publication_date": "",
+      "publication_evidence": {},
+      "has_abstract": false,
+      "decision": "non_original_article"
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80140-4",
+      "doi": "10.1038/s41467-026-80140-4",
+      "title": "Metafiber spectrometer enabled by TPP-printed volumetric freeform metasurfaces",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80140-4"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 18,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The paper develops a spectrometer and reconstruction framework for optical sensing, which is instrumentation and computational optics rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79879-7",
+      "doi": "10.1038/s41467-026-79879-7",
+      "title": "Fast and robust memristive cell based on 2D materials for energy-efficient in-memory computing",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79879-7"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 38,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is primarily a memristive-device performance and in-memory-computing study, and its switching-mechanism analysis does not establish an independent substantial advance in condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80813-0",
+      "doi": "10.1038/s41467-026-80813-0",
+      "title": "The vetiver genome reveals the biosynthesis of its signature fragrance",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80813-0"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 0,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a plant-genomics and biosynthesis study, not research on condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80331-z",
+      "doi": "10.1038/s41467-026-80331-z",
+      "title": "Bio-inspired multilevel visual filter for multidimensional and multi-object perception",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80331-z"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 25,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The primary contribution is a neuromorphic vision device and perception-system performance demonstration, not a new finding about condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80357-3",
+      "doi": "10.1038/s41467-026-80357-3",
+      "title": "Cannabinoid-driven epigenetic remodeling of a chromatin-lipid homeostatic axis via ARID1A in endometrial cancer",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80357-3"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 0,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a cancer-biology and therapeutic-vulnerability study, outside condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79583-6",
+      "doi": "10.1038/s41467-026-79583-6",
+      "title": "GigaHeart: a cardiac-specific CT foundation model for heart sizing",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79583-6"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 0,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a medical-imaging AI study focused on heart sizing and transplantation, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80744-w",
+      "doi": "10.1038/s41467-026-80744-w",
+      "title": "Molecular isomerization drives H-type dimeric π-π stacking and unlocks bright NIR-II emission for efficient photothermal therapy",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80744-w"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 22,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The central contribution is a biomedical phototheranostic material and its imaging and therapy performance, rather than a condensed-matter physics discovery."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79862-2",
+      "doi": "10.1038/s41467-026-79862-2",
+      "title": "Chondrule fragments in particles from the carbonaceous asteroid (101955) Bennu",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79862-2"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 8,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a planetary-science study of asteroid regolith and chondrule fragments, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80267-4",
+      "doi": "10.1038/s41467-026-80267-4",
+      "title": "A spatially organized dual-metal catalyst enables efficient and long-lived H2-driven enzymatic hydrogenation",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80267-4"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 15,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The primary advance is a catalytic and enzymatic hydrogenation method, not a study of condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79774-1",
+      "doi": "10.1038/s41467-026-79774-1",
+      "title": "Structural insights into late-stage photosystem II assembly by Psb32",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79774-1"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 6,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a structural biology study of photosystem II assembly rather than condensed-matter research."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80405-y",
+      "doi": "10.1038/s41467-026-80405-y",
+      "title": "Programmable hair dyes build on natural aromatic polymers",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80405-y"
+      },
+      "has_abstract": true,
+      "decision": "soft_matter",
+      "score": 10,
+      "in_scope": false,
+      "soft_matter": true,
+      "quantum_materials": false,
+      "reason": "The work develops a lignin-polymer nanoparticle coating for hair dyeing and personal-care functions, placing it in applied soft materials rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79960-1",
+      "doi": "10.1038/s41467-026-79960-1",
+      "title": "Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79960-1"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 18,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The primary contribution is an agricultural and plant-biology application of lignin nanoparticles, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80900-2",
+      "doi": "10.1038/s41467-026-80900-2",
+      "title": "Sex-specific dissection of adiposity genetics reveals distinct pathways to endometrial cancer risk",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80900-2"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 12,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This is a human-genetics and cancer-risk study, outside condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80751-x",
+      "doi": "10.1038/s41467-026-80751-x",
+      "title": "A bacterial virulence factor serves as deubiquitinase inhibitor that promotes pathogenicity of uropathogenic Escherichia coli",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80751-x"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 12,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The paper investigates bacterial pathogenesis and immune-cell biochemistry, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79755-4",
+      "doi": "10.1038/s41467-026-79755-4",
+      "title": "Seeing through randomness with topological light",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79755-4"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 20,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The theoretical and experimental work concerns optical information transmission through random media, an optical-photonics application rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80277-2",
+      "doi": "10.1038/s41467-026-80277-2",
+      "title": "Synchronized KNDy neuron bursts drive biphasic vasomotor temperature oscillations after sex steroid withdrawal",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80277-2"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 15,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The study concerns neural control of thermoregulation and menopausal symptoms, outside condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80229-w",
+      "doi": "10.1038/s41467-026-80229-w",
+      "title": "Detection of elusive intermediates reveals the degradation mechanisms of PFAS under combustion-based thermal conditions",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80229-w"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 18,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The primary contribution is experimental environmental chemistry identifying PFAS combustion-degradation intermediates, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-81095-2",
+      "doi": "10.1038/s41467-026-81095-2",
+      "title": "A hierarchy of spatial confinements governs chromatin dynamics and genomic encounters",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-81095-2"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 14,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The paper studies genomic rearrangement and chromatin dynamics in a biological system, rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79949-w",
+      "doi": "10.1038/s41467-026-79949-w",
+      "title": "Complex wavefront engineering via a dual-plane architecture",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79949-w"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 22,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "Its advance is an optical-device architecture for spatial light modulation, not a discovery about condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79757-2",
+      "doi": "10.1038/s41467-026-79757-2",
+      "title": "Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79757-2"
+      },
+      "has_abstract": true,
+      "decision": "selected",
+      "score": 63,
+      "in_scope": true,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This experimental study uses atomic-resolution conductive AFM on graphite to reveal how tip-sample junction transport governs atomic-scale current contrast."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79318-7",
+      "doi": "10.1038/s41467-026-79318-7",
+      "title": "T cells interacting with their cellular targets form signaling microvillar contacts that locally exclude CD45",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79318-7"
+      },
+      "has_abstract": true,
+      "decision": "soft_matter",
+      "score": 9,
+      "in_scope": false,
+      "soft_matter": true,
+      "quantum_materials": false,
+      "reason": "The primary contribution concerns T-cell signaling and immune-cell contacts, a biological soft-matter system rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79488-4",
+      "doi": "10.1038/s41467-026-79488-4",
+      "title": "Learning-augmented robotic automation for real-world manufacturing",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79488-4"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 22,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This paper primarily advances industrial robotic automation and manufacturing performance, not condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80279-0",
+      "doi": "10.1038/s41467-026-80279-0",
+      "title": "Transient and persistent ensemble encoding of eating behaviors by central amygdala PKC-δ neurons in female mice",
+      "journal": "Nature Communications",
+      "article_kind": "Article",
+      "publication_status": "published",
+      "publication_date": "2026-12-12",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80279-0"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 8,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "This paper studies neural activity and feeding behavior in mice, a neuroscience topic rather than condensed-matter physics."
+    },
+    {
+      "id": "doi-10-1103-3x42-zb9r",
+      "doi": "10.1103/3x42-zb9r",
+      "title": "Odd-Even Parity of Nonlinear Hall Effects in Bilayer Graphene",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-29",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/tocsec/PRL-CondensedMatterStructureetc.xml",
+        "volume": "137",
+        "article_number": "186302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ctkf-wz2d",
+      "doi": "10.1103/ctkf-wz2d",
+      "title": "Plasmascopy of Ultrafast Hot Charge Carriers",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186906"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-yfc3-ny3b",
+      "doi": "10.1103/yfc3-ny3b",
+      "title": "Experimental Observation of Erratic Non-Hermitian Skin Effect in Phononic Crystals",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186602"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-17nh-csbr",
+      "doi": "10.1103/17nh-csbr",
+      "title": "Atomic-Scale Visualization of Quantum Phase Transition in Mixed-Valence Regime",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186201"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-vl6b-y5gz",
+      "doi": "10.1103/vl6b-y5gz",
+      "title": "When Liquids Form Membranes: Entropy-Dominated Bending Dynamics in Coacervate Vesicles",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-02",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "198201"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-k5r2-q11w",
+      "doi": "10.1103/k5r2-q11w",
+      "title": "Kekulé Superconductivity Induced by Quantum Geometry in Haldane Phases",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-03",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "196002"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ngfq-f3t7",
+      "doi": "10.1103/ngfq-f3t7",
+      "title": "First Amplitude Analysis of ${D}^{0}→{K}^{−}{π}^{0}{e}^{+}{ν}_{e}$ and Observation of ${D}^{0}→{K}_{2}^{*}(1430{)}^{−}{e}^{+}{ν}_{e}$",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-03",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "191903"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-b28p-yb2t",
+      "doi": "10.1103/b28p-yb2t",
+      "title": "Time-Dependent Density Functional Theory of Electrons and Quantum Nuclei",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-04",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "193001"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-m9hp-5h28",
+      "doi": "10.1103/m9hp-5h28",
+      "title": "Anomalously Low Thermal Conductivity in Undercoordinated Amorphous Silicon",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "196302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-qx3f-85mf",
+      "doi": "10.1103/qx3f-85mf",
+      "title": "Spatiotemporal Architecture of Energy Transfer in Wall-Bounded Turbulence",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "194001"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-z6d8-2q1g",
+      "doi": "10.1103/z6d8-2q1g",
+      "title": "Classification of Scissors Rotational Bands in Deformed Nuclei",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "192501"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-t87j-1ngl",
+      "doi": "10.1103/t87j-1ngl",
+      "title": "Intracycle Interference in Strong-Field Photoemission from a Tungsten Needle Tip",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206901"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-f92d-w6fn",
+      "doi": "10.1103/f92d-w6fn",
+      "title": "Superparamagnetism in an Interacting Nanomagnet Array: A Tale of Three Temperatures",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206701"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-g9x1-wnnd",
+      "doi": "10.1103/g9x1-wnnd",
+      "title": "Atomistic Simulation of Subcritical Crack Growth in Glass in Vacuum",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-kj1q-h9pw",
+      "doi": "10.1103/kj1q-h9pw",
+      "title": "Terahertz Switching of Two-dimensional Antiferromagnetic Order",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206702"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-zpbg-7137",
+      "doi": "10.1103/zpbg-7137",
+      "title": "Many-Body-Driven Ultrafast Exciton Relaxation Enabled by Phonon-Activated Coulomb Coupling",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-10",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206401"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-l5j1-7b4d",
+      "doi": "10.1103/l5j1-7b4d",
+      "title": "Long-Range and Short-Range Longitudinal Flow Decorrelations in the Quark-Gluon Plasma",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "202301"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-y95w-7ztb",
+      "doi": "10.1103/y95w-7ztb",
+      "title": "Lower Limit on the Double-Alpha Decay of Ra 224",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "202501"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-nn1b-pxhf",
+      "doi": "10.1103/nn1b-pxhf",
+      "title": "Grain-Scale Origin of Stick-Slip Waves in Silo Discharge: Influence of Cohesion",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "208202"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-99gj-qpbv",
+      "doi": "10.1103/99gj-qpbv",
+      "title": "Walk-on-Spheres Solution to Heterogeneous Transport Phenomena",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "207102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-qqpd-92fb",
+      "doi": "10.1103/qqpd-92fb",
+      "title": "Open-Boundary-Condition-Persistent Point-Gap Bound States in the Non-Hermitian Continuum",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-13",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206603"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-1lmr-876g",
+      "doi": "10.1103/1lmr-876g",
+      "title": "High-Heating Efficiency and Reproducibility in Double-Cone Ignition Experiments",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-16",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "215101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-8bqv-q7xn",
+      "doi": "10.1103/8bqv-q7xn",
+      "title": "Multimode Squeezing and Multipartite Entanglement Generations with Topological Protection",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-16",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "213601"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-6bb2-hy7q",
+      "doi": "10.1103/6bb2-hy7q",
+      "title": "Transformation-Induced Plasticity in Metals Activated by Shape-Memory Ceramics",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-tzk8-nqby",
+      "doi": "10.1103/tzk8-nqby",
+      "title": "Strain-Tunable Competing Polar Orders in NbOCl 2",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216801"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ljsf-xwz9",
+      "doi": "10.1103/ljsf-xwz9",
+      "title": "Dual Relaxation Modes Control Polymer Crystallization",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "218102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-yk31-1s6y",
+      "doi": "10.1103/yk31-1s6y",
+      "title": "Experimental Bounds on Phonon Tunneling across Nanoscale Vacuum Gaps",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-4wrm-gr4b",
+      "doi": "10.1103/4wrm-gr4b",
+      "title": "Two-Fluid Effects in Z-Pinch Ablation Characterized by Unified Bayesian Inversion",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "215102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-1xgg-qdyd",
+      "doi": "10.1103/1xgg-qdyd",
+      "title": "Mendonça, Jachymski, and Wang Reply",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-19",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "219302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-23c1-33d4",
+      "doi": "10.1103/23c1-33d4",
+      "title": "Geometric Confinement Enhances Bacterial Transport by Accelerating Surface-Bulk Exchange",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-25",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "228301"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-qrsg-r5nk",
+      "doi": "10.1103/qrsg-r5nk",
+      "title": "Wang, Zhang, and Nestler Reply",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-01",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "239602"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-n961-7qx3",
+      "doi": "10.1103/n961-7qx3",
+      "title": "Quantum Anomalous Hall Metals with Interface-Governed Plateau Hierarchy",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-04",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "236602"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-d8tq-vyd7",
+      "doi": "10.1103/d8tq-vyd7",
+      "title": "Editorial: Selectivity in the Age of Generative Artificial Intelligence",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-07",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "240001"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    }
+  ],
+  "arxiv_candidates": [
+    {
+      "decision": "no_announcements_in_window",
+      "announcement_date": "2026-12-13",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2026-12-13",
+      "window": {
+        "version": "la-0600-arxiv24h-previous-journal-day-v1",
+        "timezone": "America/Los_Angeles",
+        "arxiv_start": "2026-12-12T14:00:00+00:00",
+        "arxiv_end": "2026-12-13T14:00:00+00:00",
+        "journal_publication_date": "2026-12-12"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "doi-10-1038-s41467-026-79893-9",
+      "doi": "10.1038/s41467-026-79893-9",
+      "title": "Olaparib and durvalumab before neoadjuvant chemotherapy in triple-negative or estrogen receptor-low breast cancer: the MEDIOLA window of opportunity trial",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Jiwon Koh, Kyung-Hun Lee, Dae-Won Lee, Ahrum Min, Han Suk Ryu, David Joon Ho, Hai Cao Truong Nguyen, Jinyong Kim, Yoon-Jung Shin, Yu-Jin Kim, Changhee Park, Won-Woo Lee, Hyeong-Gon Moon, Wonshik Han, Han-Byoel Lee, Tae Yong Kim, Morgan E. Diolaiti, David Quigley, Alan Ashworth, Rosa Hee Jung Kim, Mark J. O’Connor, Gi-Jeong Cheon, Nariya Cho, Seock-Ah Im",
+      "abstract": "Abstract Poly(ADP-ribose) polymerase (PARP) inhibitors can modulate anti-tumor immunity, but their effects on the tumor microenvironment remain unclear. In this single-arm, window of opportunity trial (NCT03594396), 54 patients with stage II/III triple-negative or estrogen receptor-low breast cancer received the PARP inhibitor olaparib for 4 weeks with a single dose of anti-PD-L1 durvalumab on day 15, followed by neoadjuvant chemotherapy. The primary endpoint, change in tumor biology including the microenvironment across serial biopsies at baseline, 2 and 4 weeks, was assessed by histopathology, RNA-seq, and multiplex immunohistochemistry. Secondary endpoints were pathologic complete response (pCR), response rate (RR), and safety. In the primary endpoint analysis, on-treatment biopsies showed reduced tumor content and increased inflammatory features relative to baseline. pCR was achieved in 38 patients (70.4%). RR was 48.1% and grade ≥3 treatment-related adverse events occurred in 1 patient (1.9%) on olaparib–durvalumab. In exploratory analyses, baseline functional homologous recombination deficiency by RAD51 assay was associated with early metabolic response, and after 2 weeks of olaparib, before durvalumab, tumors from patients achieving pCR showed suppression of proliferation-associated gene sets, enrichment of inflammatory signaling, and early expansion of CD8 + T-cell subsets and CXCL13 + T-cells, with CD8 + T-cells moving closer to tumor cells. These findings suggest that olaparib may render the tumor microenvironment more favorable for immune checkpoint blockade, generating a hypothesis on treatment sequencing.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79893-9",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79893-9"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Abstract Poly(ADP-ribose) polymerase (PARP) inhibitors can modulate anti-tumor immunity, but their effects on the tumor microenvironment remain unclear. In this single-arm, window of opportunity trial (NCT03594396), 54 patients with stage II/III triple-negative or estrogen receptor-low breast cancer received the PARP inhibitor olaparib for 4 weeks with a single dose of anti-PD-L1 durvalumab on day",
+      "summary": "Abstract Poly(ADP-ribose) polymerase (PARP) inhibitors can modulate anti-tumor immunity, but their effects on the tumor microenvironment remain unclear. In this single-arm, window of opportunity trial (NCT03594396), 54 patients with stage II/III triple-negative or estrogen receptor-low breast cancer received the PARP inhibitor olaparib for 4 weeks with a single dose of anti-PD-L1 durvalumab on day",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79893-9",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 8,
+        "feature_candidate": false,
+        "reason": "This is a clinical oncology trial investigating treatment response and tumor biology, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a clinical oncology trial investigating treatment response and tumor biology, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 8,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80776-2",
+      "doi": "10.1038/s41467-026-80776-2",
+      "title": "Confined homogenization strategy unlocks exceptional energy storage in lead-free multilayer capacitors",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Jianhua Wu, Ke Xu, Tiantian Zhang, Ningning Sun, Ye Zhao, Jinhua Du, Yong Li, Pei Han, Liwen Zhang, Jiaqi Liu, Houbing Huang",
+      "abstract": "Lead-free multilayer ceramic capacitors (MLCCs) with high energy density are highly desired for pulsed power technology in electrical and electronic systems. Herein, we propose an innovative confined homogenization strategy to achieve excellent energy storage performance by synergistically improving breakdown strength and tailoring relaxor behavior. Based on multi-ion cooperative occupation, chemical disorder replaces conventional heterogeneous phase boundaries, reconstructing the (0.7−x)BiFeO3−0.3BaTiO3-x(Ca1/7Na5/7)NbO3 ceramics into a confined homogenization characterized by macroscopic statistical homogeneity and microscopic constraint. The macroscopic homogeneity effectively eliminates defects arising from phase boundary incompatibility and weakened atomic bonding, which fundamentally reshapes the electrical conduction behavior, leading to a significantly enhanced breakdown electric field. Simultaneously, the microscopic constraint inherent to the confined homogenization profoundly frustrates the long-range dipole interaction, drastically restricting the correlation length to form short-range uncorrelated polar clusters, ultimately minimizing hysteresis and resulting in superior relaxor characteristics. Consequently, the optimized MLCCs deliver an exceptional energy storage density of 20.38 J cm−3 together with a high energy efficiency of 84.74% at 1220 kV cm−1. This work opens a novel route for high-performance energy storage materials, thereby advancing the development of miniaturized lead-free dielectrics for next generation high-power-density electronics. Future electronics need lead-free multilayer ceramic capacitors for high-density energy storage. Here, the authors show that a strategy called confined homogenization improves breakdown electric field and reduces energy loss, achieving an energy density of 20.38 J cm−3 and 84.74% efficiency.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80776-2",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80776-2"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Correlated Electrons",
+      "summary_en": "Lead-free multilayer ceramic capacitors (MLCCs) with high energy density are highly desired for pulsed power technology in electrical and electronic systems. Herein, we propose an innovative confined homogenization strategy to achieve excellent energy storage performance by synergistically improving breakdown strength and tailoring relaxor behavior. Based on multi-ion cooperative occupation, chemi",
+      "summary": "Lead-free multilayer ceramic capacitors (MLCCs) with high energy density are highly desired for pulsed power technology in electrical and electronic systems. Herein, we propose an innovative confined homogenization strategy to achieve excellent energy storage performance by synergistically improving breakdown strength and tailoring relaxor behavior. Based on multi-ion cooperative occupation, chemi",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80776-2",
+        "in_scope": true,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 60,
+        "feature_candidate": false,
+        "reason": "The ceramic energy-storage focus is technological, but the work also reports a material-physics mechanism linking chemical disorder to constrained dipolar correlations, relaxor behavior, and breakdown strength.",
+        "physics_advance": "In these lead-free ceramics, confined chemical homogenization frustrates long-range dipolar interactions into short-range polar clusters while improving breakdown strength."
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "selected",
+      "physics_advance": "In these lead-free ceramics, confined chemical homogenization frustrates long-range dipolar interactions into short-range polar clusters while improving breakdown strength.",
+      "ai_in_scope": true,
+      "relevance_reason": "The ceramic energy-storage focus is technological, but the work also reports a material-physics mechanism linking chemical disorder to constrained dipolar correlations, relaxor behavior, and breakdown strength.",
+      "relevance_method": "semantic",
+      "relevance_score": 60,
+      "feature_candidate": true
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80319-9",
+      "doi": "10.1038/s41467-026-80319-9",
+      "title": "Akkermansia muciniphila extracellular vesicles protect mice with depleted microbiota from Salmonella Enteritidis via RARα activation",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Wei Rao, Xingrui Xu, Tenglong Miao, Zhenzhen Ning, Chongyang Lyu, Boyuan Wang, Yongjin Dai, Junsheng Sheng, Xinqi Yang, Duomin Li, Wanling Li, Yang Dong, Xinglian Xu, Guanghong Zhou, Huhu Wang",
+      "abstract": "Probiotics have emerged as promising strategies against enteric pathogens such as Salmonella Enteritidis, a leading cause of foodborne gastroenteritis. However, live bacteria face inherent limitations. Probiotic extracellular vesicles represent a cell-free alternative, but whether they confer comparable protection through microbiota-dependent or host-directed mechanisms remains unclear. Here, we demonstrate that oral administration of Akkermansia muciniphila extracellular vesicles (A-EV) confers robust protection against S. Enteritidis infection in mice by reducing bacterial colonization, maintaining intestinal barrier integrity, and restoring immune homeostasis through modulation of CD4⁺ T helper cells, neutrophils, and macrophages. Notably, A-EV retained protective activity in microbiota-depleted mice, whereas live A. muciniphila lost its protective capacity. Mechanistically, A-EV enhance conversion of retinol to retinoic acid and RARα signaling, which suppressed NF-κB pathway activation, upregulated tight junction proteins, and reduced bacterial translocation. These findings establish A-EV as a postbiotic strategy against enteric infections and reveal RARα signaling as a potential target for Salmonella prevention. Akkermansia muciniphilaextracellular vesicles enhance retinoic acid–RARα signaling to preserve the gut barrier and restore immune balance, protecting both conventional and microbiota-depleted mice from Salmonella Enteritidis infection.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80319-9",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80319-9"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Probiotics have emerged as promising strategies against enteric pathogens such as Salmonella Enteritidis, a leading cause of foodborne gastroenteritis. However, live bacteria face inherent limitations. Probiotic extracellular vesicles represent a cell-free alternative, but whether they confer comparable protection through microbiota-dependent or host-directed mechanisms remains unclear. Here, we d",
+      "summary": "Probiotics have emerged as promising strategies against enteric pathogens such as Salmonella Enteritidis, a leading cause of foodborne gastroenteritis. However, live bacteria face inherent limitations. Probiotic extracellular vesicles represent a cell-free alternative, but whether they confer comparable protection through microbiota-dependent or host-directed mechanisms remains unclear. Here, we d",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80319-9",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 6,
+        "feature_candidate": false,
+        "reason": "This is a microbiology and host-immunity study of infection protection, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a microbiology and host-immunity study of infection protection, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 6,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80827-8",
+      "doi": "10.1038/s41467-026-80827-8",
+      "title": "Upconversion luminescent metasurfaces for enhanced bidirectional chiral emission",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Jihae Lee, Minsu Jeong, Jongha Yoon, Hyunjung Kang, Chunghwan Jung, Chanbeom Jeon, Junsuk Rho",
+      "abstract": "Upconversion nanoparticles are attractive emitters for information security, biophotonics, and optoelectronics, but suffer from low quantum yield and a lack of intrinsic chirality. Metasurfaces can enhance their luminescence and control its polarization. Conventional approaches place the nanoparticles on prefabricated metasurfaces, where insufficient spatial overlap between the emitters and photonic modes leaves the full potential of metasurfaces unexploited. Here, we print upconversion luminescent metasurfaces in a single nanoimprinting step, embedding the emitters directly within the resonators. Owing to broken in-plane twofold rotational symmetry, our metasurfaces simultaneously emit enhanced left- and right-handed circularly polarized luminescence in opposite directions. Coupling to quasi-bound states in the continuum enhances the luminescence up to 53-fold. Two such modes within the same metasurface exhibit different optimal radiative quality factors, suggesting that non-radiative loss depends on the modal field distribution and is an important consideration alongside the radiative quality factor when designing light-emitting metasurfaces. Our printable platform offers a scalable route toward multifunctional nanophotonic devices. The authors print metasurfaces in a single step with upconversion nanoparticles embedded inside, emitting the two circular polarizations in opposite directions, and find that the quality factor maximizing brightness differs between photonic modes.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80827-8",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80827-8"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Upconversion nanoparticles are attractive emitters for information security, biophotonics, and optoelectronics, but suffer from low quantum yield and a lack of intrinsic chirality. Metasurfaces can enhance their luminescence and control its polarization. Conventional approaches place the nanoparticles on prefabricated metasurfaces, where insufficient spatial overlap between the emitters and photon",
+      "summary": "Upconversion nanoparticles are attractive emitters for information security, biophotonics, and optoelectronics, but suffer from low quantum yield and a lack of intrinsic chirality. Metasurfaces can enhance their luminescence and control its polarization. Conventional approaches place the nanoparticles on prefabricated metasurfaces, where insufficient spatial overlap between the emitters and photon",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80827-8",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 24,
+        "feature_candidate": false,
+        "reason": "The central contribution is engineering a nanophotonic emitter platform and optimizing its optical output, rather than discovering condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The central contribution is engineering a nanophotonic emitter platform and optimizing its optical output, rather than discovering condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 24,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80140-4",
+      "doi": "10.1038/s41467-026-80140-4",
+      "title": "Metafiber spectrometer enabled by TPP-printed volumetric freeform metasurfaces",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Ting Ma, Haiming Qiu, Xianjin Liu, Qiwen Bao, Derui Zeng, Shuji Mo, Yongkang Dong, Xuejin Li, Jun-Jun Xiao, Jiajun Tian",
+      "abstract": "Reconstructive spectrometers combine complex optical encoding with computational inference, yet their physical limits remain unclear. We establish a fundamental relationship between spectral reconstruction accuracy and Fisher information (FI), revealing inherent super-resolution capability under high signal-to-noise conditions. Guided by this principle, we develop a metafiber spectrometer with four layers of volumetric freeform disordered metasurfaces fabricated by two-photon polymerization directly on a fiber end-face. Cascaded diffraction from randomized meta-atoms enhances spatial-field disorder and spectral distinguishability. An analytical framework based on FI and transmission-matrix statistics enables rapid structural screening without exhaustive full-wave simulation or inverse design. The 120-μm-diameter encoder achieves 15-pm resolution over the 1480–1640 nm telecom band, enabling high-precision fiber Bragg grating thermometry and Fabry–Pérot cavity demodulation. Here, we show that FI-guided disorder engineering provides a robust route to ultracompact, super-resolving lab-on-fiber spectrometers for portable sensing and biochemical analysis and quantitative insight into the fundamental performance limits of reconstructive spectroscopy. The study establishes a quantitative link between spectral reconstruction accuracy and Fisher information and demonstrates a 120-μm metafiber spectrometer with 15-pm spectral resolution across the telecommunications band, enabling compact and high precision optical sensing.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80140-4",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80140-4"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Reconstructive spectrometers combine complex optical encoding with computational inference, yet their physical limits remain unclear. We establish a fundamental relationship between spectral reconstruction accuracy and Fisher information (FI), revealing inherent super-resolution capability under high signal-to-noise conditions. Guided by this principle, we develop a metafiber spectrometer with fou",
+      "summary": "Reconstructive spectrometers combine complex optical encoding with computational inference, yet their physical limits remain unclear. We establish a fundamental relationship between spectral reconstruction accuracy and Fisher information (FI), revealing inherent super-resolution capability under high signal-to-noise conditions. Guided by this principle, we develop a metafiber spectrometer with fou",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80140-4",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 18,
+        "feature_candidate": false,
+        "reason": "The paper develops a spectrometer and reconstruction framework for optical sensing, which is instrumentation and computational optics rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The paper develops a spectrometer and reconstruction framework for optical sensing, which is instrumentation and computational optics rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 18,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79879-7",
+      "doi": "10.1038/s41467-026-79879-7",
+      "title": "Fast and robust memristive cell based on 2D materials for energy-efficient in-memory computing",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Yuwan Hong, Yanming Liu, Ruoyu Zhao, Zijun Wang, Zhongyuan Pang, Zhibin Wang, Yuyang Peng, Peigen Zhang, Yizhe Guo, Anhan Liu, Ao Tian, Songang Peng, Hao Guo, Tian-Ling Ren, He Tian",
+      "abstract": "Deploying computing-in-memory (CIM) systems for artificial intelligence applications can improve computational throughput and energy efficiency. Two-dimensional (2D) materials are being explored for such systems because of their electronic properties and compatibility with heterogeneous integration. However, existing implementations often face a trade-off between switching speed and endurance, which can reduce write throughput and reliability, offsetting the latency and energy benefits of CIM architectures. Here, we demonstrate a MoS2 based 1T1R memristive cell that simultaneously achieves high-speed switching (20 ns) with robust endurance (>105 cycles), and low programming energy (0.27 pJ per bit). Central to this performance is a comprehensive theory of transistor-driven mechanism that enhances switching kinetics and stability. We also fabricated a 10×10 1T1R array and evaluated its use in a hybrid hardware–software scheme that compensates for hard-error-induced accuracy loss, supporting progress toward scalable and robust neural network deployment. The speed–endurance trade-off remains a key challenge for 2D-material computing-in-memory systems. Hong et al. report a MoS₂-based cell that achieves a switching speed of 20 ns and an endurance exceeding 10⁵ cycles. Array demonstrations reveal low-power operation and mitigate accuracy degradation caused by non-idealities.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79879-7",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79879-7"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "Deploying computing-in-memory (CIM) systems for artificial intelligence applications can improve computational throughput and energy efficiency. Two-dimensional (2D) materials are being explored for such systems because of their electronic properties and compatibility with heterogeneous integration. However, existing implementations often face a trade-off between switching speed and endurance, whi",
+      "summary": "Deploying computing-in-memory (CIM) systems for artificial intelligence applications can improve computational throughput and energy efficiency. Two-dimensional (2D) materials are being explored for such systems because of their electronic properties and compatibility with heterogeneous integration. However, existing implementations often face a trade-off between switching speed and endurance, whi",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79879-7",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 38,
+        "feature_candidate": false,
+        "reason": "This is primarily a memristive-device performance and in-memory-computing study, and its switching-mechanism analysis does not establish an independent substantial advance in condensed-matter physics.",
+        "physics_advance": "The paper attributes improved switching kinetics and stability in the MoS₂ memristive cell to a transistor-driven mechanism."
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "The paper attributes improved switching kinetics and stability in the MoS₂ memristive cell to a transistor-driven mechanism.",
+      "ai_in_scope": false,
+      "relevance_reason": "This is primarily a memristive-device performance and in-memory-computing study, and its switching-mechanism analysis does not establish an independent substantial advance in condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 38,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80813-0",
+      "doi": "10.1038/s41467-026-80813-0",
+      "title": "The vetiver genome reveals the biosynthesis of its signature fragrance",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Hangzhi Zhu, Fangfang Chen, Yan Yao, Xiaochun Xiao, Yao Zhi, Yonghong Zhang, Fan Zhang, Lei Gao, Li Lu",
+      "abstract": "Vetiver (Chrysopogon zizanioides) is an aromatic grass whose root essential oil is widely used in perfumery, with sesquiterpenoids as the main aroma contributors. Here, we assemble its haplotype-resolved genome and identify six sesquiterpene synthases (TPSs) and eight CYP450s responsible for key aroma determinants. The combination of CzTPS3 and CYP71Z86/87 produces diverse sesquiterpenoids, including vetiselinenol, (E)-isovalencenol, and α-vetivone. A biosynthetic gene cluster containing CzTPS4/5 and CYP71Z83/84/85 is also identified. In vitro combinatorial biosynthesis yields ziza-6(13)-en-3α-ol, khusimol, isodaucen-12-ol and 11,13-epoxy-isodaucene. A tandem cluster of CYP71W70/71/72 enabled efficient de novo production of ziza-6(13)-en-3-one, which can be further converted to 2‑epi‑ziza‑6(13)‑en‑3‑one upon heating. Mechanistic studies identify the key residues governing the regiospecificity and catalytic efficiency of these CYP450s, while evolutionary analyses show that the TPS and CYP450 families collectively shape vetiver’s characteristic fragrance. Our findings resolve the mystery of vetiver’s scent and establish a synthetic biology platform for producing these high-value compounds. Vetiver (Chrysopogon zizanioides), an aromatic grass of the Poaceae family, is the source of the highly valued vetiver oil. Here, the authors present a haplotype-resolved genome assembly and elucidate the biosynthetic pathway underlying the production of key aroma compounds in vetiver oil.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80813-0",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80813-0"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Vetiver (Chrysopogon zizanioides) is an aromatic grass whose root essential oil is widely used in perfumery, with sesquiterpenoids as the main aroma contributors. Here, we assemble its haplotype-resolved genome and identify six sesquiterpene synthases (TPSs) and eight CYP450s responsible for key aroma determinants. The combination of CzTPS3 and CYP71Z86/87 produces diverse sesquiterpenoids, includ",
+      "summary": "Vetiver (Chrysopogon zizanioides) is an aromatic grass whose root essential oil is widely used in perfumery, with sesquiterpenoids as the main aroma contributors. Here, we assemble its haplotype-resolved genome and identify six sesquiterpene synthases (TPSs) and eight CYP450s responsible for key aroma determinants. The combination of CzTPS3 and CYP71Z86/87 produces diverse sesquiterpenoids, includ",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80813-0",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 0,
+        "feature_candidate": false,
+        "reason": "This is a plant-genomics and biosynthesis study, not research on condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a plant-genomics and biosynthesis study, not research on condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 0,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80331-z",
+      "doi": "10.1038/s41467-026-80331-z",
+      "title": "Bio-inspired multilevel visual filter for multidimensional and multi-object perception",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Biyi Jiang, Pei-Yu Huang, Jun Lan, Liang Ran, Longyang Lin, Cheng-Yan Xu, Jing-Kai Qin, Feichi Zhou",
+      "abstract": "Natural environments present complex, multidimensional visual stimuli that demand efficient, robust perception. The human visual system interprets complex scenes through hierarchical, multilevel processing, yet existing neuromorphic vision devices struggle to handle multidimensional stimuli and multiple objects. Here, we report a multilevel visual filter based on a MoS2-HZO ferroelectric field-effect transistor (FeFET), enabling decoupling of wavelength, intensity, and semantic (ferroelectric state) dimensions within a single device. Co-designed with a visual filter-bank algorithm, we construct a multidimensional, multi-object perception system using an all-homogeneous FeFET array. It emulates retinal-to-cortical hierarchical filtering through low-level color clustering, mid-level image segmentation, and high-level similarity-based recognition. The system achieves 91.0% accuracy on noisy colored digits and 93.5% on overlapping, noisy mixed-colored digits, outperforming single-dimensional systems by 56.4% and 9.8%, respectively. With microwatt-level power consumption, the system achieves over three orders of magnitude lower power consumption and a more compact hardware architecture than state-of-the-art systems capable of full hierarchical processing. Natural environments present multidimensional visual signals and demand robust multiple objects perception. Jiang et al. report a multilevel visual device that decouples wavelength, intensity, and ferroelectric-state encoded semantic information, enabling hierarchical filtering with compact, low-power hardware.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80331-z",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80331-z"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Natural environments present complex, multidimensional visual stimuli that demand efficient, robust perception. The human visual system interprets complex scenes through hierarchical, multilevel processing, yet existing neuromorphic vision devices struggle to handle multidimensional stimuli and multiple objects. Here, we report a multilevel visual filter based on a MoS2-HZO ferroelectric field-eff",
+      "summary": "Natural environments present complex, multidimensional visual stimuli that demand efficient, robust perception. The human visual system interprets complex scenes through hierarchical, multilevel processing, yet existing neuromorphic vision devices struggle to handle multidimensional stimuli and multiple objects. Here, we report a multilevel visual filter based on a MoS2-HZO ferroelectric field-eff",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80331-z",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 25,
+        "feature_candidate": false,
+        "reason": "The primary contribution is a neuromorphic vision device and perception-system performance demonstration, not a new finding about condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary contribution is a neuromorphic vision device and perception-system performance demonstration, not a new finding about condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 25,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80357-3",
+      "doi": "10.1038/s41467-026-80357-3",
+      "title": "Cannabinoid-driven epigenetic remodeling of a chromatin-lipid homeostatic axis via ARID1A in endometrial cancer",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Laura Coll-Iglesias, Manel Alberti-Valls, Nuria Bonifaci, Laura Devis-Jauregui, Cristina Megino-Luque, Carlos Lopez-Gil, Sara Olave, Mireia Olivan, Angel Fernandez-Ruiz, Elia Obis, Sonia Gatius, Katja Gassner, Francisco J. Llobet, Anna Balykina, Xiaolin Wu, Eva Soler-Sole, Julia Castells-Lopez, Ruth Rodriguez-Barrueco, Eduard Dorca, Marc Barahona, Marta Gil-Martin, Beatriz Pardo, Meritxell Rovira, Eva Colas, Xavier Dolcet, Reinald Pamplona, Xavier Matias-Guiu, Núria Eritja, David Llobet-Navas",
+      "abstract": "Abstract ARID1A is widely regarded as a tumor suppressor, yet emerging evidence suggests context-dependent functions beyond tumor initiation. In endometrial cancer, where ARID1A alterations frequently arise during tumor evolution, these noncanonical roles remain poorly understood. Here, integrated multiomics, bioenergetic analyses, patient-derived xenografts and genetically engineered mouse models demonstrate that functional ARID1A sustains metabolic adaptation to nutrient stress and therapy resistance by maintaining a chromatin-lipid homeostatic program that supports mitochondrial fatty acid oxidation. We further show that the phytocannabinoid Δ9-tetrahydrocannabinol (THC) downregulates ARID1A, disrupting an ARID1A-CPT1A regulatory axis, impairing fatty acid utilization and creating a metabolically vulnerable state. Although THC primarily induces cytostatic and stress-associated responses, disruption of this adaptive program enhances sensitivity to sorafenib in resistant tumors. These findings identify ARID1A as a regulator of metabolic plasticity and uncover a therapeutically exploitable chromatin-lipid metabolic vulnerability in endometrial cancer.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80357-3",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80357-3"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Superconductivity",
+      "summary_en": "Abstract ARID1A is widely regarded as a tumor suppressor, yet emerging evidence suggests context-dependent functions beyond tumor initiation. In endometrial cancer, where ARID1A alterations frequently arise during tumor evolution, these noncanonical roles remain poorly understood. Here, integrated multiomics, bioenergetic analyses, patient-derived xenografts and genetically engineered mouse models",
+      "summary": "Abstract ARID1A is widely regarded as a tumor suppressor, yet emerging evidence suggests context-dependent functions beyond tumor initiation. In endometrial cancer, where ARID1A alterations frequently arise during tumor evolution, these noncanonical roles remain poorly understood. Here, integrated multiomics, bioenergetic analyses, patient-derived xenografts and genetically engineered mouse models",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80357-3",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 0,
+        "feature_candidate": false,
+        "reason": "This is a cancer-biology and therapeutic-vulnerability study, outside condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a cancer-biology and therapeutic-vulnerability study, outside condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 0,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79583-6",
+      "doi": "10.1038/s41467-026-79583-6",
+      "title": "GigaHeart: a cardiac-specific CT foundation model for heart sizing",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Hanwen Xu, Addie Woicik, Sanaz Asadian, Junbo Shen, Zhengyan Zhang, Ali Nabipoor, J. Peter Musi, Jeffrey Keenan, Maziar Khorsandi, Bassel Al-Alao, Ioannis Dimarakis, Hamid Chalian, Yiing Lin, Daniel Fishbein, Jay Pal, Sheng Wang, Shin Lin",
+      "abstract": "Heart size matching is critical for heart transplantation. Current approaches rely on predicted heart mass (PHM) equations derived from demographic variables like height, weight, sex and age and can be improved upon by personalized information from chest computed tomography images. Here, we develop GigaHeart, a cardiac-specific foundation model pretrained on 180,897 chest CT volumes from 56,607 patients using a self-supervised learning strategy that directs representation learning toward cardiac features. GigaHeart is fine-tuned for cardiac volume segmentation and normal heart-volume prediction. Compared with predicted heart mass, CT-derived total cardiac volumes achieves a 33.3% improvement in explained variance over PHM (R2 = 0.36 versus R2 = 0.27). The model reduces mean squared error by 57% compared with PHM (1.6 x 104 versus 3.7 x 104 respectively, p = 1.2 x 10−6) in predicting normal cardiac volumes. Across eight cardiac classification tasks and multiple cross-device and cross-cohort evaluations, GigaHeart outperforms existing CT foundation models, demonstrating the value of organ-specific foundation models for cardiac imaging and transplantation. Researchers developed a chest CT foundation model called Gigaheart, which achieves the best performance on multiple classification tasks and finetuned it for heart transplant size matching.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79583-6",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79583-6"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Heart size matching is critical for heart transplantation. Current approaches rely on predicted heart mass (PHM) equations derived from demographic variables like height, weight, sex and age and can be improved upon by personalized information from chest computed tomography images. Here, we develop GigaHeart, a cardiac-specific foundation model pretrained on 180,897 chest CT volumes from 56,607 pa",
+      "summary": "Heart size matching is critical for heart transplantation. Current approaches rely on predicted heart mass (PHM) equations derived from demographic variables like height, weight, sex and age and can be improved upon by personalized information from chest computed tomography images. Here, we develop GigaHeart, a cardiac-specific foundation model pretrained on 180,897 chest CT volumes from 56,607 pa",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79583-6",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 0,
+        "feature_candidate": false,
+        "reason": "This is a medical-imaging AI study focused on heart sizing and transplantation, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a medical-imaging AI study focused on heart sizing and transplantation, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 0,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80744-w",
+      "doi": "10.1038/s41467-026-80744-w",
+      "title": "Molecular isomerization drives H-type dimeric π-π stacking and unlocks bright NIR-II emission for efficient photothermal therapy",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Heng Li, Mengying Wang, Hanjian Lai, Pengbo Ding, Shaokuan Gong, Liang Han, Ying Gu, Yujian Zhang, Xihan Chen, Liang Guo, Feng He, Leilei Tian",
+      "abstract": "Phototheranostic materials integrating safe laser-activated photothermal therapy (PTT) with high-resolution near-infrared (NIR)-II fluorescence imaging are highly desirable for efficient tumor treatment. However, according to the energy gap law, low-bandgap phototheranostic molecules typically show high photothermal conversion efficiency (PCE) but low fluorescence quantum yield (PLQY), diminishing their imaging sensitivity. Enhancing NIR‑II imaging requires promoted light-harvesting and optimized excited‑state dissipation pathways, which depend critically on molecular packing. Here we demonstrate that molecular isomerization is an efficient strategy for tuning intermolecular packing modes to achieve both high PLQY and a photothermal effect. By modifying the position of the pyrrole ring in the central donor core of two A-D-A-type molecules, the packing mode transitions from three-dimensional, long-range π-π stacking to short-range H-dimeric π-π stacking, which is a rare packing mode for large π-conjugated backbones. These discrete H-dimeric stacks facilitate exciton localization, suppress intramolecular vibrations and rotations, and thereby promote radiative transitions. Furthermore, the cofacial, short-range π-π stacking within H-dimers improves NIR absorptivity and heat generation. Consequently, we develop a phototheranostic material with strong light-harvesting capability, a PCE of 81.0%, and a PLQY of 3.2%, enabling NIR-II imaging with a high signal-to-background ratio of 4.39 and efficient PTT in female mice bearing breast tumors under skin-safe laser irradiation. Narrow-bandgap materials usually generate heat at the expense of fluorescence. Here, the authors report a molecular isomerization strategy that switches intermolecular packing from long-range to short-range H-dimer stacking, simultaneously enhancing fluorescence and heat generation, thereby enabling effective imaging and therapy with low-intensity, skin-safe laser light.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80744-w",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80744-w"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Thermal & Thermoelectric",
+      "summary_en": "Phototheranostic materials integrating safe laser-activated photothermal therapy (PTT) with high-resolution near-infrared (NIR)-II fluorescence imaging are highly desirable for efficient tumor treatment. However, according to the energy gap law, low-bandgap phototheranostic molecules typically show high photothermal conversion efficiency (PCE) but low fluorescence quantum yield (PLQY), diminishing",
+      "summary": "Phototheranostic materials integrating safe laser-activated photothermal therapy (PTT) with high-resolution near-infrared (NIR)-II fluorescence imaging are highly desirable for efficient tumor treatment. However, according to the energy gap law, low-bandgap phototheranostic molecules typically show high photothermal conversion efficiency (PCE) but low fluorescence quantum yield (PLQY), diminishing",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80744-w",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 22,
+        "feature_candidate": false,
+        "reason": "The central contribution is a biomedical phototheranostic material and its imaging and therapy performance, rather than a condensed-matter physics discovery.",
+        "physics_advance": "Shows that molecular isomerization changes π-stacking to short-range H-dimers, localizing excitons and altering radiative and heat-dissipation pathways."
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "Shows that molecular isomerization changes π-stacking to short-range H-dimers, localizing excitons and altering radiative and heat-dissipation pathways.",
+      "ai_in_scope": false,
+      "relevance_reason": "The central contribution is a biomedical phototheranostic material and its imaging and therapy performance, rather than a condensed-matter physics discovery.",
+      "relevance_method": "semantic",
+      "relevance_score": 22,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79862-2",
+      "doi": "10.1038/s41467-026-79862-2",
+      "title": "Chondrule fragments in particles from the carbonaceous asteroid (101955) Bennu",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Kathie Thomas-Keprta, Loan Le, Simon Clemett, Laura B. Seifert, Lindsay P. Keller, Ann N. Nguyen, Roger Harrington, Romy Hanna, Zia Rahman, Timmons Erickson, Leonard Suess, Jennifer Gorce, Tim J. McCoy, Tom J. Zega, Sara S. Russell, Harold C. Connolly, Dante S. Lauretta",
+      "abstract": "Abstract We report the identification of chondrules in a subset of surface regolith samples from the carbonaceous asteroid (101955) Bennu, returned by NASA’s OSIRIS-REx mission. Prior to Earth return, remote spectroscopy of Bennu’s regolith indicated a close resemblance to the aqueously altered CI-type carbonaceous chondrites. Consequently, there was little to no expectation that chondrules would be found in Bennu samples. Notwithstanding, we demonstrate that a small fraction ( &lt; 1%) of Bennu particles contains numerous chondrule fragments. Although these fragments share many traits of chondrules observed in carbonaceous chondrites, they stand apart by their lack of any discernible mesostasis or secondary phyllosilicate replacement phases. We conclude that aqueous alteration in Bennu’s parent body may have removed any mesostasis within the chondrule fragments. Here we show Bennu samples are distinguished from CI chondrites and help constrain the reservoir from which Bennu’s parent body formed and the geologic processes that occurred within it.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79862-2",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79862-2"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Abstract We report the identification of chondrules in a subset of surface regolith samples from the carbonaceous asteroid (101955) Bennu, returned by NASA’s OSIRIS-REx mission. Prior to Earth return, remote spectroscopy of Bennu’s regolith indicated a close resemblance to the aqueously altered CI-type carbonaceous chondrites. Consequently, there was little to no expectation that chondrules would ",
+      "summary": "Abstract We report the identification of chondrules in a subset of surface regolith samples from the carbonaceous asteroid (101955) Bennu, returned by NASA’s OSIRIS-REx mission. Prior to Earth return, remote spectroscopy of Bennu’s regolith indicated a close resemblance to the aqueously altered CI-type carbonaceous chondrites. Consequently, there was little to no expectation that chondrules would ",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79862-2",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 8,
+        "feature_candidate": false,
+        "reason": "This is a planetary-science study of asteroid regolith and chondrule fragments, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a planetary-science study of asteroid regolith and chondrule fragments, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 8,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80267-4",
+      "doi": "10.1038/s41467-026-80267-4",
+      "title": "A spatially organized dual-metal catalyst enables efficient and long-lived H2-driven enzymatic hydrogenation",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Chaosheng Peng, Heyi Fan, Yifei Zhang",
+      "abstract": "Efficient NAD(P)H recycling is vital for diverse enzymatic reductive transformations, but conventional approaches often rely on costly sacrificial substrates, generate undesired byproducts, or face scale-up challenges. Here, we report a rationally designed covalent organic framework (COF) catalyst spatially incorporating platinum nanoparticles and a rhodium complex that efficiently regenerate NAD(P)H under mild conditions using H2 as a clean, atom-economical reductant. By intensifying the rate-limiting hydrogen activation, the triformylphloroglucinol–bipyridine COF-supported rhodium/platinum catalyst (TpBpy-Rh/Pt) achieves a Rh-based turnover frequency of 600 h−1 at 25 °C and 1 atm H2, which, to the best of our knowledge, is an order of magnitude higher than previously reported. Coupling this catalyst with enzymes such as alcohol dehydrogenase, aldose reductase, or ene-reductase achieves over 90% substrate conversion, with total turnover numbers with respect to Rh atom exceeding 10,000. These findings demonstrate the promise of H2-driven biological hydrogenation for practical applications. Efficient NAD(P)H recycling is essential for diverse enzymatic reductive transformations, but conventional approaches often rely on costly sacrificial substrates, generate undesired byproducts, or are difficult to scale-up. Here, the authors report a rationally designed covalent organic framework catalyst spatially incorporating platinum nanoparticles and a rhodium complex that efficiently regenerate NAD(P)H under mild conditions using H2",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80267-4",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80267-4"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "Efficient NAD(P)H recycling is vital for diverse enzymatic reductive transformations, but conventional approaches often rely on costly sacrificial substrates, generate undesired byproducts, or face scale-up challenges. Here, we report a rationally designed covalent organic framework (COF) catalyst spatially incorporating platinum nanoparticles and a rhodium complex that efficiently regenerate NAD(",
+      "summary": "Efficient NAD(P)H recycling is vital for diverse enzymatic reductive transformations, but conventional approaches often rely on costly sacrificial substrates, generate undesired byproducts, or face scale-up challenges. Here, we report a rationally designed covalent organic framework (COF) catalyst spatially incorporating platinum nanoparticles and a rhodium complex that efficiently regenerate NAD(",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80267-4",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 15,
+        "feature_candidate": false,
+        "reason": "The primary advance is a catalytic and enzymatic hydrogenation method, not a study of condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary advance is a catalytic and enzymatic hydrogenation method, not a study of condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 15,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79774-1",
+      "doi": "10.1038/s41467-026-79774-1",
+      "title": "Structural insights into late-stage photosystem II assembly by Psb32",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Stefan Bohn, Yat Kei Lo, Jan Lambertz, Gyana Prakash Mahapatra, Jakob Meier-Credo, Torben Fürtges, Pasqual Liauw, Raphael Gasper, Dennis Wiens, Julian D. Langer, Georg Hochberg, Eckhard Hofmann, Till Rudack, Marc M. Nowaczyk, Jan M. Schuller",
+      "abstract": "Abstract Photosystem II (PSII) assembly is a stepwise process in which intermediate complexes with auxiliary proteins are transiently formed to allow efficient de novo biogenesis or repair of damaged PSII. In particular, the role of extrinsic PSII subunits (PsbO, PsbU, PsbV) and auxiliary proteins such as Psb27 for the formation and photoactivation of the Mn 4 O 5 Ca cluster, which catalyzes the unique water splitting reaction in mature PSII, remains unclear. In this work, we have determined the cryo-EM structure of two late-stage PSII assembly intermediates from Thermosynechococcus vestitus BP-1. In contrast to previous studies, the resulting monomeric PSII complexes contain both PsbJ and Psb27 and exhibit a fully mature acceptor side, while the oxygen evolving complex (OEC) is still in an immature state. The second complex additionally associates with the late-acting assembly factor Psb32 and the extrinsic subunit PsbV. While Psb32 has received little attention, its proposed role in the complex challenges the previous assumption that all extrinsic subunits associate spontaneously, as well as the notion that PsbO initiates binding and solely drives OEC formation. Our structures of the Psb27-PSII and Psb32-PSII intermediates provide novel insights into how structural changes of C-termini of the D1 and D2 core proteins regulate maturation of the OEC and how the catalytic side is prepared for binding of the Mn 4 O 5 Ca cluster. The Psb32-PSII complex potentially represents the final PSII assembly intermediate that precedes the incorporation and photoactivation of the Mn 4 O 5 Ca cluster, allowing us to explain the final steps in the PSII biogenesis and assembly pipeline in great detail, as only the two extrinsic subunits PsbO and PsbU are missing.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79774-1",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79774-1"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Abstract Photosystem II (PSII) assembly is a stepwise process in which intermediate complexes with auxiliary proteins are transiently formed to allow efficient de novo biogenesis or repair of damaged PSII. In particular, the role of extrinsic PSII subunits (PsbO, PsbU, PsbV) and auxiliary proteins such as Psb27 for the formation and photoactivation of the Mn 4 O 5 Ca cluster, which catalyzes the u",
+      "summary": "Abstract Photosystem II (PSII) assembly is a stepwise process in which intermediate complexes with auxiliary proteins are transiently formed to allow efficient de novo biogenesis or repair of damaged PSII. In particular, the role of extrinsic PSII subunits (PsbO, PsbU, PsbV) and auxiliary proteins such as Psb27 for the formation and photoactivation of the Mn 4 O 5 Ca cluster, which catalyzes the u",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79774-1",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 6,
+        "feature_candidate": false,
+        "reason": "This is a structural biology study of photosystem II assembly rather than condensed-matter research.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a structural biology study of photosystem II assembly rather than condensed-matter research.",
+      "relevance_method": "semantic",
+      "relevance_score": 6,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80405-y",
+      "doi": "10.1038/s41467-026-80405-y",
+      "title": "Programmable hair dyes build on natural aromatic polymers",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Xujing Liu, Shujun Tan, Jiayi Pan, Rui Liu, Jiying Zhang, Hairong Wang, Xiang Hao, Feng Peng",
+      "abstract": "In plant cell walls, lignin functions as a chromophoric adhesive that strongly binds cellulose fiber bundles while providing mechanical reinforcement and protection against light, oxidation, and biological attack. Inspired by this, we combine molecular engineering of lignin with its self-assembly into functional nanoparticles for high-performance and sustainable dyeing for human hair bundles. Rather than decolorizing lignin, we exploit its intrinsic aromatic chromophores and molecularly engineer its structure with distinct phenolic motifs to regulate chromophoric structures and optical properties, interfacial adhesion, and protective functions. Phenolated lignin nanoparticles (Ph-LNPs) assemble into a stable nano-coating on hair fibers without oxidants or metallic mordants, producing semi-permanent colors from orange to dark brown. Beyond coloration, dyed hair exhibits broad-spectrum reactive oxygen species scavenging, antibacterial activity against scalp-relevant bacteria, mechanically protective surface reinforcement, and excellent cytocompatibility with negligible skin irritation in vivo. Techno-economic analysis and life-cycle assessment indicate favorable economic feasibility and substantially reduced environmental impacts compared with conventional hair dye systems. This work reframes lignin from a problematic dark biomass byproduct into a multifunctional colorant for safer and more sustainable personal-care materials. Hair coloring is one of the most widely practiced cosmetic procedures, yet conventional dyes often rely on strong oxidizing agents such as hydrogen peroxide. Here, the authors develop a sustainable biomass-derived hairdye platform based on phenolated lignin nanoparticles that harnesses lignin’s intrinsic coloration. The resulting coating preserves hair tensile strength after dyeing, provides antioxidant and antibacterial properties, and exhibits excellent biocompatibility with negligible skin irritation.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80405-y",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80405-y"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "In plant cell walls, lignin functions as a chromophoric adhesive that strongly binds cellulose fiber bundles while providing mechanical reinforcement and protection against light, oxidation, and biological attack. Inspired by this, we combine molecular engineering of lignin with its self-assembly into functional nanoparticles for high-performance and sustainable dyeing for human hair bundles. Rath",
+      "summary": "In plant cell walls, lignin functions as a chromophoric adhesive that strongly binds cellulose fiber bundles while providing mechanical reinforcement and protection against light, oxidation, and biological attack. Inspired by this, we combine molecular engineering of lignin with its self-assembly into functional nanoparticles for high-performance and sustainable dyeing for human hair bundles. Rath",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80405-y",
+        "in_scope": false,
+        "soft_matter": true,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 10,
+        "feature_candidate": false,
+        "reason": "The work develops a lignin-polymer nanoparticle coating for hair dyeing and personal-care functions, placing it in applied soft materials rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": true,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "soft_matter",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The work develops a lignin-polymer nanoparticle coating for hair dyeing and personal-care functions, placing it in applied soft materials rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 10,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79960-1",
+      "doi": "10.1038/s41467-026-79960-1",
+      "title": "Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Mohamed H. Shaker, Xiao Liu, Hairong Gao, Heba Hassan, Chenwei Zhang, Yizhong Lei, Hongwei Lei, Zuojun Tan, Guangsheng Zhou, Song Wei, Xin Wang, Qiang Li",
+      "abstract": "Photosynthesis underpins crop yield by converting solar energy into chemical energy, yet plants utilize only about 1% of absorbed sunlight. Existing nanomaterials designed to enhance photosynthesis often trigger reactive oxygen species accumulation or environmental toxicity. Here we establish a bio-photocatalytic paradigm by engineering intrinsically photoactive and structurally tunable lignin nanoparticles (LNPs) from lignocellulosic biomass. The LNPs exhibit broad-spectrum light absorption and narrow band gaps, while S units and β–O–4 linkages govern their electronic structures and photoactivity, thus regulating photoexcited electron generation. Foliar application of LNPs augments the photosynthetic rate by 130% and yield by 28% in lettuce, while promoting growth in tomato and rapeseed. Transcriptomic responses strongly depend on LNP structure and feedstock. Moreover, LNPs exhibit antioxidant activity without inducing detectable oxidative stress in plants or causing adverse effects on soil biota. This work represents a starting point for developing biomass-derived photocatalysts to promote plant photosynthesis toward sustainable agriculture. Existing carbon- and metal-based nanomaterials can improve plant light utilization but often cause ROS accumulation, disrupt nutrient uptake, and pose environmental risks. Here, the authors address these limitations by using lignin nanoparticles derived from crop straw and wood as photocatalysts to enhance photosynthesis.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79960-1",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79960-1"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Photosynthesis underpins crop yield by converting solar energy into chemical energy, yet plants utilize only about 1% of absorbed sunlight. Existing nanomaterials designed to enhance photosynthesis often trigger reactive oxygen species accumulation or environmental toxicity. Here we establish a bio-photocatalytic paradigm by engineering intrinsically photoactive and structurally tunable lignin nan",
+      "summary": "Photosynthesis underpins crop yield by converting solar energy into chemical energy, yet plants utilize only about 1% of absorbed sunlight. Existing nanomaterials designed to enhance photosynthesis often trigger reactive oxygen species accumulation or environmental toxicity. Here we establish a bio-photocatalytic paradigm by engineering intrinsically photoactive and structurally tunable lignin nan",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79960-1",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 18,
+        "feature_candidate": false,
+        "reason": "The primary contribution is an agricultural and plant-biology application of lignin nanoparticles, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary contribution is an agricultural and plant-biology application of lignin nanoparticles, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 18,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80900-2",
+      "doi": "10.1038/s41467-026-80900-2",
+      "title": "Sex-specific dissection of adiposity genetics reveals distinct pathways to endometrial cancer risk",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Kelsie Bouttle, Dylan M. Glubb, Jackson G. Thorp, Nathan Ingold, Tracy A. O’Mara",
+      "abstract": "Abstract Excess adiposity accounts for up to 60% of endometrial cancer cases through established hormonal and metabolic mechanisms, yet the inherited genetic architecture linking adiposity with endometrial cancer remains undercharacterised. Here, we use genomic structural equation modelling of six adiposity traits in approximately two million individuals to derive a multivariate, sex-stratified genetic measure of adiposity and identify sexually dimorphic adiposity genetic architecture, including a fourfold larger female-specific causal genetic component relative to males. Female adiposity genetics converge on hormone-responsive and oncogenic pathways implicated in endometrial carcinogenesis, a specificity confirmed by stronger female adiposity genetic effects on endometrial cancer but not other hormone-related cancers. Sex-stratified cross-trait analyses reveal preferential pleiotropic sharing between female adiposity genetics and endometrial cancer, identifying 24 loci, 16 not previously reported for endometrial cancer. GWAS-by-subtraction shows that only 14.1% of the genetic variance in endometrial cancer is shared with adiposity genetic liability, with the remainder reflecting adiposity-independent mechanisms captured by established endometrial cancer risk loci. The adiposity-mediated component converges on insulin-leptin adipocyte signalling and on imprinted and pluripotency-associated developmental pathways, linked by shared nodes such as PTPN11 and PPARG . These findings define a female-specific adiposity-related genetic component of endometrial cancer susceptibility and demonstrate the value of sex-stratified analyses.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80900-2",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80900-2"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Materials & Growth",
+      "summary_en": "Abstract Excess adiposity accounts for up to 60% of endometrial cancer cases through established hormonal and metabolic mechanisms, yet the inherited genetic architecture linking adiposity with endometrial cancer remains undercharacterised. Here, we use genomic structural equation modelling of six adiposity traits in approximately two million individuals to derive a multivariate, sex-stratified ge",
+      "summary": "Abstract Excess adiposity accounts for up to 60% of endometrial cancer cases through established hormonal and metabolic mechanisms, yet the inherited genetic architecture linking adiposity with endometrial cancer remains undercharacterised. Here, we use genomic structural equation modelling of six adiposity traits in approximately two million individuals to derive a multivariate, sex-stratified ge",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80900-2",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 12,
+        "feature_candidate": false,
+        "reason": "This is a human-genetics and cancer-risk study, outside condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This is a human-genetics and cancer-risk study, outside condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 12,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80751-x",
+      "doi": "10.1038/s41467-026-80751-x",
+      "title": "A bacterial virulence factor serves as deubiquitinase inhibitor that promotes pathogenicity of uropathogenic Escherichia coli",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Jiaqi Fang, Qian Ou, Jun Pan, Liming Fan, Bofan Ding, Jingyi Zou, Kaiwen Wang, Ziwen Xie, Jianping Pan",
+      "abstract": "Abstract Toll/interleukin-1 receptor domain-containing protein encoded by E. coli (TcpC) is an important virulence factor that is common in the most virulent uropathogenic E. coli (UPEC) strains. Ubiquitin-proteasome system (UPS) plays a crucial role in cellular immunity, metabolism, inflammation and other physiological processes. The deubiquitinase (DUB) plays significant roles in pathological conditions, bacterial infections, and immune responses. However, it has been a long-standing question whether bacterial pathogens have evolved a mechanism to manipulate UPS by serving as DUB inhibitors. Here, we show that TcpC is an inhibitor of USP14 that enhances K48-link ubiquitination of MyD88 in macrophages and promotes pathogenicity of UPEC in urinary tract infection. Mechanistically, TcpC binds to USP14 with high affinity through L221-R222-K223 domain to maintain its inhibitory activity, virulence and survival ability. Our findings provide insights into the pathogenic mechanisms of UPEC and may inform future research exploring potential DUB-targeting strategies employed by other bacterial pathogens.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80751-x",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80751-x"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Abstract Toll/interleukin-1 receptor domain-containing protein encoded by E. coli (TcpC) is an important virulence factor that is common in the most virulent uropathogenic E. coli (UPEC) strains. Ubiquitin-proteasome system (UPS) plays a crucial role in cellular immunity, metabolism, inflammation and other physiological processes. The deubiquitinase (DUB) plays significant roles in pathological co",
+      "summary": "Abstract Toll/interleukin-1 receptor domain-containing protein encoded by E. coli (TcpC) is an important virulence factor that is common in the most virulent uropathogenic E. coli (UPEC) strains. Ubiquitin-proteasome system (UPS) plays a crucial role in cellular immunity, metabolism, inflammation and other physiological processes. The deubiquitinase (DUB) plays significant roles in pathological co",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80751-x",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 12,
+        "feature_candidate": false,
+        "reason": "The paper investigates bacterial pathogenesis and immune-cell biochemistry, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The paper investigates bacterial pathogenesis and immune-cell biochemistry, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 12,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79755-4",
+      "doi": "10.1038/s41467-026-79755-4",
+      "title": "Seeing through randomness with topological light",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Cade Peters, Kelsey Everts, Tatjana Kleine, Pedro Ornelas, Andrew Forbes",
+      "abstract": "Transmitting structured light robustly through complex random media is crucial for applications from sensing to communication. However, refractive index inhomogeneities distort spatial structure through multiple scattering, requiring mitigation strategies such as iterative optimisation and adaptive optics. Here, we use topological light to transmit through random media without corrective measures. Using skyrmions as our optical topology, we theoretically demonstrate their robustness to thin, strong complex random media and experimentally verify this using digital masks with randomised amplitude and phase, as well as spatially varying birefringent media. We demonstrate the universality of this approach across physical samples, including biological tissue and highly scattering materials. We then transmit images encoded into an alphabet of 10 topological numbers, achieving high-fidelity information transfer. Our work demonstrates robust transmission of structured light through noisy channels without active compensation, opening potential applications in imaging, sensing and communication with topology. Researchers show that optical topologies can transmit information through complex, random media that distort spatially varying amplitude, phase and polarization, without active correction, enabling robust information transfer for imaging, sensing and communication.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79755-4",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79755-4"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Magnetism",
+      "summary_en": "Transmitting structured light robustly through complex random media is crucial for applications from sensing to communication. However, refractive index inhomogeneities distort spatial structure through multiple scattering, requiring mitigation strategies such as iterative optimisation and adaptive optics. Here, we use topological light to transmit through random media without corrective measures.",
+      "summary": "Transmitting structured light robustly through complex random media is crucial for applications from sensing to communication. However, refractive index inhomogeneities distort spatial structure through multiple scattering, requiring mitigation strategies such as iterative optimisation and adaptive optics. Here, we use topological light to transmit through random media without corrective measures.",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79755-4",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 20,
+        "feature_candidate": false,
+        "reason": "The theoretical and experimental work concerns optical information transmission through random media, an optical-photonics application rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The theoretical and experimental work concerns optical information transmission through random media, an optical-photonics application rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 20,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80277-2",
+      "doi": "10.1038/s41467-026-80277-2",
+      "title": "Synchronized KNDy neuron bursts drive biphasic vasomotor temperature oscillations after sex steroid withdrawal",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "E. Torres, M. Voliotis, E. Wall, I. López, E. Rodríguez-Vázquez, S. Zdon, J. Zhuo, RS Carroll, V. M. Navarro",
+      "abstract": "Menopausal hot flushes affect millions of women, yet their neural basis remains incompletely understood. We demonstrate that synchronized activity of arcuate hypothalamic KNDy (kisspeptin/neurokinin B/dynorphin) neurons drives vasomotor temperature oscillations in female mice. Combining fiber photometry and temperature telemetry in freely behaving female mice, we reveal temporal coupling between KNDy neuron bursts and biphasic temperature responses. Skin and core temperature oscillations were inversely correlated, predominantly during low-steroid phases. Ovariectomy progressively disrupted temperature homeostasis and circadian organization, with enhanced KNDy-temperature coupling. Chemogenetic inhibition of KNDy neurons in ovariectomized mice raised skin temperature, establishing causal control by KNDy neurons of the cutaneous vasomotor response. Oral fezolinetant, an FDA-approved NK3R antagonist, suppressed KNDy activity, validating its clinical mechanism. Paradoxically, NK3R agonism similarly abolished KNDy burst oscillations by disrupting their temporal patterning. These findings support a central role for KNDy neurons in linking reproductive hormone status to thermoregulation and provide insight into the pathophysiology of menopausal vasomotor symptoms. Menopausal hot flushes affect most women, but their neural trigger is unclear. Here, authors show in mice that skin temperature rises in the silent intervals between KNDy neuron bursts, inverting the current model; NK3R antagonists reduce bursts",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80277-2",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80277-2"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Correlated Electrons",
+      "summary_en": "Menopausal hot flushes affect millions of women, yet their neural basis remains incompletely understood. We demonstrate that synchronized activity of arcuate hypothalamic KNDy (kisspeptin/neurokinin B/dynorphin) neurons drives vasomotor temperature oscillations in female mice. Combining fiber photometry and temperature telemetry in freely behaving female mice, we reveal temporal coupling between K",
+      "summary": "Menopausal hot flushes affect millions of women, yet their neural basis remains incompletely understood. We demonstrate that synchronized activity of arcuate hypothalamic KNDy (kisspeptin/neurokinin B/dynorphin) neurons drives vasomotor temperature oscillations in female mice. Combining fiber photometry and temperature telemetry in freely behaving female mice, we reveal temporal coupling between K",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80277-2",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 15,
+        "feature_candidate": false,
+        "reason": "The study concerns neural control of thermoregulation and menopausal symptoms, outside condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The study concerns neural control of thermoregulation and menopausal symptoms, outside condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 15,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80229-w",
+      "doi": "10.1038/s41467-026-80229-w",
+      "title": "Detection of elusive intermediates reveals the degradation mechanisms of PFAS under combustion-based thermal conditions",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Yongqing Yang, Mengyuan Xiao, Md Tanim-Al Hassan, Xuemei Chen, Mohammad Borna Bahramsari, Alexei F. Khalizov, Alireza Arhami Dolatabad, Feng Xiao, Hao Chen",
+      "abstract": "Toxic per- and polyfluoroalkyl substances (PFAS) are pervasive in the environment. Although tremendous work has been done on their degradation, no study has yet experimentally identified the short-lived degradation intermediates. Therefore, the PFAS degradation mechanism remains ambiguous. This study reports the capture of elusive intermediates generated from PFAS thermal degradation in flame using in-situ high-resolution mass spectrometry (HRMS). Intermediates ·CnF2nCOOH (n = 2-6) and ·CnF2nSO3H (n = 0-7) are observed as anionic radicals (via deprotonation) during the combustion-based thermal decomposition of perfluoroalkyl carboxylic acids (PFCAs) and perfluoroalkyl sulfonic acids (PFSAs), respectively. The isotope-labeling experiment shows that their formation involves C‒C, C‒F or C-S cleavage. Using radical scavenger 5,5-dimethyl-l-pyrroline N-oxide (DMPO), key neutral degradation intermediates, perfluoroalkyl radicals CnF2n+1· and perfluoroalkyl carboxylate radicals CnF2n+1COO·, are detected. The detection of these long-sought-after intermediates is further confirmed by testing octafluoroadipic acid (HOOC(CF2)4COOH), providing experimental evidence to support PFAS degradation mechanisms. Interestingly, in line with the revealed PFAS degradation mechanism, doping HOOC(CF2)4COOH with H2O2 is found to facilitate its decarboxylation process. Overall, the study has significant impacts, offering the scientific community a method for investigating PFAS degradation chemistry and providing academia and industry crucial insights essential for PFAS removal. Using in-situ mass spectrometry, researchers detected fleeting intermediates from PFAS degradation under combustion-based thermal conditions, revealing key degradation pathways that could help improve methods for destroying these “forever chemicals.”",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80229-w",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80229-w"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Thermal & Thermoelectric",
+      "summary_en": "Toxic per- and polyfluoroalkyl substances (PFAS) are pervasive in the environment. Although tremendous work has been done on their degradation, no study has yet experimentally identified the short-lived degradation intermediates. Therefore, the PFAS degradation mechanism remains ambiguous. This study reports the capture of elusive intermediates generated from PFAS thermal degradation in flame usin",
+      "summary": "Toxic per- and polyfluoroalkyl substances (PFAS) are pervasive in the environment. Although tremendous work has been done on their degradation, no study has yet experimentally identified the short-lived degradation intermediates. Therefore, the PFAS degradation mechanism remains ambiguous. This study reports the capture of elusive intermediates generated from PFAS thermal degradation in flame usin",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80229-w",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 18,
+        "feature_candidate": false,
+        "reason": "The primary contribution is experimental environmental chemistry identifying PFAS combustion-degradation intermediates, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary contribution is experimental environmental chemistry identifying PFAS combustion-degradation intermediates, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 18,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-81095-2",
+      "doi": "10.1038/s41467-026-81095-2",
+      "title": "A hierarchy of spatial confinements governs chromatin dynamics and genomic encounters",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Megan Aubrey, Arpita Prusty, Olga K. Dudko, Cornelis Murre",
+      "abstract": "Abstract Antibody diversity is generated through stochastic rearrangement of the immunoglobulin heavy chain locus (Igh) involving the recombination of variable (V H ), diversity (D H ) and joining (J H ) gene segments. How coding elements within the Igh locus locate one another in the complex nuclear environment is not understood. Here, we seek to identify the molecular mechanisms and physical principles that govern V H -D H J H genomic encounters. We find that transcription imposes a local confinement that stabilizes interactions between spatially proximal genomic elements. The loop anchor CTCF modestly constrains population-average chromatin motion, whereas cohesin-mediated loops establish large-scale confinement and reinforce self-similarity of V H -D H J H motion across spatial and temporal scales. Quantitative scaling arguments for first-passage times reveal that encounter frequencies between remote V H -D H J H genomic regions are governed by the interplay of diffusivity and spatial proximity. Together, these findings show that the hierarchy of confinements imposed by transcription and loop extrusion provides the balance between stability and mobility required to regulate genomic encounter frequencies.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-81095-2",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-81095-2"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Abstract Antibody diversity is generated through stochastic rearrangement of the immunoglobulin heavy chain locus (Igh) involving the recombination of variable (V H ), diversity (D H ) and joining (J H ) gene segments. How coding elements within the Igh locus locate one another in the complex nuclear environment is not understood. Here, we seek to identify the molecular mechanisms and physical pri",
+      "summary": "Abstract Antibody diversity is generated through stochastic rearrangement of the immunoglobulin heavy chain locus (Igh) involving the recombination of variable (V H ), diversity (D H ) and joining (J H ) gene segments. How coding elements within the Igh locus locate one another in the complex nuclear environment is not understood. Here, we seek to identify the molecular mechanisms and physical pri",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-81095-2",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 14,
+        "feature_candidate": false,
+        "reason": "The paper studies genomic rearrangement and chromatin dynamics in a biological system, rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The paper studies genomic rearrangement and chromatin dynamics in a biological system, rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 14,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79949-w",
+      "doi": "10.1038/s41467-026-79949-w",
+      "title": "Complex wavefront engineering via a dual-plane architecture",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Virat Tara, Anna Wirth-Singh, Johannes E. Fröch, Arka Majumdar",
+      "abstract": "Solid-state Spatial Light Modulators (SLMs) are fundamentally limited in their ability to achieve high spatial complexity and high temporal bandwidth simultaneously. High-speed, low-energy modulation requires sub-wavelength active mode volumes, and sophisticated spatial wavefront engineering necessitates an ultra-fine pixel pitch. While small pixels can simultaneously solve both. In conventional architectures, the dense 2D electrical routing required for such pixels creates an insurmountable physical bottleneck. This results in a compromise between the SLM refresh rate, number of pixels and the field of view. Here, we demonstrate a hybrid architecture that overcomes this limit by spatially decoupling the electrical modulation plane from the optical output plane. By integrating a metasurface doublet with a photonic integrated circuit phased array, we achieve independent 2D electrical control over each phase-element while simultaneously realizing a three-fold reduction in effective pixel pitch. This decoupling allows us to maintain the small active volume required for high-speed operation, while circumventing the routing constraints of dense spatial array of emitters. We utilize this platform to demonstrate tunable varifocal lensing, 2D beam steering, and 2D holography. Our work provides a scalable foundation for next-generation solid-state SLMs that simultaneously offer high speed, low power consumption, and large field of view. The authors demonstrate a hybrid solid-state spatial light modulator that decouples the electrical modulation and optical output planes. Integrating a metasurface doublet with a photonic phased array enables independent 2D electrical control over each phase-element and reduced effective pixel pitch. The approach enables varifocal lensing, beam steering, and holography.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79949-w",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79949-w"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Solid-state Spatial Light Modulators (SLMs) are fundamentally limited in their ability to achieve high spatial complexity and high temporal bandwidth simultaneously. High-speed, low-energy modulation requires sub-wavelength active mode volumes, and sophisticated spatial wavefront engineering necessitates an ultra-fine pixel pitch. While small pixels can simultaneously solve both. In conventional a",
+      "summary": "Solid-state Spatial Light Modulators (SLMs) are fundamentally limited in their ability to achieve high spatial complexity and high temporal bandwidth simultaneously. High-speed, low-energy modulation requires sub-wavelength active mode volumes, and sophisticated spatial wavefront engineering necessitates an ultra-fine pixel pitch. While small pixels can simultaneously solve both. In conventional a",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79949-w",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 22,
+        "feature_candidate": false,
+        "reason": "Its advance is an optical-device architecture for spatial light modulation, not a discovery about condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "Its advance is an optical-device architecture for spatial light modulation, not a discovery about condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 22,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79757-2",
+      "doi": "10.1038/s41467-026-79757-2",
+      "title": "Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Yeongyu Kim, Seungbum Hong",
+      "abstract": "Atomic-resolution scanning probe images are often interpreted as maps of surface structure, but their contrast also depends on the microscopic contact between the tip and sample. Here we show that contrast variability in conductive atomic force microscopy of graphite provides a quantitative probe of this junction. Across 531 current maps acquired under nominally identical conditions, atomic contrast varies continuously among honeycomb, three-site, and triangular patterns. The overall contrast amplitude scales approximately with the apparent junction conductance, while the relative currents at the two carbon sublattices and hollow positions change systematically. A more conductive junction therefore changes not only the current magnitude but also its distribution within the unit cell. Higher-order Fourier components provide an internal measure of the attenuation of fine spatial detail. This attenuation varies between images but does not account for the conductance-dependent contrast redistribution. The results distinguish the overall current scale, atomic-site selectivity, and spatial readout response as different properties of the junction. Atomic contrast variability thus reveals junction-dependent transport rather than simply reflecting a fixed surface structure or a loss of spatial resolution. Contrast in atomic force microscopy images arises from the contact between the tip and the sample surface. Here, the authors show that the atomic current contrast of graphite reflects a junction-dependent redistribution of atomic conductance, rather than simple image blurring.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79757-2",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79757-2"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "Atomic-resolution scanning probe images are often interpreted as maps of surface structure, but their contrast also depends on the microscopic contact between the tip and sample. Here we show that contrast variability in conductive atomic force microscopy of graphite provides a quantitative probe of this junction. Across 531 current maps acquired under nominally identical conditions, atomic contra",
+      "summary": "Atomic-resolution scanning probe images are often interpreted as maps of surface structure, but their contrast also depends on the microscopic contact between the tip and sample. Here we show that contrast variability in conductive atomic force microscopy of graphite provides a quantitative probe of this junction. Across 531 current maps acquired under nominally identical conditions, atomic contra",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79757-2",
+        "in_scope": true,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 63,
+        "feature_candidate": false,
+        "reason": "This experimental study uses atomic-resolution conductive AFM on graphite to reveal how tip-sample junction transport governs atomic-scale current contrast.",
+        "physics_advance": "Graphite’s atomic current contrast changes with junction conductance through a redistribution of current among atomic sites, distinct from simple image blurring."
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "selected",
+      "physics_advance": "Graphite’s atomic current contrast changes with junction conductance through a redistribution of current among atomic sites, distinct from simple image blurring.",
+      "ai_in_scope": true,
+      "relevance_reason": "This experimental study uses atomic-resolution conductive AFM on graphite to reveal how tip-sample junction transport governs atomic-scale current contrast.",
+      "relevance_method": "semantic",
+      "relevance_score": 63,
+      "feature_candidate": true
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79318-7",
+      "doi": "10.1038/s41467-026-79318-7",
+      "title": "T cells interacting with their cellular targets form signaling microvillar contacts that locally exclude CD45",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Mateusz Kotowski, Daniel F. Heraghty, Markus Körbel, Debasis Banik, Ziwei Zhang, Shekhar Kedia, Bin Fu, James McColl, Bing Li, Joseph Clarke, Martin Fellermeyer, Yuan Lui, Giovanna Bossi, David K. Cole, Haoqi Chen, Ewa Basiarz, Sumana Sharma, Evangelia Petsalaki, Christopher J. Tape, Ben de Wet, Steven F. Lee, Ana Mafalda Santos, David Klenerman, Simon J. Davis",
+      "abstract": "Abstract How cell contact initiates T-cell activation remains unclear. The local exclusion of the receptor-type protein tyrosine phosphatase CD45 at cell contacts is proposed to trigger T-cell receptor (TCR) signaling, but this has yet to be demonstrated for T cells interacting with their cellular targets. Here, quantitative imaging of T cells reveals that they form multiple sub-micron-sized ‘close contacts’ with tumor-cell targets presenting bispecific T-cell engagers and conventional TCR ligands. The contacts are stabilized by the adhesion protein CD2, but efficient ligand detection requires both CD2 and integrin ligation. CD45 is excluded from individual close contacts up to an apparent limit of ~80% (~40% on average) at the time of ZAP70 recruitment and T-cell signaling. Single-cell mass cytometric analysis reveals that close-contact formation is accompanied by only modest changes in global signaling fluxes, despite inducing robust T-cell activation and potent cytotoxicity. Spatial stochastic simulations suggest that limited CD45 exclusion may help preserve antigen discrimination by preventing ligand-independent receptor triggering. Our work reframes early T-cell activation as a process initiated by relatively small changes in the local balance of kinase and phosphatase activities acting on limited numbers of signaling effectors at minute cellular contacts.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79318-7",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79318-7"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Abstract How cell contact initiates T-cell activation remains unclear. The local exclusion of the receptor-type protein tyrosine phosphatase CD45 at cell contacts is proposed to trigger T-cell receptor (TCR) signaling, but this has yet to be demonstrated for T cells interacting with their cellular targets. Here, quantitative imaging of T cells reveals that they form multiple sub-micron-sized ‘clos",
+      "summary": "Abstract How cell contact initiates T-cell activation remains unclear. The local exclusion of the receptor-type protein tyrosine phosphatase CD45 at cell contacts is proposed to trigger T-cell receptor (TCR) signaling, but this has yet to be demonstrated for T cells interacting with their cellular targets. Here, quantitative imaging of T cells reveals that they form multiple sub-micron-sized ‘clos",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79318-7",
+        "in_scope": false,
+        "soft_matter": true,
+        "quantum_materials": false,
+        "research_type": "mixed",
+        "score": 9,
+        "feature_candidate": false,
+        "reason": "The primary contribution concerns T-cell signaling and immune-cell contacts, a biological soft-matter system rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": true,
+      "quantum_materials": false,
+      "research_type": "mixed",
+      "screening_decision": "soft_matter",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary contribution concerns T-cell signaling and immune-cell contacts, a biological soft-matter system rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 9,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79488-4",
+      "doi": "10.1038/s41467-026-79488-4",
+      "title": "Learning-augmented robotic automation for real-world manufacturing",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Yunho Kim, Van Quan Nguyen, Taewhan Kim, Young Jin Heo, Joonho Lee",
+      "abstract": "Abstract Industrial robots are widely used in manufacturing, yet most manipulation still depends on fixed waypoint scripts that are brittle to environmental changes. Learning-based control offers a more adaptive alternative, but it remains unclear whether such methods, still mostly confined to laboratory demonstrations, can sustain hours of reliable operation, deliver consistent quality, and behave safely around people on a live production line. Here we present Learning-Augmented Robotic Automation, a hybrid system that integrates learned task controllers and a neural 3D safety monitor into conventional industrial workflows. It retains the core industrial automation backbone while introducing learning only where adaptability is needed. We deployed the system on an electric-motor production line to automate deformable cable insertion and soldering under real manufacturing constraints, a step previously performed manually by human workers. With less than 20 minutes of real-world data per task, the system operated continuously for 5 hours 10 minutes, producing 108 motors without physical fencing and achieving a 99.4% pass rate on product-level quality-control tests. It achieved near-human takt time with reduced cycle-time variability while consistently producing high-quality solder joints comparable to those of experienced operators. These results establish a practical pathway for extending industrial automation with learning-based methods.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79488-4",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79488-4"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Other Condensed Matter",
+      "summary_en": "Abstract Industrial robots are widely used in manufacturing, yet most manipulation still depends on fixed waypoint scripts that are brittle to environmental changes. Learning-based control offers a more adaptive alternative, but it remains unclear whether such methods, still mostly confined to laboratory demonstrations, can sustain hours of reliable operation, deliver consistent quality, and behav",
+      "summary": "Abstract Industrial robots are widely used in manufacturing, yet most manipulation still depends on fixed waypoint scripts that are brittle to environmental changes. Learning-based control offers a more adaptive alternative, but it remains unclear whether such methods, still mostly confined to laboratory demonstrations, can sustain hours of reliable operation, deliver consistent quality, and behav",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-79488-4",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 22,
+        "feature_candidate": false,
+        "reason": "This paper primarily advances industrial robotic automation and manufacturing performance, not condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This paper primarily advances industrial robotic automation and manufacturing performance, not condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 22,
+      "feature_candidate": false
+    },
+    {
+      "id": "doi-10-1038-s41467-026-80279-0",
+      "doi": "10.1038/s41467-026-80279-0",
+      "title": "Transient and persistent ensemble encoding of eating behaviors by central amygdala PKC-δ neurons in female mice",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Matthew B. Schmit, Maša Miščević, Marco Contreras, Cassidy Johnson, Hannah Vu, Ananya Nigam, Wesley I. Schnapp, Mayra Rivera, Gizem Ozturk, Kevin Vo, Tahia Hasneen, Caohui Fang, Haijiang Cai",
+      "abstract": "Central amygdala protein kinase C-δ (CeAPKC-δ) neurons are thought to suppress eating when activated, but their activity dynamics during natural eating remain unknown. Using in vivo microendoscope calcium imaging, we identified transient and persistent activation dynamics in these neurons during food approach and satiation, respectively. Surprisingly, transient activation was required for normal food intake during eating bouts, revealing an unexpected role in supporting food intake, whereas persistent activation encoded satiation, consistent with the established anorexigenic role of CeAPKC-δ neurons. Neurons exhibiting transient and persistent activation showed no detectable correlation and an overlap no greater than expected by chance, consistent with these activation dynamics being represented by largely separate ensembles. Both activation dynamics were differentially altered in two eating-related disease models in a manner consistent with disease phenotypes, suggesting that distinct activation dynamics of CeAPKC-δ neurons contribute to the normal and pathological regulation of eating. Central Amygdala PKC-δ neurons were previously thought to act functionally monolithic, mediating feeding inhibition. Here, authors subset this genetically defined population; one novel subset one transiently responding to food approach and another persistently responding to satiation.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80279-0",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80279-0"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Correlated Electrons",
+      "summary_en": "Central amygdala protein kinase C-δ (CeAPKC-δ) neurons are thought to suppress eating when activated, but their activity dynamics during natural eating remain unknown. Using in vivo microendoscope calcium imaging, we identified transient and persistent activation dynamics in these neurons during food approach and satiation, respectively. Surprisingly, transient activation was required for normal f",
+      "summary": "Central amygdala protein kinase C-δ (CeAPKC-δ) neurons are thought to suppress eating when activated, but their activity dynamics during natural eating remain unknown. Using in vivo microendoscope calcium imaging, we identified transient and persistent activation dynamics in these neurons during food approach and satiation, respectively. Surprisingly, transient activation was required for normal f",
+      "_ai_assessment": {
+        "id": "doi-10-1038-s41467-026-80279-0",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 8,
+        "feature_candidate": false,
+        "reason": "This paper studies neural activity and feeding behavior in mice, a neuroscience topic rather than condensed-matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "This paper studies neural activity and feeding behavior in mice, a neuroscience topic rather than condensed-matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 8,
+      "feature_candidate": false
+    }
+  ],
+  "pending_journal_records": [],
+  "selected_ids": [
+    "doi-10-1038-s41467-026-79757-2",
+    "doi-10-1038-s41467-026-80776-2"
+  ],
+  "stats": {
+    "scanned": 27,
+    "first_pass_selected": 2,
+    "selected": 2,
+    "rejected": 25,
+    "ai_assessed": 27,
+    "ai_cached": 0,
+    "ai_unscored": 0,
+    "global_editorial": true,
+    "field_scope_excluded": 0,
+    "duplicate_work_excluded": 0,
+    "arxiv_selected": 0,
+    "journal_selected": 2,
+    "arxiv_harvest_excluded": 0,
+    "pending_journal_abstracts": 0,
+    "non_original_excluded": 2,
+    "publication_not_eligible": 33
+  }
+}

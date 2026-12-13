@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-13",
+  "title": "Daily Condensed Matter Literature",
+  "generated_at": "2026-12-13T06:00:38.443637-08:00",
+  "screening_version": "quantum-materials-v1-formal-research-v5",
+  "screening_config": {
+    "arxiv_min_score": 70,
+    "journal_min_score": 55,
+    "max_papers": 30,
+    "arxiv_versions": [
+      1
+    ],
+    "exclude_soft_matter": true,
+    "journals": [
+      "Science",
+      "Science Advances",
+      "Nature",
+      "Nature Physics",
+      "Nature Materials",
+      "Nature Communications",
+      "PRL",
+      "PRX",
+      "PNAS"
+    ],
+    "journal_publication": "publisher-verified formal online publication on the previous Los Angeles calendar day",
+    "arxiv_intake": "first announcement in the fixed 24 hours ending at 06:00 America/Los_Angeles",
+    "journal_document_types": "research article or research letter; no accepted papers, essays, replies or comments",
+    "editorial_interest": "experimental quantum materials; original theory and experiment"
+  },
+  "intake_window": {
+    "version": "la-0600-arxiv24h-previous-journal-day-v1",
+    "timezone": "America/Los_Angeles",
+    "arxiv_start": "2026-12-12T14:00:00+00:00",
+    "arxiv_end": "2026-12-13T14:00:00+00:00",
+    "journal_publication_date": "2026-12-12"
+  },
+  "sources_complete": true,
+  "papers": [
+    {
+      "id": "doi-10-1038-s41467-026-80776-2",
+      "doi": "10.1038/s41467-026-80776-2",
+      "title": "Confined homogenization strategy unlocks exceptional energy storage in lead-free multilayer capacitors",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Jianhua Wu, Ke Xu, Tiantian Zhang, Ningning Sun, Ye Zhao, Jinhua Du, Yong Li, Pei Han, Liwen Zhang, Jiaqi Liu, Houbing Huang",
+      "abstract": "Lead-free multilayer ceramic capacitors (MLCCs) with high energy density are highly desired for pulsed power technology in electrical and electronic systems. Herein, we propose an innovative confined homogenization strategy to achieve excellent energy storage performance by synergistically improving breakdown strength and tailoring relaxor behavior. Based on multi-ion cooperative occupation, chemical disorder replaces conventional heterogeneous phase boundaries, reconstructing the (0.7−x)BiFeO3−0.3BaTiO3-x(Ca1/7Na5/7)NbO3 ceramics into a confined homogenization characterized by macroscopic statistical homogeneity and microscopic constraint. The macroscopic homogeneity effectively eliminates defects arising from phase boundary incompatibility and weakened atomic bonding, which fundamentally reshapes the electrical conduction behavior, leading to a significantly enhanced breakdown electric field. Simultaneously, the microscopic constraint inherent to the confined homogenization profoundly frustrates the long-range dipole interaction, drastically restricting the correlation length to form short-range uncorrelated polar clusters, ultimately minimizing hysteresis and resulting in superior relaxor characteristics. Consequently, the optimized MLCCs deliver an exceptional energy storage density of 20.38 J cm−3 together with a high energy efficiency of 84.74% at 1220 kV cm−1. This work opens a novel route for high-performance energy storage materials, thereby advancing the development of miniaturized lead-free dielectrics for next generation high-power-density electronics. Future electronics need lead-free multilayer ceramic capacitors for high-density energy storage. Here, the authors show that a strategy called confined homogenization improves breakdown electric field and reduces energy loss, achieving an energy density of 20.38 J cm−3 and 84.74% efficiency.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-80776-2",
+      "level": "Feature",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-80776-2"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Correlated Electrons",
+      "summary_en": "This work introduces a confined homogenization strategy for lead-free multilayer ceramic capacitors, using multi-ion cooperative occupation to replace conventional heterogeneous phase boundaries with chemical disorder. The approach is designed to enhance breakdown strength while producing relaxor behavior favorable to energy storage.",
+      "summary": "Lead-free multilayer ceramic capacitors (MLCCs) with high energy density are highly desired for pulsed power technology in electrical and electronic systems. Herein, we propose an innovative confined homogenization strategy to achieve excellent energy storage performance by synergistically improving breakdown strength and tailoring relaxor behavior. Based on multi-ion cooperative occupation, chemi",
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "selected",
+      "physics_advance": "In these lead-free ceramics, confined chemical homogenization frustrates long-range dipolar interactions into short-range polar clusters while improving breakdown strength.",
+      "ai_in_scope": true,
+      "relevance_reason": "The ceramic energy-storage focus is technological, but the work also reports a material-physics mechanism linking chemical disorder to constrained dipolar correlations, relaxor behavior, and breakdown strength.",
+      "relevance_method": "semantic",
+      "relevance_score": 60,
+      "feature_candidate": true,
+      "summary_zh": "本研究为无铅多层陶瓷电容器提出受限均匀化策略，通过多离子协同占位以化学无序取代传统异质相界。该策略旨在提高击穿强度，同时形成有利于储能的弛豫体行为。",
+      "method_en": "The authors apply the strategy to (0.7−x)BiFeO3−0.3BaTiO3−x(Ca1/7Na5/7)NbO3 ceramics, using multi-ion cooperative occupation to create macroscopic statistical homogeneity with microscopic constraint. They evaluate the resulting multilayer capacitors’ energy-storage performance and interpret the strategy in terms of conduction behavior and polar-cluster correlations.",
+      "method_zh": "作者将该策略用于(0.7−x)BiFeO3−0.3BaTiO3−x(Ca1/7Na5/7)NbO3陶瓷，通过多离子协同占位形成宏观统计均匀、微观受限的结构。他们评估所得多层电容器的储能性能，并从导电行为和极化团簇关联的角度解释该策略。",
+      "result_en": "The proposed confined homogenization replaces conventional heterogeneous phase boundaries with chemical disorder. The authors report that macroscopic homogeneity eliminates defects associated with phase-boundary incompatibility and weakened atomic bonding, reshaping electrical conduction and significantly enhancing breakdown electric field. Microscopic constraint frustrates long-range dipole interactions and restricts the correlation length, producing short-range uncorrelated polar clusters that minimize hysteresis. The optimized capacitors achieve an energy-storage density of 20.38 J cm−3 and an energy efficiency of 84.74% at 1220 kV cm−1.",
+      "result_zh": "所提出的受限均匀化策略以化学无序取代传统异质相界。作者报告，宏观均匀性消除了与相界不相容及原子键合减弱相关的缺陷，重塑导电行为并显著提高击穿电场。微观约束则抑制长程偶极相互作用并限制关联长度，形成短程、无关联的极化团簇，从而最大限度地降低滞后。优化后的电容器在1220 kV cm−1下实现20.38 J cm−3的储能密度和84.74%的能量效率。",
+      "future_en": "Follow-up studies could test whether the reported energy-storage performance and proposed homogenization effects persist across a wider range of compositions and capacitor operating conditions. Assessing performance under repeated electrical cycling would also help characterize the strategy’s suitability for pulsed-power applications.",
+      "future_zh": "后续研究可检验在更广的组分范围和电容器工作条件下，所报告的储能性能及均匀化效应是否仍然成立。评估反复电循环下的性能，也有助于判断该策略对脉冲功率应用的适用性。"
+    },
+    {
+      "id": "doi-10-1038-s41467-026-79757-2",
+      "doi": "10.1038/s41467-026-79757-2",
+      "title": "Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite",
+      "type": "Journal",
+      "journal": "Nature Communications",
+      "authors": "Yeongyu Kim, Seungbum Hong",
+      "abstract": "Atomic-resolution scanning probe images are often interpreted as maps of surface structure, but their contrast also depends on the microscopic contact between the tip and sample. Here we show that contrast variability in conductive atomic force microscopy of graphite provides a quantitative probe of this junction. Across 531 current maps acquired under nominally identical conditions, atomic contrast varies continuously among honeycomb, three-site, and triangular patterns. The overall contrast amplitude scales approximately with the apparent junction conductance, while the relative currents at the two carbon sublattices and hollow positions change systematically. A more conductive junction therefore changes not only the current magnitude but also its distribution within the unit cell. Higher-order Fourier components provide an internal measure of the attenuation of fine spatial detail. This attenuation varies between images but does not account for the conductance-dependent contrast redistribution. The results distinguish the overall current scale, atomic-site selectivity, and spatial readout response as different properties of the junction. Atomic contrast variability thus reveals junction-dependent transport rather than simply reflecting a fixed surface structure or a loss of spatial resolution. Contrast in atomic force microscopy images arises from the contact between the tip and the sample surface. Here, the authors show that the atomic current contrast of graphite reflects a junction-dependent redistribution of atomic conductance, rather than simple image blurring.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1038/s41467-026-79757-2",
+      "level": "Feature",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "Article",
+      "publication_date": "2026-12-12",
+      "publication_status": "published",
+      "publication_evidence": {
+        "source": "publisher",
+        "url": "https://www.nature.com/articles/s41467-026-79757-2"
+      },
+      "abstract_source": "publisher",
+      "abstract_status": "available",
+      "topic": "Topology & Transport",
+      "summary_en": "This study examines how the microscopic tip–sample contact affects atomic-resolution conductive-AFM contrast in graphite. Across 531 current maps acquired under nominally identical conditions, the observed contrast ranges continuously from honeycomb through three-site to triangular patterns.",
+      "summary": "Atomic-resolution scanning probe images are often interpreted as maps of surface structure, but their contrast also depends on the microscopic contact between the tip and sample. Here we show that contrast variability in conductive atomic force microscopy of graphite provides a quantitative probe of this junction. Across 531 current maps acquired under nominally identical conditions, atomic contra",
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "selected",
+      "physics_advance": "Graphite’s atomic current contrast changes with junction conductance through a redistribution of current among atomic sites, distinct from simple image blurring.",
+      "ai_in_scope": true,
+      "relevance_reason": "This experimental study uses atomic-resolution conductive AFM on graphite to reveal how tip-sample junction transport governs atomic-scale current contrast.",
+      "relevance_method": "semantic",
+      "relevance_score": 63,
+      "feature_candidate": true,
+      "summary_zh": "本研究考察石墨导电原子力显微镜成像中的微观针尖—样品接触如何影响原子分辨率对比度。在名义条件相同的531幅电流图中，对比度从蜂窝状、三位点到三角形图样连续变化。",
+      "method_en": "The authors analyze 531 conductive-AFM current maps of graphite acquired under nominally identical conditions, comparing apparent junction conductance with currents at the two carbon sublattices and hollow positions. They also use higher-order Fourier components to assess attenuation of fine spatial detail.",
+      "method_zh": "作者分析了在名义条件相同下获取的531幅石墨导电原子力显微镜电流图，比较表观结区电导与两个碳子晶格位点及空心位置的电流。他们还利用高阶傅里叶分量评估精细空间细节的衰减。",
+      "result_en": "Atomic contrast varies continuously among honeycomb, three-site, and triangular patterns. Overall contrast amplitude scales approximately with apparent junction conductance, while the relative currents at the carbon sublattices and hollow positions change systematically with conductance. Thus, a more conductive junction changes both the current magnitude and its distribution within the unit cell. Although attenuation of fine spatial detail varies between images, it does not explain the conductance-dependent redistribution of contrast; the study distinguishes current scale, atomic-site selectivity, and spatial readout response as separate junction properties.",
+      "result_zh": "原子对比度在蜂窝状、三位点和三角形图样之间连续变化。整体对比度振幅近似随表观结区电导变化，而碳子晶格位点和空心位置的相对电流也随电导系统性改变。因此，结区电导增大不仅会改变电流大小，也会改变电流在晶胞内的分布。尽管精细空间细节的衰减在不同图像间有所变化，但它无法解释随电导变化的对比度重分布；研究由此将电流尺度、原子位点选择性和空间读出响应区分为结区的不同属性。",
+      "future_en": "A useful follow-up would be to vary junction conductance systematically and test whether the reported separation between current scale, site selectivity, and spatial readout persists. Applying the same analysis to other tip–sample conditions could establish how broadly this interpretation applies beyond graphite.",
+      "future_zh": "后续可系统改变结区电导，检验电流尺度、位点选择性与空间读出响应之间的上述区分是否仍然成立。也可将相同分析用于其他针尖—样品条件，以确定这一解释在石墨之外的适用范围。"
+    }
+  ],
+  "stats": {
+    "scanned": 27,
+    "first_pass_selected": 2,
+    "selected": 2,
+    "rejected": 25,
+    "ai_assessed": 27,
+    "ai_cached": 0,
+    "ai_unscored": 0,
+    "global_editorial": true,
+    "field_scope_excluded": 0,
+    "duplicate_work_excluded": 0,
+    "arxiv_selected": 0,
+    "journal_selected": 2,
+    "arxiv_harvest_excluded": 0,
+    "pending_journal_abstracts": 0,
+    "non_original_excluded": 2,
+    "publication_not_eligible": 33
+  }
+}
