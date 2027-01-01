@@ -1,0 +1,1412 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:00:41.726748-08:00",
+  "screening_version": "quantum-materials-v1-formal-research-v5",
+  "assessment_version": "quantum-materials-v1-only-no-soft-v3",
+  "screening_config": {
+    "arxiv_min_score": 70,
+    "journal_min_score": 55,
+    "max_papers": 30,
+    "arxiv_versions": [
+      1
+    ],
+    "exclude_soft_matter": true,
+    "journals": [
+      "Science",
+      "Science Advances",
+      "Nature",
+      "Nature Physics",
+      "Nature Materials",
+      "Nature Communications",
+      "PRL",
+      "PRX",
+      "PNAS"
+    ],
+    "journal_publication": "publisher-verified formal online publication on the previous Los Angeles calendar day",
+    "arxiv_intake": "first announcement in the fixed 24 hours ending at 06:00 America/Los_Angeles",
+    "journal_document_types": "research article or research letter; no accepted papers, essays, replies or comments",
+    "editorial_interest": "experimental quantum materials; original theory and experiment"
+  },
+  "intake_window": {
+    "version": "la-0600-arxiv24h-previous-journal-day-v1",
+    "timezone": "America/Los_Angeles",
+    "arxiv_start": "2026-12-31T14:00:00+00:00",
+    "arxiv_end": "2027-01-01T14:00:00+00:00",
+    "journal_publication_date": "2026-12-31"
+  },
+  "sources": [
+    {
+      "source": "arXiv",
+      "status": "ok",
+      "eligible_v1": 7
+    },
+    {
+      "source": "Science",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-31",
+        "2026-12-31"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Science Advances",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-31",
+        "2026-12-31"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-31",
+        "2026-12-31"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Physics",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-31",
+        "2026-12-31"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Materials",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-31",
+        "2026-12-31"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "Nature Communications",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-31",
+        "2026-12-31"
+      ],
+      "publication_proof": "publisher article metadata"
+    },
+    {
+      "source": "PRL",
+      "status": "ok",
+      "fetched": 0,
+      "window": [
+        "2026-12-31",
+        "2026-12-31"
+      ],
+      "publication_proof": "publisher RSS",
+      "feed_urls": [
+        "https://feeds.aps.org/rss/recent/prl.xml",
+        "https://feeds.aps.org/rss/tocsec/PRL-CondensedMatterStructureetc.xml",
+        "https://feeds.aps.org/rss/recent/prlsuggestions.xml"
+      ],
+      "latest_formal_publication_date": "2026-12-30",
+      "publication_note": "Publisher feeds have no final citation for the requested publication date; unverified records remain excluded"
+    },
+    {
+      "source": "PRX",
+      "status": "ok",
+      "fetched": 1,
+      "window": [
+        "2026-12-31",
+        "2026-12-31"
+      ],
+      "publication_proof": "publisher RSS",
+      "feed_urls": [
+        "https://feeds.aps.org/rss/recent/prx.xml"
+      ],
+      "latest_formal_publication_date": "2026-12-31"
+    },
+    {
+      "source": "PNAS",
+      "status": "ok",
+      "fetched": 1,
+      "window": [
+        "2026-12-31",
+        "2026-12-31"
+      ],
+      "publication_proof": "publisher article metadata"
+    }
+  ],
+  "journal_candidates": [
+    {
+      "id": "doi-10-1103-rst6-xnn4",
+      "doi": "10.1103/rst6-xnn4",
+      "title": "Color Centers and Hyperbolic Phonon Polaritons in Hexagonal Boron Nitride: A New Platform for Quantum Optics",
+      "journal": "PRX",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-31",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prx.xml",
+        "volume": "16",
+        "article_number": "041083"
+      },
+      "has_abstract": true,
+      "decision": "out_of_scope",
+      "score": 27,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The primary contribution is a quantum-optics framework for generating and detecting phonon polaritons, not a discovery about condensed-m matter physics."
+    },
+    {
+      "id": "doi-10-1073-pnas-2622536124",
+      "doi": "10.1073/pnas.2622536124",
+      "title": "Spatiotemporal control of molecular delivery in the brain using photoactivable polymersomes",
+      "journal": "PNAS",
+      "article_kind": "",
+      "publication_status": "unverified",
+      "publication_date": "",
+      "publication_evidence": {},
+      "has_abstract": false,
+      "decision": "publication_not_verified"
+    },
+    {
+      "id": "doi-10-1103-3x42-zb9r",
+      "doi": "10.1103/3x42-zb9r",
+      "title": "Odd-Even Parity of Nonlinear Hall Effects in Bilayer Graphene",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-29",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/tocsec/PRL-CondensedMatterStructureetc.xml",
+        "volume": "137",
+        "article_number": "186302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ctkf-wz2d",
+      "doi": "10.1103/ctkf-wz2d",
+      "title": "Plasmascopy of Ultrafast Hot Charge Carriers",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186906"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-yfc3-ny3b",
+      "doi": "10.1103/yfc3-ny3b",
+      "title": "Experimental Observation of Erratic Non-Hermitian Skin Effect in Phononic Crystals",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186602"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-17nh-csbr",
+      "doi": "10.1103/17nh-csbr",
+      "title": "Atomic-Scale Visualization of Quantum Phase Transition in Mixed-Valence Regime",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-10-30",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "186201"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-vl6b-y5gz",
+      "doi": "10.1103/vl6b-y5gz",
+      "title": "When Liquids Form Membranes: Entropy-Dominated Bending Dynamics in Coacervate Vesicles",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-02",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "198201"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-k5r2-q11w",
+      "doi": "10.1103/k5r2-q11w",
+      "title": "Kekulé Superconductivity Induced by Quantum Geometry in Haldane Phases",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-03",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "196002"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ngfq-f3t7",
+      "doi": "10.1103/ngfq-f3t7",
+      "title": "First Amplitude Analysis of ${D}^{0}→{K}^{−}{π}^{0}{e}^{+}{ν}_{e}$ and Observation of ${D}^{0}→{K}_{2}^{*}(1430{)}^{−}{e}^{+}{ν}_{e}$",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-03",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "191903"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-b28p-yb2t",
+      "doi": "10.1103/b28p-yb2t",
+      "title": "Time-Dependent Density Functional Theory of Electrons and Quantum Nuclei",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-04",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "193001"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-m9hp-5h28",
+      "doi": "10.1103/m9hp-5h28",
+      "title": "Anomalously Low Thermal Conductivity in Undercoordinated Amorphous Silicon",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "196302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-qx3f-85mf",
+      "doi": "10.1103/qx3f-85mf",
+      "title": "Spatiotemporal Architecture of Energy Transfer in Wall-Bounded Turbulence",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "194001"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-z6d8-2q1g",
+      "doi": "10.1103/z6d8-2q1g",
+      "title": "Classification of Scissors Rotational Bands in Deformed Nuclei",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-05",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "192501"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-t87j-1ngl",
+      "doi": "10.1103/t87j-1ngl",
+      "title": "Intracycle Interference in Strong-Field Photoemission from a Tungsten Needle Tip",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206901"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-f92d-w6fn",
+      "doi": "10.1103/f92d-w6fn",
+      "title": "Superparamagnetism in an Interacting Nanomagnet Array: A Tale of Three Temperatures",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206701"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-g9x1-wnnd",
+      "doi": "10.1103/g9x1-wnnd",
+      "title": "Atomistic Simulation of Subcritical Crack Growth in Glass in Vacuum",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-kj1q-h9pw",
+      "doi": "10.1103/kj1q-h9pw",
+      "title": "Terahertz Switching of Two-dimensional Antiferromagnetic Order",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-09",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206702"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-zpbg-7137",
+      "doi": "10.1103/zpbg-7137",
+      "title": "Many-Body-Driven Ultrafast Exciton Relaxation Enabled by Phonon-Activated Coulomb Coupling",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-10",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206401"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-l5j1-7b4d",
+      "doi": "10.1103/l5j1-7b4d",
+      "title": "Long-Range and Short-Range Longitudinal Flow Decorrelations in the Quark-Gluon Plasma",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "202301"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-y95w-7ztb",
+      "doi": "10.1103/y95w-7ztb",
+      "title": "Lower Limit on the Double-Alpha Decay of Ra 224",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "202501"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-nn1b-pxhf",
+      "doi": "10.1103/nn1b-pxhf",
+      "title": "Grain-Scale Origin of Stick-Slip Waves in Silo Discharge: Influence of Cohesion",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "208202"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-99gj-qpbv",
+      "doi": "10.1103/99gj-qpbv",
+      "title": "Walk-on-Spheres Solution to Heterogeneous Transport Phenomena",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-12",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "207102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-qqpd-92fb",
+      "doi": "10.1103/qqpd-92fb",
+      "title": "Open-Boundary-Condition-Persistent Point-Gap Bound States in the Non-Hermitian Continuum",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-13",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "206603"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-1lmr-876g",
+      "doi": "10.1103/1lmr-876g",
+      "title": "High-Heating Efficiency and Reproducibility in Double-Cone Ignition Experiments",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-16",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "215101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-8bqv-q7xn",
+      "doi": "10.1103/8bqv-q7xn",
+      "title": "Multimode Squeezing and Multipartite Entanglement Generations with Topological Protection",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-16",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "213601"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-6bb2-hy7q",
+      "doi": "10.1103/6bb2-hy7q",
+      "title": "Transformation-Induced Plasticity in Metals Activated by Shape-Memory Ceramics",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216101"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-tzk8-nqby",
+      "doi": "10.1103/tzk8-nqby",
+      "title": "Strain-Tunable Competing Polar Orders in NbOCl 2",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216801"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-ljsf-xwz9",
+      "doi": "10.1103/ljsf-xwz9",
+      "title": "Dual Relaxation Modes Control Polymer Crystallization",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "218102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-yk31-1s6y",
+      "doi": "10.1103/yk31-1s6y",
+      "title": "Experimental Bounds on Phonon Tunneling across Nanoscale Vacuum Gaps",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "216302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-4wrm-gr4b",
+      "doi": "10.1103/4wrm-gr4b",
+      "title": "Two-Fluid Effects in Z-Pinch Ablation Characterized by Unified Bayesian Inversion",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-17",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "215102"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-1xgg-qdyd",
+      "doi": "10.1103/1xgg-qdyd",
+      "title": "Mendonça, Jachymski, and Wang Reply",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-19",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "219302"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-23c1-33d4",
+      "doi": "10.1103/23c1-33d4",
+      "title": "Geometric Confinement Enhances Bacterial Transport by Accelerating Surface-Bulk Exchange",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-11-25",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "228301"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-qrsg-r5nk",
+      "doi": "10.1103/qrsg-r5nk",
+      "title": "Wang, Zhang, and Nestler Reply",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-01",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "239602"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-n961-7qx3",
+      "doi": "10.1103/n961-7qx3",
+      "title": "Quantum Anomalous Hall Metals with Interface-Governed Plateau Hierarchy",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-04",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "236602"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-d8tq-vyd7",
+      "doi": "10.1103/d8tq-vyd7",
+      "title": "Editorial: Selectivity in the Age of Generative Artificial Intelligence",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-07",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "240001"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-hvxj-wbs3",
+      "doi": "10.1103/hvxj-wbs3",
+      "title": "Mapping the Interband Berry Connection of an Optical Honeycomb Lattice through its Optical Response",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-29",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "273401"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    },
+    {
+      "id": "doi-10-1103-cr8h-jgjp",
+      "doi": "10.1103/cr8h-jgjp",
+      "title": "Geometric Phase as a Diagnostic for Driven-Dissipative Oscillators",
+      "journal": "PRL",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-29",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prl.xml",
+        "volume": "137",
+        "article_number": "270404"
+      },
+      "has_abstract": false,
+      "decision": "not_published_today"
+    }
+  ],
+  "arxiv_candidates": [
+    {
+      "arxiv_id": "2610.05895",
+      "decision": "replacement_section",
+      "announcement_date": "2027-01-01"
+    },
+    {
+      "arxiv_id": "2612.49180",
+      "title": "Anomaly Bounds on Central Charge in Quantum Spin Chains",
+      "version": 1,
+      "primary_category": "cond-mat.str-el",
+      "categories": [
+        "cond-mat.str-el",
+        "hep-th",
+        "math-ph",
+        "quant-ph"
+      ],
+      "announcement_date": "2027-01-01",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "decision": "selected",
+      "score": 77,
+      "in_scope": true,
+      "soft_matter": false,
+      "quantum_materials": true,
+      "reason": "This is original theoretical work on anomaly constraints in quantum spin chains and their gapless states."
+    },
+    {
+      "arxiv_id": "2612.49218",
+      "title": "Electronic Structure at the Metal-Organic Interface of Discrete NDI-T2 Oligomers on Ag",
+      "version": 1,
+      "primary_category": "cond-mat.mtrl-sci",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.other",
+        "physics.app-ph"
+      ],
+      "announcement_date": "2027-01-01",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "decision": "out_of_scope",
+      "score": 44,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The paper primarily characterizes band alignment in an organic thin-film interface, without establishing a substantial quantum-materials phenomenon."
+    },
+    {
+      "arxiv_id": "2612.49188",
+      "title": "Conserved boundary charges for integrable boundary defects",
+      "version": 1,
+      "primary_category": "cond-mat.str-el",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.str-el",
+        "math-ph",
+        "nlin.SI",
+        "quant-ph"
+      ],
+      "announcement_date": "2027-01-01",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "decision": "selected",
+      "score": 82,
+      "in_scope": true,
+      "soft_matter": false,
+      "quantum_materials": true,
+      "reason": "This develops new conserved edge charges and connects them to persistent boundary memory in integrable quantum spin chains."
+    },
+    {
+      "arxiv_id": "2612.49241",
+      "title": "Winding number from quantum correlations at finite temperature",
+      "version": 1,
+      "primary_category": "cond-mat.str-el",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.supr-con"
+      ],
+      "announcement_date": "2027-01-01",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "decision": "below_score_threshold",
+      "score": 65,
+      "in_scope": true,
+      "soft_matter": false,
+      "quantum_materials": true,
+      "reason": "The work gives an original theoretical relation between topological order and quantum correlations in a superconducting wire, including its finite-temperature behavior."
+    },
+    {
+      "arxiv_id": "2612.49193",
+      "title": "Disentangling Disorder and Quantum Fluctuations in a Triangular Bilayer Antiferromagnet",
+      "version": 1,
+      "primary_category": "cond-mat.str-el",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el"
+      ],
+      "announcement_date": "2027-01-01",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "decision": "selected",
+      "score": 79,
+      "in_scope": true,
+      "soft_matter": false,
+      "quantum_materials": true,
+      "reason": "Neutron scattering and microscopic spin-wave analysis establish how correlated exchange disorder and quantum fluctuations jointly shape excitations in a frustrated magnet."
+    },
+    {
+      "arxiv_id": "2612.49177",
+      "title": "Low-rank tensor decomposition of the electron-phonon vertex in the Wannier representation",
+      "version": 1,
+      "primary_category": "cond-mat.mtrl-sci",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el"
+      ],
+      "announcement_date": "2027-01-01",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "decision": "out_of_scope",
+      "score": 34,
+      "in_scope": false,
+      "soft_matter": false,
+      "quantum_materials": false,
+      "reason": "The primary contribution is a computational compression and interpolation method, validated on condensed-matter calculations but not an independent discovery about material physics."
+    },
+    {
+      "arxiv_id": "2612.49182",
+      "title": "Categorical eigenstate thermalization",
+      "version": 1,
+      "primary_category": "hep-th",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.str-el",
+        "hep-th"
+      ],
+      "announcement_date": "2027-01-01",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "decision": "not_first_announcement"
+    },
+    {
+      "arxiv_id": "2612.49181",
+      "title": "Universal work extraction for correlated quantum states on 1D spin chains",
+      "version": 1,
+      "primary_category": "quant-ph",
+      "categories": [
+        "cond-mat.stat-mech",
+        "quant-ph"
+      ],
+      "announcement_date": "2027-01-01",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "decision": "not_first_announcement"
+    },
+    {
+      "arxiv_id": "2612.49207",
+      "title": "Disorder-Induced Magnetization Plateaus in a Triangular Bilayer Quantum Magnet",
+      "version": 1,
+      "primary_category": "cond-mat.str-el",
+      "categories": [
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cond-mat.str-el"
+      ],
+      "announcement_date": "2027-01-01",
+      "evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "decision": "selected",
+      "score": 82,
+      "in_scope": true,
+      "soft_matter": false,
+      "quantum_materials": true,
+      "reason": "Experiments and numerical simulations identify distinct microscopic origins for multiple fractional magnetization plateaus in a frustrated triangular-lattice quantum magnet."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "doi-10-1103-rst6-xnn4",
+      "doi": "10.1103/rst6-xnn4",
+      "title": "Color Centers and Hyperbolic Phonon Polaritons in Hexagonal Boron Nitride: A New Platform for Quantum Optics",
+      "type": "Journal",
+      "journal": "PRX",
+      "authors": "Jie-Cheng Feng, Johannes Eberle, Sambuddha Chattopadhyay, Johannes Knörzer, Eugene Demler, Ataç İmamoğlu",
+      "abstract": "Hyperbolic phonon polaritons (HPPs) in hexagonal boron nitride (hBN) confine midinfrared light to deep-subwavelength scales and may offer a powerful route to achieve strong light-matter interactions. Generation and control of HPPs are typically accessed using near-field probes driven by strong light fields, which do not allow for exploring the quantum regime. A different frontier in hBN research focuses on color centers: these bright, stable, atomically localized quantum emitters that have rapidly emerged as a promising platform for solid-state quantum optics and quantum sensing. Here, we establish a link between these two directions by developing a cavity-QED framework in which a single hBN color center serves as a quantum source of HPPs. We quantify the emitter-HPP interaction and analyze both spontaneous and stimulated Raman scattering into the phonon sideband, generating a single HPP. While both methods result in generation of a quantum state of HPP, stimulation of the Raman scattering by a laser field or an optical cavity mode provides enhanced optical photon to single-frequency HPP conversion. Optical excitation, thus, launches raylike propagation of HPPs with a spatial extent ultimately determined by the size of the quantum emitter. Photon antibunching in a two-emitter correlation measurement can directly test the single-polariton character of these emissions.",
+      "crossref_online_date": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ],
+      "corresponding": "",
+      "url": "https://doi.org/10.1103/rst6-xnn4",
+      "level": "Brief",
+      "method": "",
+      "result": "",
+      "future": "",
+      "article_kind": "article",
+      "publication_status": "published",
+      "publication_date": "2026-12-31",
+      "publication_evidence": {
+        "source": "APS RSS",
+        "url": "https://feeds.aps.org/rss/recent/prx.xml",
+        "volume": "16",
+        "article_number": "041083"
+      },
+      "abstract_source": "Crossref",
+      "abstract_status": "available",
+      "topic": "Correlated Electrons",
+      "summary_en": "Hyperbolic phonon polaritons (HPPs) in hexagonal boron nitride (hBN) confine midinfrared light to deep-subwavelength scales and may offer a powerful route to achieve strong light-matter interactions. Generation and control of HPPs are typically accessed using near-field probes driven by strong light fields, which do not allow for exploring the quantum regime. A different frontier in hBN research f",
+      "summary": "Hyperbolic phonon polaritons (HPPs) in hexagonal boron nitride (hBN) confine midinfrared light to deep-subwavelength scales and may offer a powerful route to achieve strong light-matter interactions. Generation and control of HPPs are typically accessed using near-field probes driven by strong light fields, which do not allow for exploring the quantum regime. A different frontier in hBN research f",
+      "_ai_assessment": {
+        "id": "doi-10-1103-rst6-xnn4",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "theory",
+        "score": 27,
+        "feature_candidate": false,
+        "reason": "The primary contribution is a quantum-optics framework for generating and detecting phonon polaritons, not a discovery about condensed-m matter physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "theory",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary contribution is a quantum-optics framework for generating and detecting phonon polaritons, not a discovery about condensed-m matter physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 27,
+      "feature_candidate": false
+    },
+    {
+      "id": "arxiv-2612-49180",
+      "arxiv_id": "2612.49180",
+      "type": "arXiv",
+      "journal": "arXiv:2612.49180",
+      "journal_ref": "",
+      "journal_doi": "",
+      "title": "Anomaly Bounds on Central Charge in Quantum Spin Chains",
+      "arxiv_version": 1,
+      "primary_category": "cond-mat.str-el",
+      "categories": [
+        "cond-mat.str-el",
+        "hep-th",
+        "math-ph",
+        "quant-ph"
+      ],
+      "submitted_at": "2026-12-30T19:00:01Z",
+      "updated_at": "2026-12-30T19:00:01Z",
+      "announcement_date": "2027-01-01",
+      "announcement_section": "new",
+      "announcement_at": "2027-01-01T01:00:00+00:00",
+      "announcement_time_basis": "arXiv dated batch and official 20:00 Eastern release schedule",
+      "announcement_evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "authors": "Ryohei Kobayashi, Maissam Barkeshli",
+      "corresponding": "",
+      "url": "https://arxiv.org/abs/2612.49180v1",
+      "topic": "Magnetism",
+      "level": "Brief",
+      "summary_en": "The Lieb-Schultz-Mattis (LSM) theorem forces a one-dimensional spin chain to remain gapless when its symmetries are unbroken. We show that the LSM anomaly places a lower bound on the central charge of a rational conformal field theory (CFT) describing the symmetric gapless state. We consider a translation-invariant spin chain with onsite $\\mathbb Z_n\\times\\mathbb Z_n$ symmetry with a primitive pro",
+      "summary": "The Lieb-Schultz-Mattis (LSM) theorem forces a one-dimensional spin chain to remain gapless when its symmetries are unbroken. We show that the LSM anomaly places a lower bound on the central charge of a rational conformal field theory (CFT) describing the symmetric gapless state. We consider a translation-invariant spin chain with onsite $\\mathbb Z_n\\times\\mathbb Z_n$ symmetry with a primitive pro",
+      "abstract": "The Lieb-Schultz-Mattis (LSM) theorem forces a one-dimensional spin chain to remain gapless when its symmetries are unbroken. We show that the LSM anomaly places a lower bound on the central charge of a rational conformal field theory (CFT) describing the symmetric gapless state. We consider a translation-invariant spin chain with onsite $\\mathbb Z_n\\times\\mathbb Z_n$ symmetry with a primitive projective representation per unit cell. For $n$ a prime power, we prove that a unitary rational CFT matching this anomaly with a unique vacuum must satisfy $c\\ge n-1$. When $n=2$, this bound applies to generic unitary CFTs without the assumption of rationality. The proof combines anomaly-enforced degeneracies in twisted sectors with the modular properties of CFT characters. The $SU(n)_1$ Wess-Zumino-Witten theory saturates the bound. We also derive central charge bounds for more general finite-group anomalies that enforce multiplets in twisted sectors.",
+      "method": "",
+      "result": "",
+      "future": "",
+      "_ai_assessment": {
+        "id": "arxiv-2612-49180",
+        "in_scope": true,
+        "soft_matter": false,
+        "quantum_materials": true,
+        "research_type": "theory",
+        "score": 77,
+        "feature_candidate": true,
+        "reason": "This is original theoretical work on anomaly constraints in quantum spin chains and their gapless states.",
+        "physics_advance": "The LSM anomaly imposes a lower bound c ≥ n−1 on the central charge of symmetric rational CFTs for prime-power n, with the n=2 bound extending to generic unitary CFTs."
+      },
+      "soft_matter": false,
+      "quantum_materials": true,
+      "research_type": "theory",
+      "screening_decision": "selected",
+      "physics_advance": "The LSM anomaly imposes a lower bound c ≥ n−1 on the central charge of symmetric rational CFTs for prime-power n, with the n=2 bound extending to generic unitary CFTs.",
+      "ai_in_scope": true,
+      "relevance_reason": "This is original theoretical work on anomaly constraints in quantum spin chains and their gapless states.",
+      "relevance_method": "semantic",
+      "relevance_score": 77,
+      "feature_candidate": true
+    },
+    {
+      "id": "arxiv-2612-49218",
+      "arxiv_id": "2612.49218",
+      "type": "arXiv",
+      "journal": "arXiv:2612.49218",
+      "journal_ref": "",
+      "journal_doi": "",
+      "title": "Electronic Structure at the Metal-Organic Interface of Discrete NDI-T2 Oligomers on Ag",
+      "arxiv_version": 1,
+      "primary_category": "cond-mat.mtrl-sci",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.other",
+        "physics.app-ph"
+      ],
+      "submitted_at": "2026-12-30T19:07:58Z",
+      "updated_at": "2026-12-30T19:07:58Z",
+      "announcement_date": "2027-01-01",
+      "announcement_section": "new",
+      "announcement_at": "2027-01-01T01:00:00+00:00",
+      "announcement_time_basis": "arXiv dated batch and official 20:00 Eastern release schedule",
+      "announcement_evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "authors": "Alexander Ehm, Rukiya Matsidik, Michael Sommer, Dietrich R. T. Zahn",
+      "corresponding": "",
+      "url": "https://arxiv.org/abs/2612.49218v1",
+      "topic": "Thermal & Thermoelectric",
+      "level": "Brief",
+      "summary_en": "Inverse photoelectron spectroscopy probes the density of unoccupied states that is required for the full characterization of energy band alignment effects at the metal-organic interface. In this work, low-energy inverse photoelectron spectroscopy (LEIPES) is employed in conjunction with X-ray and ultraviolet photoelectron spectroscopy (XPS and UPS) to assess the electronic struc- ture as a functio",
+      "summary": "Inverse photoelectron spectroscopy probes the density of unoccupied states that is required for the full characterization of energy band alignment effects at the metal-organic interface. In this work, low-energy inverse photoelectron spectroscopy (LEIPES) is employed in conjunction with X-ray and ultraviolet photoelectron spectroscopy (XPS and UPS) to assess the electronic struc- ture as a functio",
+      "abstract": "Inverse photoelectron spectroscopy probes the density of unoccupied states that is required for the full characterization of energy band alignment effects at the metal-organic interface. In this work, low-energy inverse photoelectron spectroscopy (LEIPES) is employed in conjunction with X-ray and ultraviolet photoelectron spectroscopy (XPS and UPS) to assess the electronic struc- ture as a function of the film thickness of the discrete oligomer T2-(NDI-T2)2 on Ag. The measurements are performed on thin films prepared by spin-coating in ambient conditions, and in their as-cast and thermally crystallized conditions. XPS is utilized to estimate the organic film thickness and reveals interfacial band bending expressed as a thickness dependent shift by up to 0.6 eV of the oligomeric core-levels. Onset energies of the frontier molecular orbitals probed by the combination of UPS and LEIPES indicate bandgap narrowing at the lowest coverages, likely induced by image charge effects. With increasing thickness, energy shifts are observed that im- ply interfacial band bending. The determined ionization energy and electron affinity deviate by 0.02 eV and 0.01 eV from values measured by cyclic voltammetry - about an order of magnitude more precise than suggested by the spectral resolutions. Thermally crystallized films express a behavior similar to the as-cast condition, with only a small increase in the average ionization energy. However, an improved resolution of spectral features is achieved. The results illustrate the capability of combined photoelectron and inverse photoelectron spectroscopy to resolve in- terfacial energy band alignment effects, and underline the prevalence of such effects even under non-ideal conditions of sample preparation.",
+      "method": "",
+      "result": "",
+      "future": "",
+      "_ai_assessment": {
+        "id": "arxiv-2612-49218",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "experiment",
+        "score": 44,
+        "feature_candidate": false,
+        "reason": "The paper primarily characterizes band alignment in an organic thin-film interface, without establishing a substantial quantum-materials phenomenon.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "experiment",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The paper primarily characterizes band alignment in an organic thin-film interface, without establishing a substantial quantum-materials phenomenon.",
+      "relevance_method": "semantic",
+      "relevance_score": 44,
+      "feature_candidate": false
+    },
+    {
+      "id": "arxiv-2612-49188",
+      "arxiv_id": "2612.49188",
+      "type": "arXiv",
+      "journal": "arXiv:2612.49188",
+      "journal_ref": "",
+      "journal_doi": "",
+      "title": "Conserved boundary charges for integrable boundary defects",
+      "arxiv_version": 1,
+      "primary_category": "cond-mat.str-el",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.str-el",
+        "math-ph",
+        "nlin.SI",
+        "quant-ph"
+      ],
+      "submitted_at": "2026-12-30T19:00:02Z",
+      "updated_at": "2026-12-30T19:00:02Z",
+      "announcement_date": "2027-01-01",
+      "announcement_section": "new",
+      "announcement_at": "2027-01-01T01:00:00+00:00",
+      "announcement_time_basis": "arXiv dated batch and official 20:00 Eastern release schedule",
+      "announcement_evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "authors": "Abay Zhakenov, Pradip Kattel, Yicheng Tang, Natan Andrei",
+      "corresponding": "",
+      "url": "https://arxiv.org/abs/2612.49188v1",
+      "topic": "Superconductivity",
+      "level": "Brief",
+      "summary_en": "An integrable defect at the boundary of an open spin-1/2 XXZ chain can bind a single mode to the edge, thereby partitioning the many-body spectrum into disjoint sectors depending on whether that mode is occupied or empty. While the projector onto either sector commutes with the Hamiltonian by construction, writing it as a sum over eigenstates does not make its locality apparent. Here, we construct",
+      "summary": "An integrable defect at the boundary of an open spin-1/2 XXZ chain can bind a single mode to the edge, thereby partitioning the many-body spectrum into disjoint sectors depending on whether that mode is occupied or empty. While the projector onto either sector commutes with the Hamiltonian by construction, writing it as a sum over eigenstates does not make its locality apparent. Here, we construct",
+      "abstract": "An integrable defect at the boundary of an open spin-1/2 XXZ chain can bind a single mode to the edge, thereby partitioning the many-body spectrum into disjoint sectors depending on whether that mode is occupied or empty. While the projector onto either sector commutes with the Hamiltonian by construction, writing it as a sum over eigenstates does not make its locality apparent. Here, we construct this projector explicitly by nesting two Sklyanin double-row transfer matrices evaluated at spectral parameters separated by $i$, obtaining a matrix-product operator of bond dimension 16 whose Pauli-string weight decays exponentially into the bulk. We carry this out for two integrable defects, a spin-1/2 impurity coupled to the end of the chain and a longitudinal magnetic field on the first site. In both cases, the resulting conserved edge charge gives rise to a persistent infinite-temperature autocorrelation of boundary observables, for which we derive closed-form Mazur bounds. Moreover, a local unitary pulse flips the stored occupation with a probability that decays exponentially with its distance from the boundary, with a localization length that diverges at the unbinding threshold. In the isotropic Heisenberg chain with a boundary impurity, the operator matches Prosen's quasi-local edge mode found in the continuous-time limit of an integrable circuit, whereas in the gapped XXZ regime at zero field it reduces to Fendley's strong zero mode that pairs opposite-parity eigenstates. Away from that limit, conserved edge charges of this form persist with and without a bulk gap, and without any spectral pairing. In a boundary field, further edge charges of the same type, constructed with auxiliary spins larger than 1/2, detect bound states of several flipped spins. They account for the memory of the edge spin at intermediate fields, where the charge with auxiliary spins 1/2 is no longer localized.",
+      "method": "",
+      "result": "",
+      "future": "",
+      "_ai_assessment": {
+        "id": "arxiv-2612-49188",
+        "in_scope": true,
+        "soft_matter": false,
+        "quantum_materials": true,
+        "research_type": "theory",
+        "score": 82,
+        "feature_candidate": true,
+        "reason": "This develops new conserved edge charges and connects them to persistent boundary memory in integrable quantum spin chains.",
+        "physics_advance": "Explicit quasi-local conserved charges detect boundary-bound modes in integrable XXZ chains, explaining persistent edge autocorrelations and localized occupation memory even beyond regimes with spectral pairing."
+      },
+      "soft_matter": false,
+      "quantum_materials": true,
+      "research_type": "theory",
+      "screening_decision": "selected",
+      "physics_advance": "Explicit quasi-local conserved charges detect boundary-bound modes in integrable XXZ chains, explaining persistent edge autocorrelations and localized occupation memory even beyond regimes with spectral pairing.",
+      "ai_in_scope": true,
+      "relevance_reason": "This develops new conserved edge charges and connects them to persistent boundary memory in integrable quantum spin chains.",
+      "relevance_method": "semantic",
+      "relevance_score": 82,
+      "feature_candidate": false
+    },
+    {
+      "id": "arxiv-2612-49241",
+      "arxiv_id": "2612.49241",
+      "type": "arXiv",
+      "journal": "arXiv:2612.49241",
+      "journal_ref": "",
+      "journal_doi": "",
+      "title": "Winding number from quantum correlations at finite temperature",
+      "arxiv_version": 1,
+      "primary_category": "cond-mat.str-el",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.supr-con"
+      ],
+      "submitted_at": "2026-12-30T19:23:54Z",
+      "updated_at": "2026-12-30T19:23:54Z",
+      "announcement_date": "2027-01-01",
+      "announcement_section": "new",
+      "announcement_at": "2027-01-01T01:00:00+00:00",
+      "announcement_time_basis": "arXiv dated batch and official 20:00 Eastern release schedule",
+      "announcement_evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "authors": "Frederick del Pozo",
+      "corresponding": "",
+      "url": "https://arxiv.org/abs/2612.49241v1",
+      "topic": "Thermal & Thermoelectric",
+      "level": "Brief",
+      "summary_en": "We study the topological Kitaev wire at non-zero temperatures, and show that the topological index $ν= 0, \\pm 1$ is entirely characterized by quantum correlations. The topological and trivial phases are characterized by a winding number $ν= 0,1$ which can be written as a sum of two-point correlation functions. The definition of quantum correlations we use are found to be insensitive to the operato",
+      "summary": "We study the topological Kitaev wire at non-zero temperatures, and show that the topological index $ν= 0, \\pm 1$ is entirely characterized by quantum correlations. The topological and trivial phases are characterized by a winding number $ν= 0,1$ which can be written as a sum of two-point correlation functions. The definition of quantum correlations we use are found to be insensitive to the operato",
+      "abstract": "We study the topological Kitaev wire at non-zero temperatures, and show that the topological index $ν= 0, \\pm 1$ is entirely characterized by quantum correlations. The topological and trivial phases are characterized by a winding number $ν= 0,1$ which can be written as a sum of two-point correlation functions. The definition of quantum correlations we use are found to be insensitive to the operator ordering, which we show implies that the topological index is genuinely quantum. We map the thermal phase diagram of the Kitaev wire by numerically evaluating the winding number $ν$, and by comparing with the \\emph{fermion logarithmic negativity}. We find that the quantum critical fan corresponds approximately to the region where $ν$ deviates strongly from its quantized values.",
+      "method": "",
+      "result": "",
+      "future": "",
+      "_ai_assessment": {
+        "id": "arxiv-2612-49241",
+        "in_scope": true,
+        "soft_matter": false,
+        "quantum_materials": true,
+        "research_type": "theory",
+        "score": 65,
+        "feature_candidate": false,
+        "reason": "The work gives an original theoretical relation between topological order and quantum correlations in a superconducting wire, including its finite-temperature behavior.",
+        "physics_advance": "A winding number for the Kitaev wire can be expressed through two-point quantum correlations, and its strong thermal deviations approximately track the quantum critical fan."
+      },
+      "soft_matter": false,
+      "quantum_materials": true,
+      "research_type": "theory",
+      "screening_decision": "below_score_threshold",
+      "physics_advance": "A winding number for the Kitaev wire can be expressed through two-point quantum correlations, and its strong thermal deviations approximately track the quantum critical fan.",
+      "ai_in_scope": true,
+      "relevance_reason": "The work gives an original theoretical relation between topological order and quantum correlations in a superconducting wire, including its finite-temperature behavior.",
+      "relevance_method": "semantic",
+      "relevance_score": 65,
+      "feature_candidate": false
+    },
+    {
+      "id": "arxiv-2612-49193",
+      "arxiv_id": "2612.49193",
+      "type": "arXiv",
+      "journal": "arXiv:2612.49193",
+      "journal_ref": "",
+      "journal_doi": "",
+      "title": "Disentangling Disorder and Quantum Fluctuations in a Triangular Bilayer Antiferromagnet",
+      "arxiv_version": 1,
+      "primary_category": "cond-mat.str-el",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el"
+      ],
+      "submitted_at": "2026-12-30T19:00:03Z",
+      "updated_at": "2026-12-30T19:00:03Z",
+      "announcement_date": "2027-01-01",
+      "announcement_section": "new",
+      "announcement_at": "2027-01-01T01:00:00+00:00",
+      "announcement_time_basis": "arXiv dated batch and official 20:00 Eastern release schedule",
+      "announcement_evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "authors": "Bhushan Thipe, Yi Xu, Joseph A. Paddison, David Dahlbom, Barry Winn, Alexander I. Kolesnikov, Matthew B. Stone, Qiang Zhang, Jue Liu, Shengzhi Zhang, Minseong Lee, Olha Pokhvata, Sviatoslav Baranets, David P. Young, Juraj Hasik, Philippe Corboz, Kipton Barros, Andriy H. Nevidomskyy, Xiaojian Bai",
+      "corresponding": "",
+      "url": "https://arxiv.org/abs/2612.49193v1",
+      "topic": "Magnetism",
+      "level": "Brief",
+      "summary_en": "Excitation continua in frustrated magnets are often interpreted as signatures of quantum many-body effects, yet quenched disorder can produce similarly broad spectra. Here we investigate their interplay in the spin-1 triangular bilayer antiferromagnet K2Ni2(SeO3)3. Inelastic neutron scattering reveals a broad continuum that dominates the spectrum over much of the Brillouin zone, while sharp excita",
+      "summary": "Excitation continua in frustrated magnets are often interpreted as signatures of quantum many-body effects, yet quenched disorder can produce similarly broad spectra. Here we investigate their interplay in the spin-1 triangular bilayer antiferromagnet K2Ni2(SeO3)3. Inelastic neutron scattering reveals a broad continuum that dominates the spectrum over much of the Brillouin zone, while sharp excita",
+      "abstract": "Excitation continua in frustrated magnets are often interpreted as signatures of quantum many-body effects, yet quenched disorder can produce similarly broad spectra. Here we investigate their interplay in the spin-1 triangular bilayer antiferromagnet K2Ni2(SeO3)3. Inelastic neutron scattering reveals a broad continuum that dominates the spectrum over much of the Brillouin zone, while sharp excitations persist near the ordering wave vector. Motivated by the local crystal structure, we develop a microscopic model in which positional disorder of Se produces correlated variations in the exchange interactions around triangular plaquettes. The local threefold symmetry of the exchange interactions helps preserve both the sharp collective modes and the observed one-third magnetization plateau despite strong exchange variations. Spin-wave calculations show that exchange disorder predominantly redistributes spectral weight within the one-magnon band, whereas quantum fluctuations renormalize the dispersion and generate a continuum above it. The two effects are nevertheless intertwined, as exchange disorder smears out the signatures of van Hove singularities in the two-magnon continuum.",
+      "method": "",
+      "result": "",
+      "future": "",
+      "_ai_assessment": {
+        "id": "arxiv-2612-49193",
+        "in_scope": true,
+        "soft_matter": false,
+        "quantum_materials": true,
+        "research_type": "mixed",
+        "score": 79,
+        "feature_candidate": true,
+        "reason": "Neutron scattering and microscopic spin-wave analysis establish how correlated exchange disorder and quantum fluctuations jointly shape excitations in a frustrated magnet.",
+        "physics_advance": "In K2Ni2(SeO3)3, exchange disorder redistributes one-magnon spectral weight while quantum fluctuations renormalize the dispersion and create a higher-energy continuum; local threefold exchange symmetry helps preserve sharp modes and the one-third magnetization plateau."
+      },
+      "soft_matter": false,
+      "quantum_materials": true,
+      "research_type": "mixed",
+      "screening_decision": "selected",
+      "physics_advance": "In K2Ni2(SeO3)3, exchange disorder redistributes one-magnon spectral weight while quantum fluctuations renormalize the dispersion and create a higher-energy continuum; local threefold exchange symmetry helps preserve sharp modes and the one-third magnetization",
+      "ai_in_scope": true,
+      "relevance_reason": "Neutron scattering and microscopic spin-wave analysis establish how correlated exchange disorder and quantum fluctuations jointly shape excitations in a frustrated magnet.",
+      "relevance_method": "semantic",
+      "relevance_score": 79,
+      "feature_candidate": true
+    },
+    {
+      "id": "arxiv-2612-49177",
+      "arxiv_id": "2612.49177",
+      "type": "arXiv",
+      "journal": "arXiv:2612.49177",
+      "journal_ref": "",
+      "journal_doi": "",
+      "title": "Low-rank tensor decomposition of the electron-phonon vertex in the Wannier representation",
+      "arxiv_version": 1,
+      "primary_category": "cond-mat.mtrl-sci",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el"
+      ],
+      "submitted_at": "2026-12-30T18:59:46Z",
+      "updated_at": "2026-12-30T18:59:46Z",
+      "announcement_date": "2027-01-01",
+      "announcement_section": "new",
+      "announcement_at": "2027-01-01T01:00:00+00:00",
+      "announcement_time_basis": "arXiv dated batch and official 20:00 Eastern release schedule",
+      "announcement_evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "authors": "Davide Patricelli, Samuel Recker, Cesare Franchini",
+      "corresponding": "",
+      "url": "https://arxiv.org/abs/2612.49177v1",
+      "topic": "Superconductivity",
+      "level": "Brief",
+      "summary_en": "First-principles calculations of electron-phonon interactions rely on interpolating the electron-phonon vertex from coarse to fine momentum grids in the Wannier representation, a step whose memory and cost limit the calculation of transport, superconductivity and polarons. In this representation the vertex has an intrinsic low-rank structure, rooted in the localization of the Wannier functions and",
+      "summary": "First-principles calculations of electron-phonon interactions rely on interpolating the electron-phonon vertex from coarse to fine momentum grids in the Wannier representation, a step whose memory and cost limit the calculation of transport, superconductivity and polarons. In this representation the vertex has an intrinsic low-rank structure, rooted in the localization of the Wannier functions and",
+      "abstract": "First-principles calculations of electron-phonon interactions rely on interpolating the electron-phonon vertex from coarse to fine momentum grids in the Wannier representation, a step whose memory and cost limit the calculation of transport, superconductivity and polarons. In this representation the vertex has an intrinsic low-rank structure, rooted in the localization of the Wannier functions and of the deformation potential, which allows it to be compressed and its interpolation to be accelerated. Existing schemes based on the singular value decomposition (SVD) exploit this structure separately for each triplet of orbitals and atomic displacement, treating the tensor as a collection of independent matrices. Here we introduce a tensor representation in real space, based on the Tucker decomposition, in which a single pair of lattice-vector bases is shared by all orbitals and displacements and the coupling is carried by a small core tensor. The factorization is deterministic, has an exactly known reconstruction error, and replaces the vertex in standard interpolation workflows without further changes. For silicon, lead and magnesium diboride, at fixed reconstruction error it requires 2-7 times less memory and, for momenta evaluated on demand, interpolates 1.6-3.6 times faster than the SVD, with comparable accuracy for the superconducting properties and a lower one for the hole mobility of silicon; at equal cost, it is equally or more accurate for all the observables considered. In a diagrammatic Monte Carlo calculation of the electron polaron in LiF, at fixed reconstruction error the Tucker representation increases the on-demand sampling rate by a factor of 3.3 over the SVD and uses a quarter of the memory for the short-range factors, and both reproduce the polaron energy of the uncompressed vertex within 1%.",
+      "method": "",
+      "result": "",
+      "future": "",
+      "_ai_assessment": {
+        "id": "arxiv-2612-49177",
+        "in_scope": false,
+        "soft_matter": false,
+        "quantum_materials": false,
+        "research_type": "other",
+        "score": 34,
+        "feature_candidate": false,
+        "reason": "The primary contribution is a computational compression and interpolation method, validated on condensed-matter calculations but not an independent discovery about material physics.",
+        "physics_advance": ""
+      },
+      "soft_matter": false,
+      "quantum_materials": false,
+      "research_type": "other",
+      "screening_decision": "out_of_scope",
+      "physics_advance": "",
+      "ai_in_scope": false,
+      "relevance_reason": "The primary contribution is a computational compression and interpolation method, validated on condensed-matter calculations but not an independent discovery about material physics.",
+      "relevance_method": "semantic",
+      "relevance_score": 34,
+      "feature_candidate": false
+    },
+    {
+      "id": "arxiv-2612-49207",
+      "arxiv_id": "2612.49207",
+      "type": "arXiv",
+      "journal": "arXiv:2612.49207",
+      "journal_ref": "",
+      "journal_doi": "",
+      "title": "Disorder-Induced Magnetization Plateaus in a Triangular Bilayer Quantum Magnet",
+      "arxiv_version": 1,
+      "primary_category": "cond-mat.str-el",
+      "categories": [
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cond-mat.str-el"
+      ],
+      "submitted_at": "2026-12-30T19:02:47Z",
+      "updated_at": "2026-12-30T19:02:47Z",
+      "announcement_date": "2027-01-01",
+      "announcement_section": "new",
+      "announcement_at": "2027-01-01T01:00:00+00:00",
+      "announcement_time_basis": "arXiv dated batch and official 20:00 Eastern release schedule",
+      "announcement_evidence_url": "https://arxiv.org/catchup/cond-mat/2027-01-01",
+      "authors": "Tong Chen, Yi Xu, Juraj Hasik, Bin Gao, Chien-Lung Huang, Chris Lygouras, Shengzhi Zhang, Minseong Lee, Marcelo Jaime, Wei Tian, J. Ross Stewart, Helen C. Walker, Pengcheng Dai, Andriy H. Nevidomskyy, Philippe Corboz, Collin Broholm",
+      "corresponding": "",
+      "url": "https://arxiv.org/abs/2612.49207v1",
+      "topic": "Magnetism",
+      "level": "Brief",
+      "summary_en": "The interplay between frustrated magnetic and electric dipoles in K2Co2(SeO3)3 is examined using magnetization, neutron scattering, and numerical simulation. The material contains face-sharing spin-1/2 Co2+ dimers on a triangular lattice. The inter-dimer superexchange is mediated by (SeO3)2- polyanions with an electric dipole moment. Fractional magnetization plateaus are observed near 1/3, 1/2, 2/",
+      "summary": "The interplay between frustrated magnetic and electric dipoles in K2Co2(SeO3)3 is examined using magnetization, neutron scattering, and numerical simulation. The material contains face-sharing spin-1/2 Co2+ dimers on a triangular lattice. The inter-dimer superexchange is mediated by (SeO3)2- polyanions with an electric dipole moment. Fractional magnetization plateaus are observed near 1/3, 1/2, 2/",
+      "abstract": "The interplay between frustrated magnetic and electric dipoles in K2Co2(SeO3)3 is examined using magnetization, neutron scattering, and numerical simulation. The material contains face-sharing spin-1/2 Co2+ dimers on a triangular lattice. The inter-dimer superexchange is mediated by (SeO3)2- polyanions with an electric dipole moment. Fractional magnetization plateaus are observed near 1/3, 1/2, 2/3, and 5/6 of saturation. While the 1/3 and 2/3 plateaus are associated with relieving magnetic frustration, the 1/2 and 5/6 plateaus arise from a bimodal distribution of inter-dimer interactions. The heterogeneity is associated with quenched disorder in the triangular lattice of (SeO3)2- electric dipoles that bisects the dimers. Comparing magnetic excitations in two plateau phases to iPEPS simulations establishes the character of each mode and yields an effective spin Hamiltonian with intra- and inter-dimer interactions placing K2Co2(SeO3)3 in the intermediate coupling regime.",
+      "method": "",
+      "result": "",
+      "future": "",
+      "_ai_assessment": {
+        "id": "arxiv-2612-49207",
+        "in_scope": true,
+        "soft_matter": false,
+        "quantum_materials": true,
+        "research_type": "mixed",
+        "score": 82,
+        "feature_candidate": true,
+        "reason": "Experiments and numerical simulations identify distinct microscopic origins for multiple fractional magnetization plateaus in a frustrated triangular-lattice quantum magnet.",
+        "physics_advance": "In K2Co2(SeO3)3, quenched disorder in the triangular array of electric dipoles produces a bimodal distribution of inter-dimer interactions that gives rise to the one-half and five-sixths magnetization plateaus, distinct from the frustration-driven one-third and two-thirds plateaus."
+      },
+      "soft_matter": false,
+      "quantum_materials": true,
+      "research_type": "mixed",
+      "screening_decision": "selected",
+      "physics_advance": "In K2Co2(SeO3)3, quenched disorder in the triangular array of electric dipoles produces a bimodal distribution of inter-dimer interactions that gives rise to the one-half and five-sixths magnetization plateaus, distinct from the frustration-driven one-third an",
+      "ai_in_scope": true,
+      "relevance_reason": "Experiments and numerical simulations identify distinct microscopic origins for multiple fractional magnetization plateaus in a frustrated triangular-lattice quantum magnet.",
+      "relevance_method": "semantic",
+      "relevance_score": 82,
+      "feature_candidate": true
+    }
+  ],
+  "pending_journal_records": [],
+  "selected_ids": [
+    "arxiv-2612-49180",
+    "arxiv-2612-49188",
+    "arxiv-2612-49193",
+    "arxiv-2612-49207"
+  ],
+  "stats": {
+    "scanned": 8,
+    "first_pass_selected": 4,
+    "selected": 4,
+    "rejected": 4,
+    "ai_assessed": 8,
+    "ai_cached": 0,
+    "ai_unscored": 0,
+    "global_editorial": true,
+    "field_scope_excluded": 0,
+    "duplicate_work_excluded": 0,
+    "arxiv_selected": 4,
+    "journal_selected": 0,
+    "arxiv_harvest_excluded": 3,
+    "pending_journal_abstracts": 0,
+    "non_original_excluded": 0,
+    "publication_not_eligible": 36
+  }
+}
